@@ -1,0 +1,28 @@
+[project]
+name = "lot-sizing-agent"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "langgraph>=0.2",
+    "langchain-anthropic>=0.3",
+    "anthropic>=0.40",
+    "pyomo>=6.8",
+    "highspy>=1.7",
+    "langfuse>=2.0",
+    "pydantic>=2.7",
+    "pydantic-settings>=2.0",
+    "python-dotenv>=1.0",
+    "typer>=0.12",
+    "scipy>=1.13",
+    "numpy>=1.26",
+]
+
+[project.scripts]
+lot-sizing-agent = "lot_sizing_agent.cli:app"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]

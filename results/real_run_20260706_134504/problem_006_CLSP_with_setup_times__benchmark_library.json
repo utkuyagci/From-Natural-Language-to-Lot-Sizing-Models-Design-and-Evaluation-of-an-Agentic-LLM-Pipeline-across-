@@ -1,0 +1,43 @@
+{
+  "problem_index": 6,
+  "problem_type": "CLSP with setup times (benchmark library)",
+  "category": "benchmark-library",
+  "known_optimal": 37092,
+  "question_preview": "Solve the standard Trigeiro-Thomas-McClain capacitated lot-sizing instances with setup times (CLSP-ST) from the lot-sizing library LOTSIZELIB: cases tr6-15, tr6-30, tr12-15, tr12-30, tr24-15 and tr24-30, where trN-T has N items and T periods. Each instance is a single-machine, multi-item CLSP: minim",
+  "results": {
+    "agent": {
+      "solver": "agent",
+      "problem_type": "CLSP with setup times (benchmark library)",
+      "category": "benchmark-library",
+      "known_optimal": 37092,
+      "success": true,
+      "objective_value": 0.0,
+      "optimality_gap_pct": 100.0,
+      "solve_time_s": 0.244,
+      "total_time_s": 51.146,
+      "input_tokens": 6125,
+      "output_tokens": 2043,
+      "n_llm_calls": 3,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.001001,
+      "error": null
+    },
+    "llm": {
+      "solver": "llm",
+      "problem_type": "CLSP with setup times (benchmark library)",
+      "category": "benchmark-library",
+      "known_optimal": 37092,
+      "success": false,
+      "objective_value": null,
+      "optimality_gap_pct": null,
+      "solve_time_s": 0.162,
+      "total_time_s": 51.507,
+      "input_tokens": 666,
+      "output_tokens": 1191,
+      "n_llm_calls": 1,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.000299,
+      "error": "error"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "problem_index": 19,
+  "problem_type": "ELSP (Economic Lot Scheduling Problem, common-cycle)",
+  "category": "multi-item",
+  "known_optimal": 259.797851,
+  "question_preview": "A single machine must produce 5 different items (Item 0 to Item 4) to meet constant, continuous and deterministic demand. The machine can make only one item at a time, backlogging is not allowed, and you must find a cyclic production schedule that minimises the long-run average cost per unit time (s",
+  "results": {
+    "agent": {
+      "solver": "agent",
+      "problem_type": "ELSP (Economic Lot Scheduling Problem, common-cycle)",
+      "category": "multi-item",
+      "known_optimal": 259.797851,
+      "success": false,
+      "objective_value": null,
+      "optimality_gap_pct": null,
+      "solve_time_s": 0.339,
+      "total_time_s": 184.824,
+      "input_tokens": 17158,
+      "output_tokens": 5721,
+      "n_llm_calls": 6,
+      "debug_count": 3,
+      "estimated_cost_usd": 0.002803,
+      "error": null
+    },
+    "llm": {
+      "solver": "llm",
+      "problem_type": "ELSP (Economic Lot Scheduling Problem, common-cycle)",
+      "category": "multi-item",
+      "known_optimal": 259.797851,
+      "success": false,
+      "objective_value": null,
+      "optimality_gap_pct": null,
+      "solve_time_s": 0.625,
+      "total_time_s": 55.67,
+      "input_tokens": 941,
+      "output_tokens": 1488,
+      "n_llm_calls": 1,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.000384,
+      "error": "error"
+    }
+  }
+}

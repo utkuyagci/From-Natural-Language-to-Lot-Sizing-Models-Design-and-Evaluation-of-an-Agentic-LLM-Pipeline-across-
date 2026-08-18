@@ -1,0 +1,43 @@
+{
+  "problem_index": 29,
+  "problem_type": "Perishable Lot Sizing (fixed shelf life)",
+  "category": "extension",
+  "known_optimal": 2052.79,
+  "question_preview": "Plan production of a single perishable product over 8 periods (Period 0 to Period 7). Any unit produced has a fixed shelf life of 2 periods: a unit made in period s can only be used to satisfy demand in periods s through s+1 and perishes afterwards. Minimise the total of fixed setup costs, unit prod",
+  "results": {
+    "agent": {
+      "solver": "agent",
+      "problem_type": "Perishable Lot Sizing (fixed shelf life)",
+      "category": "extension",
+      "known_optimal": 2052.79,
+      "success": true,
+      "objective_value": 2052.79,
+      "optimality_gap_pct": 0.0,
+      "solve_time_s": 0.375,
+      "total_time_s": 116.06,
+      "input_tokens": 11249,
+      "output_tokens": 3752,
+      "n_llm_calls": 4,
+      "debug_count": 1,
+      "estimated_cost_usd": 0.001838,
+      "error": null
+    },
+    "llm": {
+      "solver": "llm",
+      "problem_type": "Perishable Lot Sizing (fixed shelf life)",
+      "category": "extension",
+      "known_optimal": 2052.79,
+      "success": true,
+      "objective_value": 2062.42,
+      "optimality_gap_pct": 0.4691,
+      "solve_time_s": 0.494,
+      "total_time_s": 39.078,
+      "input_tokens": 840,
+      "output_tokens": 823,
+      "n_llm_calls": 1,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.000244,
+      "error": null
+    }
+  }
+}

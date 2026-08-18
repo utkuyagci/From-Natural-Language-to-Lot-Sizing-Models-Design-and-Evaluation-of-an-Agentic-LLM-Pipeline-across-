@@ -1,0 +1,43 @@
+{
+  "problem_index": 17,
+  "problem_type": "CLSP (Capacitated Lot Sizing, multi-item)",
+  "category": "multi-item",
+  "known_optimal": 4092.06,
+  "question_preview": "You schedule production of 4 items (Item 0 to Item 3) that share a single machine over 4 periods (Period 0 to Period 3). In each period the machine has a finite capacity that is consumed both by the units produced and by a fixed amount of capacity for every item that is set up. Minimise total setup ",
+  "results": {
+    "agent": {
+      "solver": "agent",
+      "problem_type": "CLSP (Capacitated Lot Sizing, multi-item)",
+      "category": "multi-item",
+      "known_optimal": 4092.06,
+      "success": true,
+      "objective_value": 4092.06,
+      "optimality_gap_pct": 0.0,
+      "solve_time_s": 0.56,
+      "total_time_s": 50.908,
+      "input_tokens": 4555,
+      "output_tokens": 1521,
+      "n_llm_calls": 3,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.000745,
+      "error": null
+    },
+    "llm": {
+      "solver": "llm",
+      "problem_type": "CLSP (Capacitated Lot Sizing, multi-item)",
+      "category": "multi-item",
+      "known_optimal": 4092.06,
+      "success": true,
+      "objective_value": 4092.06,
+      "optimality_gap_pct": 0.0,
+      "solve_time_s": 0.359,
+      "total_time_s": 11.968,
+      "input_tokens": 844,
+      "output_tokens": 1363,
+      "n_llm_calls": 1,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.00035,
+      "error": null
+    }
+  }
+}

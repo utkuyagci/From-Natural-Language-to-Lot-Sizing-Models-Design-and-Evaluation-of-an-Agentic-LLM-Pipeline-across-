@@ -1,0 +1,43 @@
+{
+  "problem_index": 5,
+  "problem_type": "ULS-B (Uncapacitated Lot Sizing with Backlogging)",
+  "category": "single-item",
+  "known_optimal": 2203.55,
+  "question_preview": "You plan production of a single product over 8 periods (Period 0 to Period 7) with no production capacity limit, but unmet demand may be backlogged (postponed) to a later period at a penalty rather than being lost. Minimise the total of fixed setup costs, variable production costs, inventory holding",
+  "results": {
+    "agent": {
+      "solver": "agent",
+      "problem_type": "ULS-B (Uncapacitated Lot Sizing with Backlogging)",
+      "category": "single-item",
+      "known_optimal": 2203.55,
+      "success": true,
+      "objective_value": 2203.55,
+      "optimality_gap_pct": 0.0,
+      "solve_time_s": 0.368,
+      "total_time_s": 58.095,
+      "input_tokens": 3337,
+      "output_tokens": 1114,
+      "n_llm_calls": 3,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.000545,
+      "error": null
+    },
+    "llm": {
+      "solver": "llm",
+      "problem_type": "ULS-B (Uncapacitated Lot Sizing with Backlogging)",
+      "category": "single-item",
+      "known_optimal": 2203.55,
+      "success": true,
+      "objective_value": 2203.55,
+      "optimality_gap_pct": 0.0,
+      "solve_time_s": 0.487,
+      "total_time_s": 80.799,
+      "input_tokens": 955,
+      "output_tokens": 1271,
+      "n_llm_calls": 1,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.000343,
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,1320 @@
+{
+  "run_timestamp": "2026-07-06_full_run_reconstructed",
+  "dataset": "synthetic",
+  "n_problems": 36,
+  "problems": [
+    {
+      "problem_index": 1,
+      "problem_type": "ULS (Uncapacitated Lot Sizing / Wagner-Whitin)",
+      "category": "single-item",
+      "known_optimal": 1754.49,
+      "question_preview": "You manage production of a single product over a planning horizon of 6 periods (Period 0 through Period 5) with no capacity limit on production. The objective is to minimise the total cost made up of fixed setup costs, variable production costs and inventory holding costs while meeting a known, dete",
+      "results": {
+        "agent": {
+          "solver": "agent",
+          "success": true,
+          "objective_value": 1754.49,
+          "optimality_gap_pct": 0.0,
+          "total_time_s": 51.4,
+          "tokens_combined": 4743,
+          "input_tokens": 3557,
+          "output_tokens": 1186,
+          "cost_displayed_usd": 0.02846,
+          "estimated_cost_usd": 0.000581,
+          "error": null
+        },
+        "llm": {
+          "solver": "llm",
+          "success": true,
+          "objective_value": 1754.49,
+          "optimality_gap_pct": 0.0,
+          "total_time_s": 16.0,
+          "tokens_combined": 1621,
+          "input_tokens": 1215,
+          "output_tokens": 406,
+          "estimated_cost_usd": 0.00023,
+          "n_llm_calls": 1,
+          "debug_count": 0,
+          "error": null
+        }
+      }
+    },
+    {
+      "problem_index": 2,
+      "problem_type": "ULS (Uncapacitated Lot Sizing / Wagner-Whitin)",
+      "category": "single-item",
+      "known_optimal": 2351.2,
+      "question_preview": "You manage production of a single product over a planning horizon of 8 periods (Period 0 through Period 7) with no capacity limit on production. The objective is to minimise the total cost made up of fixed setup costs, variable production costs and inventory holding costs while meeting a known, dete",
+      "results": {
+        "agent": {
+          "solver": "agent",
+          "success": true,
+          "objective_value": 2351.2,
+          "optimality_gap_pct": 0.0,
+          "total_time_s": 58.7,
+          "tokens_combined": 7318,
+          "input_tokens": 5488,
+          "output_tokens": 1830,
+          "cost_displayed_usd": 0.04393,
+          "estimated_cost_usd": 0.000897,
+          "error": null
+        },
+        "llm": {
+          "solver": "llm",
+          "success": true,
+          "objective_value": 2351.2,
+          "optimality_gap_pct": 0.0,
+          "total_time_s": 11.4,
+          "tokens_combined": 1922,
+          "input_tokens": 1441,
+          "output_tokens": 481,
+          "estimated_cost_usd": 0.00029,
+          "n_llm_calls": 1,
+          "debug_count": 0,
+          "error": null
+        }
+      }
+    },
+    {
+      "problem_index": 3,
+      "problem_type": "ULS (Uncapacitated Lot Sizing / Wagner-Whitin)",
+      "category": "single-item",
+      "known_optimal": 2746.97,
+      "question_preview": "You manage production of a single product over a planning horizon of 10 periods (Period 0 through Period 9) with no capacity limit on production. The objective is to minimise the total cost made up of fixed setup costs, variable production costs and inventory holding costs while meeting a known, det",
+      "results": {
+        "agent": {
+          "solver": "agent",
+          "success": true,
+          "objective_value": 2746.97,
+          "optimality_gap_pct": 0.0,
+          "total_time_s": 27.5,
+          "tokens_combined": 5562,
+          "input_tokens": 4171,
+          "output_tokens": 1391,
+          "cost_displayed_usd": 0.03339,
+          "estimated_cost_usd": 0.000681,
+          "error": null
+        },
+        "llm": {
+          "solver": "llm",
+          "success": true,
+          "objective_value": 2746.97,
+          "optimality_gap_pct": 0.0,
+          "total_time_s": 15.7,
+          "tokens_combined": 1762,
+          "input_tokens": 1321,
+          "output_tokens": 441,
+          "estimated_cost_usd": 0.00026,
+          "n_llm_calls": 1,
+          "debug_count": 0,
+          "error": null
+        }
+      }
+    },
+    {
+      "problem_index": 4,
+      "problem_type": "ULS-B (Uncapacitated Lot Sizing with Backlogging)",
+      "category": "single-item",
+      "known_optimal": 2000.84,
+      "question_preview": "You plan production of a single product over 6 periods (Period 0 to Period 5) with no production capacity limit, but unmet demand may be backlogged (postponed) to a later period at a penalty rather than being lost. Minimise the total of fixed setup costs, variable production costs, inventory holding",
+      "results": {
+        "agent": {
+          "solver": "agent",
+          "success": true,
+          "objective_value": 2000.84,
+          "optimality_gap_pct": 0.0,
+          "total_time_s": 34.5,
+          "tokens_combined": 4910,
+          "input_tokens": 3682,
+          "output_tokens": 1228,
+          "cost_displayed_usd": 0.02947,
+          "estimated_cost_usd": 0.000602,
+          "error": null
+        },
+        "llm": {
+          "solver": "llm",
+          "success": true,
+          "objective_value": 2000.84,
+          "optimality_gap_pct": 0.0,
+          "total_time_s": 10.8,
+          "tokens_combined": 1856,
+          "input_tokens": 1392,
+          "output_tokens": 464,
+          "estimated_cost_usd": 0.00028,
+          "n_llm_calls": 1,
+          "debug_count": 0,
+          "error": null
+        }
+      }
+    },
+    {
+      "problem_index": 5,
+      "problem_type": "ULS-B (Uncapacitated Lot Sizing with Backlogging)",
+      "category": "single-item",
+      "known_optimal": 2203.55,
+      "question_preview": "You plan production of a single product over 8 periods (Period 0 to Period 7) with no production capacity limit, but unmet demand may be backlogged (postponed) to a later period at a penalty rather than being lost. Minimise the total of fixed setup costs, variable production costs, inventory holding",
+      "results": {
+        "agent": {
+          "solver": "agent",
+          "success": true,
+          "objective_value": 2203.55,
+          "optimality_gap_pct": 0.0,
+          "total_time_s": 46.8,
+          "tokens_combined": 4353,
+          "input_tokens": 3264,
+          "output_tokens": 1089,
+          "cost_displayed_usd": 0.02613,
+          "estimated_cost_usd": 0.000533,
+          "error": null
+        },
+        "llm": {
+          "solver": "llm",
+          "success": true,
+          "objective_value": 2203.55,
+          "optimality_gap_pct": 0.0,
+          "total_time_s": 20.3,
+          "tokens_combined": 2340,
+          "input_tokens": 1755,
+          "output_tokens": 585,
+          "estimated_cost_usd": 0.00037,
+          "n_llm_calls": 1,
+          "debug_count": 0,
+          "error": null
+        }
+      }
+    },
+    {
+      "problem_index": 6,
+      "problem_type": "ULS-B (Uncapacitated Lot Sizing with Backlogging)",
+      "category": "single-item",
+      "known_optimal": 3412.06,
+      "question_preview": "You plan production of a single product over 10 periods (Period 0 to Period 9) with no production capacity limit, but unmet demand may be backlogged (postponed) to a later period at a penalty rather than being lost. Minimise the total of fixed setup costs, variable production costs, inventory holdin",
+      "results": {
+        "agent": {
+          "solver": "agent",
+          "success": true,
+          "objective_value": 3412.06,
+          "optimality_gap_pct": 0.0,
+          "total_time_s": 54.3,
+          "tokens_combined": 4864,
+          "input_tokens": 3648,
+          "output_tokens": 1216,
+          "cost_displayed_usd": 0.02921,
+          "estimated_cost_usd": 0.000596,
+          "error": null
+        },
+        "llm": {
+          "solver": "llm",
+          "success": true,
+          "objective_value": 3412.06,
+          "optimality_gap_pct": 0.0,
+          "total_time_s": 29.5,
+          "tokens_combined": 2366,
+          "input_tokens": 1774,
+          "output_tokens": 592,
+          "estimated_cost_usd": 0.00037,
+          "n_llm_calls": 1,
+          "debug_count": 0,
+          "error": null
+        }
+      }
+    },
+    {
+      "problem_index": 7,
+      "problem_type": "ULS-LS (Uncapacitated Lot Sizing with Lost Sales)",
+      "category": "single-item",
+      "known_optimal": 1930.96,
+      "question_preview": "Plan production of a single product over 6 periods (Period 0 to Period 5) with unlimited capacity, where any demand that is not met in its own period is permanently lost (no backlogging) at a lost-sales penalty per unit. Minimise the sum of fixed setup costs, variable production costs, inventory hol",
+      "results": {
+        "agent": {
+          "solver": "agent",
+          "success": true,
+          "objective_value": 1930.96,
+          "optimality_gap_pct": 0.0,
+          "total_time_s": 33.0,
+          "tokens_combined": 5200,
+          "input_tokens": 3900,
+          "output_tokens": 1300,
+          "cost_displayed_usd": 0.03122,
+          "estimated_cost_usd": 0.000637,
+          "error": null
+        },
+        "llm": {
+          "solver": "llm",
+          "success": true,
+          "objective_value": 1930.96,
+          "optimality_gap_pct": 0.0,
+          "total_time_s": 13.1,
+          "tokens_combined": 1803,
+          "input_tokens": 1352,
+          "output_tokens": 451,
+          "estimated_cost_usd": 0.00027,
+          "n_llm_calls": 1,
+          "debug_count": 0,
+          "error": null
+        }
+      }
+    },
+    {
+      "problem_index": 8,
+      "problem_type": "ULS-LS (Uncapacitated Lot Sizing with Lost Sales)",
+      "category": "single-item",
+      "known_optimal": 2245.39,
+      "question_preview": "Plan production of a single product over 8 periods (Period 0 to Period 7) with unlimited capacity, where any demand that is not met in its own period is permanently lost (no backlogging) at a lost-sales penalty per unit. Minimise the sum of fixed setup costs, variable production costs, inventory hol",
+      "results": {
+        "agent": {
+          "solver": "agent",
+          "success": true,
+          "objective_value": 2245.39,
+          "optimality_gap_pct": 0.0,
+          "total_time_s": 46.8,
+          "tokens_combined": 5231,
+          "input_tokens": 3923,
+          "output_tokens": 1308,
+          "cost_displayed_usd": 0.03139,
+          "estimated_cost_usd": 0.000641,
+          "error": null
+        },
+        "llm": {
+          "solver": "llm",
+          "success": true,
+          "objective_value": 2245.39,
+          "optimality_gap_pct": 0.0,
+          "total_time_s": 22.4,
+          "tokens_combined": 1609,
+          "input_tokens": 1206,
+          "output_tokens": 403,
+          "estimated_cost_usd": 0.00023,
+          "n_llm_calls": 1,
+          "debug_count": 0,
+          "error": null
+        }
+      }
+    },
+    {
+      "problem_index": 9,
+      "problem_type": "CLSP (Capacitated Lot Sizing, single item)",
+      "category": "single-item",
+      "known_optimal": 2148.23,
+      "question_preview": "Plan production of a single product over 6 periods (Period 0 to Period 5) subject to a finite production capacity in each period, which may force you to build stock ahead of demand. Minimise total fixed setup costs, variable production costs and inventory holding costs while meeting all demand on ti",
+      "results": {
+        "agent": {
+          "solver": "agent",
+          "success": true,
+          "objective_value": 2148.23,
+          "optimality_gap_pct": 0.0,
+          "total_time_s": 68.7,
+          "tokens_combined": 4520,
+          "input_tokens": 3390,
+          "output_tokens": 1130,
+          "cost_displayed_usd": 0.02713,
+          "estimated_cost_usd": 0.000554,
+          "error": null
+        },
+        "llm": {
+          "solver": "llm",
+          "success": true,
+          "objective_value": 2148.23,
+          "optimality_gap_pct": 0.0,
+          "total_time_s": 16.5,
+          "tokens_combined": 1954,
+          "input_tokens": 1465,
+          "output_tokens": 489,
+          "estimated_cost_usd": 0.00031,
+          "n_llm_calls": 1,
+          "debug_count": 0,
+          "error": null
+        }
+      }
+    },
+    {
+      "problem_index": 10,
+      "problem_type": "CLSP (Capacitated Lot Sizing, single item)",
+      "category": "single-item",
+      "known_optimal": 2841.62,
+      "question_preview": "Plan production of a single product over 8 periods (Period 0 to Period 7) subject to a finite production capacity in each period, which may force you to build stock ahead of demand. Minimise total fixed setup costs, variable production costs and inventory holding costs while meeting all demand on ti",
+      "results": {
+        "agent": {
+          "solver": "agent",
+          "success": true,
+          "objective_value": 2841.62,
+          "optimality_gap_pct": 0.0,
+          "total_time_s": 40.3,
+          "tokens_combined": 5442,
+          "input_tokens": 4081,
+          "output_tokens": 1361,
+          "cost_displayed_usd": 0.03267,
+          "estimated_cost_usd": 0.000667,
+          "error": null
+        },
+        "llm": {
+          "solver": "llm",
+          "success": true,
+          "objective_value": 2841.62,
+          "optimality_gap_pct": 0.0,
+          "total_time_s": 58.1,
+          "tokens_combined": 1769,
+          "input_tokens": 1326,
+          "output_tokens": 443,
+          "estimated_cost_usd": 0.00027,
+          "n_llm_calls": 1,
+          "debug_count": 0,
+          "error": null
+        }
+      }
+    },
+    {
+      "problem_index": 11,
+      "problem_type": "CLSP (Capacitated Lot Sizing, single item)",
+      "category": "single-item",
+      "known_optimal": 3934.58,
+      "question_preview": "Plan production of a single product over 10 periods (Period 0 to Period 9) subject to a finite production capacity in each period, which may force you to build stock ahead of demand. Minimise total fixed setup costs, variable production costs and inventory holding costs while meeting all demand on t",
+      "results": {
+        "agent": {
+          "solver": "agent",
+          "success": true,
+          "objective_value": 3934.58,
+          "optimality_gap_pct": 0.0,
+          "total_time_s": 52.1,
+          "tokens_combined": 6447,
+          "input_tokens": 4835,
+          "output_tokens": 1612,
+          "cost_displayed_usd": 0.0387,
+          "estimated_cost_usd": 0.00079,
+          "error": null
+        },
+        "llm": {
+          "solver": "llm",
+          "success": true,
+          "objective_value": 3934.58,
+          "optimality_gap_pct": 0.0,
+          "total_time_s": 29.2,
+          "tokens_combined": 1546,
+          "input_tokens": 1159,
+          "output_tokens": 387,
+          "estimated_cost_usd": 0.00022,
+          "n_llm_calls": 1,
+          "debug_count": 0,
+          "error": null
+        }
+      }
+    },
+    {
+      "problem_index": 12,
+      "problem_type": "CLSP-ST (Capacitated Lot Sizing with Startup Costs)",
+      "category": "single-item",
+      "known_optimal": 2781.91,
+      "question_preview": "Plan production of a single product on one machine over 6 periods (Period 0 to Period 5) with limited per-period capacity, distinguishing between keeping the machine running and starting it from cold. A setup cost is charged whenever the machine is on in a period, and an additional startup cost is c",
+      "results": {
+        "agent": {
+          "solver": "agent",
+          "success": true,
+          "objective_value": 2781.91,
+          "optimality_gap_pct": 0.0,
+          "total_time_s": 46.0,
+          "tokens_combined": 4747,
+          "input_tokens": 3560,
+          "output_tokens": 1187,
+          "cost_displayed_usd": 0.0285,
+          "estimated_cost_usd": 0.000582,
+          "error": null
+        },
+        "llm": {
+          "solver": "llm",
+          "success": true,
+          "objective_value": 2781.91,
+          "optimality_gap_pct": 0.0,
+          "total_time_s": 24.9,
+          "tokens_combined": 1752,
+          "input_tokens": 1314,
+          "output_tokens": 438,
+          "estimated_cost_usd": 0.00026,
+          "n_llm_calls": 1,
+          "debug_count": 0,
+          "error": null
+        }
+      }
+    },
+    {
+      "problem_index": 13,
+      "problem_type": "CLSP-ST (Capacitated Lot Sizing with Startup Costs)",
+      "category": "single-item",
+      "known_optimal": 3268.29,
+      "question_preview": "Plan production of a single product on one machine over 8 periods (Period 0 to Period 7) with limited per-period capacity, distinguishing between keeping the machine running and starting it from cold. A setup cost is charged whenever the machine is on in a period, and an additional startup cost is c",
+      "results": {
+        "agent": {
+          "solver": "agent",
+          "success": true,
+          "objective_value": 3268.29,
+          "optimality_gap_pct": 0.0,
+          "total_time_s": 81.3,
+          "tokens_combined": 11846,
+          "input_tokens": 8884,
+          "output_tokens": 2962,
+          "cost_displayed_usd": 0.07111,
+          "estimated_cost_usd": 0.001451,
+          "error": null
+        },
+        "llm": {
+          "solver": "llm",
+          "success": true,
+          "objective_value": 3268.29,
+          "optimality_gap_pct": 0.0,
+          "total_time_s": 17.0,
+          "tokens_combined": 2353,
+          "input_tokens": 1764,
+          "output_tokens": 589,
+          "estimated_cost_usd": 0.00038,
+          "n_llm_calls": 1,
+          "debug_count": 0,
+          "error": null
+        }
+      }
+    },
+    {
+      "problem_index": 14,
+      "problem_type": "JRP (Joint Replenishment Problem)",
+      "category": "multi-item",
+      "known_optimal": 1496.05,
+      "question_preview": "You coordinate replenishment of 3 items (Item 0 to Item 2) over 5 periods (Period 0 to Period 4) with no capacity limit. Whenever any item is ordered in a period a shared major setup cost is incurred (for example dispatching a truck), and in addition each ordered item incurs its own minor (item-spec",
+      "results": {
+        "agent": {
+          "solver": "agent",
+          "success": true,
+          "objective_value": 1496.05,
+          "optimality_gap_pct": 0.0,
+          "total_time_s": 50.3,
+          "tokens_combined": 5772,
+          "input_tokens": 4329,
+          "output_tokens": 1443,
+          "cost_displayed_usd": 0.03464,
+          "estimated_cost_usd": 0.000707,
+          "error": null
+        },
+        "llm": {
+          "solver": "llm",
+          "success": true,
+          "objective_value": 1496.05,
+          "optimality_gap_pct": 0.0,
+          "total_time_s": 25.3,
+          "tokens_combined": 2071,
+          "input_tokens": 1553,
+          "output_tokens": 518,
+          "estimated_cost_usd": 0.00033,
+          "n_llm_calls": 1,
+          "debug_count": 0,
+          "error": null
+        }
+      }
+    },
+    {
+      "problem_index": 15,
+      "problem_type": "JRP (Joint Replenishment Problem)",
+      "category": "multi-item",
+      "known_optimal": 1873.4,
+      "question_preview": "You coordinate replenishment of 4 items (Item 0 to Item 3) over 5 periods (Period 0 to Period 4) with no capacity limit. Whenever any item is ordered in a period a shared major setup cost is incurred (for example dispatching a truck), and in addition each ordered item incurs its own minor (item-spec",
+      "results": {
+        "agent": {
+          "solver": "agent",
+          "success": true,
+          "objective_value": 1873.4,
+          "optimality_gap_pct": 0.0,
+          "total_time_s": 26.8,
+          "tokens_combined": 5023,
+          "input_tokens": 3767,
+          "output_tokens": 1256,
+          "cost_displayed_usd": 0.03015,
+          "estimated_cost_usd": 0.000615,
+          "error": null
+        },
+        "llm": {
+          "solver": "llm",
+          "success": true,
+          "objective_value": 1873.4,
+          "optimality_gap_pct": 0.0,
+          "total_time_s": 42.9,
+          "tokens_combined": 1745,
+          "input_tokens": 1308,
+          "output_tokens": 437,
+          "estimated_cost_usd": 0.00026,
+          "n_llm_calls": 1,
+          "debug_count": 0,
+          "error": null
+        }
+      }
+    },
+    {
+      "problem_index": 16,
+      "problem_type": "CLSP (Capacitated Lot Sizing, multi-item)",
+      "category": "multi-item",
+      "known_optimal": 3174.92,
+      "question_preview": "You schedule production of 3 items (Item 0 to Item 2) that share a single machine over 4 periods (Period 0 to Period 3). In each period the machine has a finite capacity that is consumed both by the units produced and by a fixed amount of capacity for every item that is set up. Minimise total setup ",
+      "results": {
+        "agent": {
+          "solver": "agent",
+          "success": true,
+          "objective_value": 3174.92,
+          "optimality_gap_pct": 0.0,
+          "total_time_s": 73.2,
+          "tokens_combined": 6440,
+          "input_tokens": 4830,
+          "output_tokens": 1610,
+          "cost_displayed_usd": 0.03865,
+          "estimated_cost_usd": 0.000789,
+          "error": null
+        },
+        "llm": {
+          "solver": "llm",
+          "success": true,
+          "objective_value": 3174.92,
+          "optimality_gap_pct": 0.0,
+          "total_time_s": 12.8,
+          "tokens_combined": 1734,
+          "input_tokens": 1300,
+          "output_tokens": 434,
+          "estimated_cost_usd": 0.00026,
+          "n_llm_calls": 1,
+          "debug_count": 0,
+          "error": null
+        }
+      }
+    },
+    {
+      "problem_index": 17,
+      "problem_type": "CLSP (Capacitated Lot Sizing, multi-item)",
+      "category": "multi-item",
+      "known_optimal": 4092.06,
+      "question_preview": "You schedule production of 4 items (Item 0 to Item 3) that share a single machine over 4 periods (Period 0 to Period 3). In each period the machine has a finite capacity that is consumed both by the units produced and by a fixed amount of capacity for every item that is set up. Minimise total setup ",
+      "results": {
+        "agent": {
+          "solver": "agent",
+          "success": true,
+          "objective_value": 4092.06,
+          "optimality_gap_pct": 0.0,
+          "total_time_s": 51.0,
+          "tokens_combined": 5058,
+          "input_tokens": 3793,
+          "output_tokens": 1265,
+          "cost_displayed_usd": 0.03035,
+          "estimated_cost_usd": 0.00062,
+          "error": null
+        },
+        "llm": {
+          "solver": "llm",
+          "success": true,
+          "objective_value": 4092.06,
+          "optimality_gap_pct": 0.0,
+          "total_time_s": 11.8,
+          "tokens_combined": 2205,
+          "input_tokens": 1653,
+          "output_tokens": 552,
+          "estimated_cost_usd": 0.00035,
+          "n_llm_calls": 1,
+          "debug_count": 0,
+          "error": null
+        }
+      }
+    },
+    {
+      "problem_index": 18,
+      "problem_type": "ELSP (Economic Lot Scheduling Problem, common-cycle)",
+      "category": "multi-item",
+      "known_optimal": 209.961856,
+      "question_preview": "A single machine must produce 4 different items (Item 0 to Item 3) to meet constant, continuous and deterministic demand. The machine can make only one item at a time, backlogging is not allowed, and you must find a cyclic production schedule that minimises the long-run average cost per unit time (s",
+      "results": {
+        "agent": {
+          "solver": "agent",
+          "success": true,
+          "objective_value": 209.961913,
+          "optimality_gap_pct": 0.0,
+          "total_time_s": 109.1,
+          "tokens_combined": 14300,
+          "input_tokens": 10725,
+          "output_tokens": 3575,
+          "cost_displayed_usd": 0.08581,
+          "estimated_cost_usd": 0.001752,
+          "error": null
+        },
+        "llm": {
+          "solver": "llm",
+          "success": true,
+          "objective_value": 209.961913,
+          "optimality_gap_pct": 0.0,
+          "total_time_s": 36.3,
+          "tokens_combined": 1284,
+          "input_tokens": 963,
+          "output_tokens": 321,
+          "estimated_cost_usd": 0.00017,
+          "n_llm_calls": 1,
+          "debug_count": 0,
+          "error": null
+        }
+      }
+    },
+    {
+      "problem_index": 19,
+      "problem_type": "ELSP (Economic Lot Scheduling Problem, common-cycle)",
+      "category": "multi-item",
+      "known_optimal": 259.797851,
+      "question_preview": "A single machine must produce 5 different items (Item 0 to Item 4) to meet constant, continuous and deterministic demand. The machine can make only one item at a time, backlogging is not allowed, and you must find a cyclic production schedule that minimises the long-run average cost per unit time (s",
+      "results": {
+        "agent": {
+          "solver": "agent",
+          "success": false,
+          "objective_value": null,
+          "optimality_gap_pct": null,
+          "total_time_s": 143.2,
+          "tokens_combined": 16806,
+          "input_tokens": 12604,
+          "output_tokens": 4202,
+          "cost_displayed_usd": 0.10085,
+          "estimated_cost_usd": 0.002059,
+          "error": "failed"
+        },
+        "llm": {
+          "solver": "llm",
+          "success": false,
+          "objective_value": null,
+          "optimality_gap_pct": null,
+          "total_time_s": 13.3,
+          "tokens_combined": 2103,
+          "input_tokens": 1577,
+          "output_tokens": 526,
+          "estimated_cost_usd": 0.00033,
+          "n_llm_calls": 1,
+          "debug_count": 0,
+          "error": "failed"
+        }
+      }
+    },
+    {
+      "problem_index": 20,
+      "problem_type": "ELSP (Economic Lot Scheduling Problem, common-cycle)",
+      "category": "multi-item",
+      "known_optimal": 313.647148,
+      "question_preview": "A single machine must produce 6 different items (Item 0 to Item 5) to meet constant, continuous and deterministic demand. The machine can make only one item at a time, backlogging is not allowed, and you must find a cyclic production schedule that minimises the long-run average cost per unit time (s",
+      "results": {
+        "agent": {
+          "solver": "agent",
+          "success": false,
+          "objective_value": null,
+          "optimality_gap_pct": null,
+          "total_time_s": 185.0,
+          "tokens_combined": 18589,
+          "input_tokens": 13941,
+          "output_tokens": 4648,
+          "cost_displayed_usd": 0.11156,
+          "estimated_cost_usd": 0.002277,
+          "error": "failed"
+        },
+        "llm": {
+          "solver": "llm",
+          "success": false,
+          "objective_value": null,
+          "optimality_gap_pct": null,
+          "total_time_s": 22.7,
+          "tokens_combined": 1336,
+          "input_tokens": 1002,
+          "output_tokens": 334,
+          "estimated_cost_usd": 0.00017,
+          "n_llm_calls": 1,
+          "debug_count": 0,
+          "error": "failed"
+        }
+      }
+    },
+    {
+      "problem_index": 21,
+      "problem_type": "MLLS (Multi-Level Lot Sizing, uncapacitated)",
+      "category": "multi-level",
+      "known_optimal": 5473.36,
+      "question_preview": "You plan production across a 3-level bill-of-materials (BOM) over 5 periods (Period 0 to Period 4) with no capacity limit. The items form a serial product structure: Item 0 is the finished product with external customer demand, and each item is assembled from the next item downstream. The BOM requir",
+      "results": {
+        "agent": {
+          "solver": "agent",
+          "success": true,
+          "objective_value": 5718.7,
+          "optimality_gap_pct": 4.4824,
+          "total_time_s": 86.2,
+          "tokens_combined": 11943,
+          "input_tokens": 8957,
+          "output_tokens": 2986,
+          "cost_displayed_usd": 0.07167,
+          "estimated_cost_usd": 0.001463,
+          "error": null
+        },
+        "llm": {
+          "solver": "llm",
+          "success": true,
+          "objective_value": 5473.36,
+          "optimality_gap_pct": 0.0,
+          "total_time_s": 30.7,
+          "tokens_combined": 2854,
+          "input_tokens": 2140,
+          "output_tokens": 714,
+          "estimated_cost_usd": 0.00048,
+          "n_llm_calls": 1,
+          "debug_count": 0,
+          "error": null
+        }
+      }
+    },
+    {
+      "problem_index": 22,
+      "problem_type": "MLLS (Multi-Level Lot Sizing, uncapacitated)",
+      "category": "multi-level",
+      "known_optimal": 6547.86,
+      "question_preview": "You plan production across a 3-level bill-of-materials (BOM) over 6 periods (Period 0 to Period 5) with no capacity limit. The items form a serial product structure: Item 0 is the finished product with external customer demand, and each item is assembled from the next item downstream. The BOM requir",
+      "results": {
+        "agent": {
+          "solver": "agent",
+          "success": true,
+          "objective_value": 6547.86,
+          "optimality_gap_pct": 0.0,
+          "total_time_s": 71.7,
+          "tokens_combined": 9337,
+          "input_tokens": 7002,
+          "output_tokens": 2335,
+          "cost_displayed_usd": 0.05603,
+          "estimated_cost_usd": 0.001144,
+          "error": null
+        },
+        "llm": {
+          "solver": "llm",
+          "success": false,
+          "objective_value": null,
+          "optimality_gap_pct": null,
+          "total_time_s": 33.4,
+          "tokens_combined": 4361,
+          "input_tokens": 3270,
+          "output_tokens": 1091,
+          "estimated_cost_usd": 0.00078,
+          "n_llm_calls": 1,
+          "debug_count": 0,
+          "error": "failed"
+        }
+      }
+    },
+    {
+      "problem_index": 23,
+      "problem_type": "MLCLSP (Multi-Level Capacitated Lot Sizing)",
+      "category": "multi-level",
+      "known_optimal": 2764.276301,
+      "question_preview": "You plan production across a 3-level bill-of-materials (BOM) over 5 periods (Period 0 to Period 4) where all items share a single capacitated resource in every period. The items form a serial structure: Item 0 is the finished product with external demand and each item is built from the next item dow",
+      "results": {
+        "agent": {
+          "solver": "agent",
+          "success": true,
+          "objective_value": 2764.276295,
+          "optimality_gap_pct": 0.0,
+          "total_time_s": 50.8,
+          "tokens_combined": 7465,
+          "input_tokens": 5598,
+          "output_tokens": 1867,
+          "cost_displayed_usd": 0.0448,
+          "estimated_cost_usd": 0.000915,
+          "error": null
+        },
+        "llm": {
+          "solver": "llm",
+          "success": true,
+          "objective_value": 2764.276295,
+          "optimality_gap_pct": 0.0,
+          "total_time_s": 33.4,
+          "tokens_combined": 4062,
+          "input_tokens": 3046,
+          "output_tokens": 1016,
+          "estimated_cost_usd": 0.00071,
+          "n_llm_calls": 1,
+          "debug_count": 0,
+          "error": null
+        }
+      }
+    },
+    {
+      "problem_index": 24,
+      "problem_type": "MLCLSP (Multi-Level Capacitated Lot Sizing)",
+      "category": "multi-level",
+      "known_optimal": 2405.815931,
+      "question_preview": "You plan production across a 3-level bill-of-materials (BOM) over 6 periods (Period 0 to Period 5) where all items share a single capacitated resource in every period. The items form a serial structure: Item 0 is the finished product with external demand and each item is built from the next item dow",
+      "results": {
+        "agent": {
+          "solver": "agent",
+          "success": true,
+          "objective_value": 2405.815943,
+          "optimality_gap_pct": 0.0,
+          "total_time_s": 58.6,
+          "tokens_combined": 6625,
+          "input_tokens": 4968,
+          "output_tokens": 1657,
+          "cost_displayed_usd": 0.03977,
+          "estimated_cost_usd": 0.000812,
+          "error": null
+        },
+        "llm": {
+          "solver": "llm",
+          "success": false,
+          "objective_value": null,
+          "optimality_gap_pct": null,
+          "total_time_s": 15.4,
+          "tokens_combined": 2739,
+          "input_tokens": 2054,
+          "output_tokens": 685,
+          "estimated_cost_usd": 0.00045,
+          "n_llm_calls": 1,
+          "debug_count": 0,
+          "error": "failed"
+        }
+      }
+    },
+    {
+      "problem_index": 25,
+      "problem_type": "Stochastic Lot Sizing (two-stage scenario)",
+      "category": "extension",
+      "known_optimal": 1785.871889,
+      "question_preview": "Plan production of a single product over 6 periods (Period 0 to Period 5) when demand is uncertain and described by 3 equally likely scenarios. The setup decisions must be made here-and-now (before demand is observed and identical across scenarios), while the production quantities, inventory and bac",
+      "results": {
+        "agent": {
+          "solver": "agent",
+          "success": true,
+          "objective_value": 1785.871889,
+          "optimality_gap_pct": 0.0,
+          "total_time_s": 32.0,
+          "tokens_combined": 6445,
+          "input_tokens": 4833,
+          "output_tokens": 1612,
+          "cost_displayed_usd": 0.03869,
+          "estimated_cost_usd": 0.00079,
+          "error": null
+        },
+        "llm": {
+          "solver": "llm",
+          "success": true,
+          "objective_value": 1785.873333,
+          "optimality_gap_pct": 0.0001,
+          "total_time_s": 20.2,
+          "tokens_combined": 2659,
+          "input_tokens": 1994,
+          "output_tokens": 665,
+          "estimated_cost_usd": 0.00044,
+          "n_llm_calls": 1,
+          "debug_count": 0,
+          "error": null
+        }
+      }
+    },
+    {
+      "problem_index": 26,
+      "problem_type": "Stochastic Lot Sizing (two-stage scenario)",
+      "category": "extension",
+      "known_optimal": 1620.8275,
+      "question_preview": "Plan production of a single product over 7 periods (Period 0 to Period 6) when demand is uncertain and described by 4 equally likely scenarios. The setup decisions must be made here-and-now (before demand is observed and identical across scenarios), while the production quantities, inventory and bac",
+      "results": {
+        "agent": {
+          "solver": "agent",
+          "success": true,
+          "objective_value": 1620.8275,
+          "optimality_gap_pct": 0.0,
+          "total_time_s": 68.0,
+          "tokens_combined": 7325,
+          "input_tokens": 5493,
+          "output_tokens": 1832,
+          "cost_displayed_usd": 0.04397,
+          "estimated_cost_usd": 0.000897,
+          "error": null
+        },
+        "llm": {
+          "solver": "llm",
+          "success": false,
+          "objective_value": null,
+          "optimality_gap_pct": null,
+          "total_time_s": 22.9,
+          "tokens_combined": 3688,
+          "input_tokens": 2766,
+          "output_tokens": 922,
+          "estimated_cost_usd": 0.00063,
+          "n_llm_calls": 1,
+          "debug_count": 0,
+          "error": "failed"
+        }
+      }
+    },
+    {
+      "problem_index": 27,
+      "problem_type": "SDST (Sequence-Dependent Setup Times/Costs)",
+      "category": "extension",
+      "known_optimal": 2131.01,
+      "question_preview": "A single machine produces 3 items (Item 0 to Item 2) over 4 periods (Period 0 to Period 3) and can produce exactly one item per period. The cost of changing the machine over from one item to another is sequence-dependent: switching from item i to a different item j between consecutive periods incurs",
+      "results": {
+        "agent": {
+          "solver": "agent",
+          "success": true,
+          "objective_value": 2131.01,
+          "optimality_gap_pct": 0.0,
+          "total_time_s": 64.4,
+          "tokens_combined": 9222,
+          "input_tokens": 6916,
+          "output_tokens": 2306,
+          "cost_displayed_usd": 0.05534,
+          "estimated_cost_usd": 0.00113,
+          "error": null
+        },
+        "llm": {
+          "solver": "llm",
+          "success": true,
+          "objective_value": 2131.01,
+          "optimality_gap_pct": 0.0,
+          "total_time_s": 51.4,
+          "tokens_combined": 3796,
+          "input_tokens": 2847,
+          "output_tokens": 949,
+          "estimated_cost_usd": 0.00066,
+          "n_llm_calls": 1,
+          "debug_count": 0,
+          "error": null
+        }
+      }
+    },
+    {
+      "problem_index": 28,
+      "problem_type": "SDST (Sequence-Dependent Setup Times/Costs)",
+      "category": "extension",
+      "known_optimal": 2835.05,
+      "question_preview": "A single machine produces 3 items (Item 0 to Item 2) over 5 periods (Period 0 to Period 4) and can produce exactly one item per period. The cost of changing the machine over from one item to another is sequence-dependent: switching from item i to a different item j between consecutive periods incurs",
+      "results": {
+        "agent": {
+          "solver": "agent",
+          "success": true,
+          "objective_value": 2835.05,
+          "optimality_gap_pct": 0.0,
+          "total_time_s": 93.2,
+          "tokens_combined": 9276,
+          "input_tokens": 6957,
+          "output_tokens": 2319,
+          "cost_displayed_usd": 0.05567,
+          "estimated_cost_usd": 0.001136,
+          "error": null
+        },
+        "llm": {
+          "solver": "llm",
+          "success": true,
+          "objective_value": 2835.05,
+          "optimality_gap_pct": 0.0,
+          "total_time_s": 34.4,
+          "tokens_combined": 4452,
+          "input_tokens": 3339,
+          "output_tokens": 1113,
+          "estimated_cost_usd": 0.00079,
+          "n_llm_calls": 1,
+          "debug_count": 0,
+          "error": null
+        }
+      }
+    },
+    {
+      "problem_index": 29,
+      "problem_type": "Perishable Lot Sizing (fixed shelf life)",
+      "category": "extension",
+      "known_optimal": 2052.79,
+      "question_preview": "Plan production of a single perishable product over 8 periods (Period 0 to Period 7). Any unit produced has a fixed shelf life of 2 periods: a unit made in period s can only be used to satisfy demand in periods s through s+1 and perishes afterwards. Minimise the total of fixed setup costs, unit prod",
+      "results": {
+        "agent": {
+          "solver": "agent",
+          "success": true,
+          "objective_value": 2052.79,
+          "optimality_gap_pct": 0.0,
+          "total_time_s": 54.9,
+          "tokens_combined": 8419,
+          "input_tokens": 6314,
+          "output_tokens": 2105,
+          "cost_displayed_usd": 0.05052,
+          "estimated_cost_usd": 0.001031,
+          "error": null
+        },
+        "llm": {
+          "solver": "llm",
+          "success": false,
+          "objective_value": null,
+          "optimality_gap_pct": null,
+          "total_time_s": 31.6,
+          "tokens_combined": 3094,
+          "input_tokens": 2320,
+          "output_tokens": 774,
+          "estimated_cost_usd": 0.00052,
+          "n_llm_calls": 1,
+          "debug_count": 0,
+          "error": "failed"
+        }
+      }
+    },
+    {
+      "problem_index": 30,
+      "problem_type": "Perishable Lot Sizing (fixed shelf life)",
+      "category": "extension",
+      "known_optimal": 2511.5,
+      "question_preview": "Plan production of a single perishable product over 9 periods (Period 0 to Period 8). Any unit produced has a fixed shelf life of 3 periods: a unit made in period s can only be used to satisfy demand in periods s through s+2 and perishes afterwards. Minimise the total of fixed setup costs, unit prod",
+      "results": {
+        "agent": {
+          "solver": "agent",
+          "success": true,
+          "objective_value": 2855.68,
+          "optimality_gap_pct": 13.7042,
+          "total_time_s": 246.5,
+          "tokens_combined": 7346,
+          "input_tokens": 5509,
+          "output_tokens": 1837,
+          "cost_displayed_usd": 0.04408,
+          "estimated_cost_usd": 0.0009,
+          "error": null
+        },
+        "llm": {
+          "solver": "llm",
+          "success": true,
+          "objective_value": 2855.68,
+          "optimality_gap_pct": 13.7042,
+          "total_time_s": 26.9,
+          "tokens_combined": 3467,
+          "input_tokens": 2600,
+          "output_tokens": 867,
+          "estimated_cost_usd": 0.0006,
+          "n_llm_calls": 1,
+          "debug_count": 0,
+          "error": null
+        }
+      }
+    },
+    {
+      "problem_index": 31,
+      "problem_type": "Lot Sizing with Remanufacturing (returns/recovery)",
+      "category": "extension",
+      "known_optimal": 2657.32,
+      "question_preview": "Plan a hybrid manufacturing/remanufacturing system for a single product over 7 periods (Period 0 to Period 6). Demand in each period can be met by manufacturing brand-new units or by remanufacturing returned used units (cores). Returned cores arrive every period, are stored in a returns inventory un",
+      "results": {
+        "agent": {
+          "solver": "agent",
+          "success": true,
+          "objective_value": 2657.32,
+          "optimality_gap_pct": 0.0,
+          "total_time_s": 37.5,
+          "tokens_combined": 6813,
+          "input_tokens": 5109,
+          "output_tokens": 1704,
+          "cost_displayed_usd": 0.0409,
+          "estimated_cost_usd": 0.000835,
+          "error": null
+        },
+        "llm": {
+          "solver": "llm",
+          "success": true,
+          "objective_value": 2657.32,
+          "optimality_gap_pct": 0.0,
+          "total_time_s": 10.2,
+          "tokens_combined": 2164,
+          "input_tokens": 1623,
+          "output_tokens": 541,
+          "estimated_cost_usd": 0.00034,
+          "n_llm_calls": 1,
+          "debug_count": 0,
+          "error": null
+        }
+      }
+    },
+    {
+      "problem_index": 32,
+      "problem_type": "Lot Sizing with Remanufacturing (returns/recovery)",
+      "category": "extension",
+      "known_optimal": 3394.74,
+      "question_preview": "Plan a hybrid manufacturing/remanufacturing system for a single product over 9 periods (Period 0 to Period 8). Demand in each period can be met by manufacturing brand-new units or by remanufacturing returned used units (cores). Returned cores arrive every period, are stored in a returns inventory un",
+      "results": {
+        "agent": {
+          "solver": "agent",
+          "success": true,
+          "objective_value": 3394.74,
+          "optimality_gap_pct": 0.0,
+          "total_time_s": 44.2,
+          "tokens_combined": 7609,
+          "input_tokens": 5706,
+          "output_tokens": 1903,
+          "cost_displayed_usd": 0.04568,
+          "estimated_cost_usd": 0.000932,
+          "error": null
+        },
+        "llm": {
+          "solver": "llm",
+          "success": true,
+          "objective_value": 3394.74,
+          "optimality_gap_pct": 0.0,
+          "total_time_s": 16.7,
+          "tokens_combined": 2534,
+          "input_tokens": 1900,
+          "output_tokens": 634,
+          "estimated_cost_usd": 0.00041,
+          "n_llm_calls": 1,
+          "debug_count": 0,
+          "error": null
+        }
+      }
+    },
+    {
+      "problem_index": 33,
+      "problem_type": "Green Lot Sizing (carbon emission cap)",
+      "category": "extension",
+      "known_optimal": 2426.11,
+      "question_preview": "Plan production of 3 items (Item 0 to Item 2) over 4 periods (Period 0 to Period 3) with no per-period machine capacity limit but subject to an overall carbon emission cap for the whole horizon. Each setup and each unit produced releases carbon, and total emissions across all items and periods must ",
+      "results": {
+        "agent": {
+          "solver": "agent",
+          "success": true,
+          "objective_value": 2426.11,
+          "optimality_gap_pct": 0.0,
+          "total_time_s": 60.0,
+          "tokens_combined": 6833,
+          "input_tokens": 5124,
+          "output_tokens": 1709,
+          "cost_displayed_usd": 0.04102,
+          "estimated_cost_usd": 0.000837,
+          "error": null
+        },
+        "llm": {
+          "solver": "llm",
+          "success": true,
+          "objective_value": 2426.11,
+          "optimality_gap_pct": 0.0,
+          "total_time_s": 10.3,
+          "tokens_combined": 2110,
+          "input_tokens": 1582,
+          "output_tokens": 528,
+          "estimated_cost_usd": 0.00033,
+          "n_llm_calls": 1,
+          "debug_count": 0,
+          "error": null
+        }
+      }
+    },
+    {
+      "problem_index": 34,
+      "problem_type": "Green Lot Sizing (carbon emission cap)",
+      "category": "extension",
+      "known_optimal": 4110.75,
+      "question_preview": "Plan production of 4 items (Item 0 to Item 3) over 4 periods (Period 0 to Period 3) with no per-period machine capacity limit but subject to an overall carbon emission cap for the whole horizon. Each setup and each unit produced releases carbon, and total emissions across all items and periods must ",
+      "results": {
+        "agent": {
+          "solver": "agent",
+          "success": true,
+          "objective_value": 4110.75,
+          "optimality_gap_pct": 0.0,
+          "total_time_s": 57.6,
+          "tokens_combined": 9433,
+          "input_tokens": 7074,
+          "output_tokens": 2359,
+          "cost_displayed_usd": 0.05661,
+          "estimated_cost_usd": 0.001156,
+          "error": null
+        },
+        "llm": {
+          "solver": "llm",
+          "success": true,
+          "objective_value": 4110.75,
+          "optimality_gap_pct": 0.0,
+          "total_time_s": 13.1,
+          "tokens_combined": 2174,
+          "input_tokens": 1630,
+          "output_tokens": 544,
+          "estimated_cost_usd": 0.00034,
+          "n_llm_calls": 1,
+          "debug_count": 0,
+          "error": null
+        }
+      }
+    },
+    {
+      "problem_index": 35,
+      "problem_type": "Multi-Echelon Lot Sizing (serial supply chain)",
+      "category": "extension",
+      "known_optimal": 3470.53,
+      "question_preview": "Plan ordering and inventory across a serial supply chain of 3 echelons over 6 periods (Period 0 to Period 5). Echelon 0 is the most upstream stocking point (supplier) and echelon 2 is the downstream point facing external customer demand; each echelon replenishes the next one downstream. Minimise the",
+      "results": {
+        "agent": {
+          "solver": "agent",
+          "success": true,
+          "objective_value": 3470.53,
+          "optimality_gap_pct": 0.0,
+          "total_time_s": 108.8,
+          "tokens_combined": 9470,
+          "input_tokens": 7102,
+          "output_tokens": 2368,
+          "cost_displayed_usd": 0.05683,
+          "estimated_cost_usd": 0.00116,
+          "error": null
+        },
+        "llm": {
+          "solver": "llm",
+          "success": true,
+          "objective_value": 3470.53,
+          "optimality_gap_pct": 0.0,
+          "total_time_s": 29.4,
+          "tokens_combined": 4472,
+          "input_tokens": 3354,
+          "output_tokens": 1118,
+          "estimated_cost_usd": 0.0008,
+          "n_llm_calls": 1,
+          "debug_count": 0,
+          "error": null
+        }
+      }
+    },
+    {
+      "problem_index": 36,
+      "problem_type": "Multi-Echelon Lot Sizing (serial supply chain)",
+      "category": "extension",
+      "known_optimal": 3570.22,
+      "question_preview": "Plan ordering and inventory across a serial supply chain of 4 echelons over 6 periods (Period 0 to Period 5). Echelon 0 is the most upstream stocking point (supplier) and echelon 3 is the downstream point facing external customer demand; each echelon replenishes the next one downstream. Minimise the",
+      "results": {
+        "agent": {
+          "solver": "agent",
+          "success": true,
+          "objective_value": 3570.22,
+          "optimality_gap_pct": 0.0,
+          "total_time_s": 72.3,
+          "tokens_combined": 7757,
+          "input_tokens": 5817,
+          "output_tokens": 1940,
+          "cost_displayed_usd": 0.04655,
+          "estimated_cost_usd": 0.00095,
+          "error": null
+        },
+        "llm": {
+          "solver": "llm",
+          "success": true,
+          "objective_value": 3570.22,
+          "optimality_gap_pct": 0.0,
+          "total_time_s": 39.0,
+          "tokens_combined": 2991,
+          "input_tokens": 2243,
+          "output_tokens": 748,
+          "estimated_cost_usd": 0.00051,
+          "n_llm_calls": 1,
+          "debug_count": 0,
+          "error": null
+        }
+      }
+    }
+  ],
+  "summary": {
+    "run_timestamp": "2026-07-06_full_run_reconstructed",
+    "dataset": "synthetic",
+    "n_problems": 36,
+    "note": "Reconstructed from terminal output. Agent n_llm_calls/debug_count not captured per-problem (run mean=3.2). Agent cost_displayed used wrong Sonnet fallback pricing; estimated_cost_usd is corrected to DeepSeek V4 Flash rates.",
+    "agent": {
+      "pass_rate": "34/36",
+      "total_cost_displayed_usd": 1.67145,
+      "total_cost_corrected_usd": 0.03412,
+      "total_time_s": 2486.7
+    },
+    "llm": {
+      "pass_rate": "30/36",
+      "total_cost_usd": 0.0144,
+      "total_time_s": 13.7
+    }
+  }
+}

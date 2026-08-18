@@ -1,0 +1,43 @@
+{
+  "problem_index": 15,
+  "problem_type": "JRP (Joint Replenishment Problem)",
+  "category": "multi-item",
+  "known_optimal": 1873.4,
+  "question_preview": "You coordinate replenishment of 4 items (Item 0 to Item 3) over 5 periods (Period 0 to Period 4) with no capacity limit. Whenever any item is ordered in a period a shared major setup cost is incurred (for example dispatching a truck), and in addition each ordered item incurs its own minor (item-spec",
+  "results": {
+    "agent": {
+      "solver": "agent",
+      "problem_type": "JRP (Joint Replenishment Problem)",
+      "category": "multi-item",
+      "known_optimal": 1873.4,
+      "success": true,
+      "objective_value": 1873.4,
+      "optimality_gap_pct": 0.0,
+      "solve_time_s": 0.374,
+      "total_time_s": 43.897,
+      "input_tokens": 5694,
+      "output_tokens": 1900,
+      "n_llm_calls": 3,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.00093,
+      "error": null
+    },
+    "llm": {
+      "solver": "llm",
+      "problem_type": "JRP (Joint Replenishment Problem)",
+      "category": "multi-item",
+      "known_optimal": 1873.4,
+      "success": true,
+      "objective_value": 1873.4,
+      "optimality_gap_pct": 0.0,
+      "solve_time_s": 0.495,
+      "total_time_s": 38.719,
+      "input_tokens": 838,
+      "output_tokens": 2875,
+      "n_llm_calls": 1,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.000646,
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "problem_index": 5,
+  "problem_type": "Multi-item capacitated lot sizing with shortages, batch production and changeover limits (DLS-mp-bp-cl-lc-sc)",
+  "category": "case-study",
+  "known_optimal": 59001,
+  "question_preview": "CASE STUDY (data partially in the paper): A food manufacturer produces 10 SKUs on a single production line over a 2-year horizon (104 weekly periods) and needs a production schedule minimising holding, shortage (backorder) and changeover/setup costs, subject to a weekly production capacity of 5,000 ",
+  "results": {
+    "agent": {
+      "solver": "agent",
+      "problem_type": "Multi-item capacitated lot sizing with shortages, batch production and changeover limits (DLS-mp-bp-cl-lc-sc)",
+      "category": "case-study",
+      "known_optimal": 59001,
+      "success": false,
+      "objective_value": null,
+      "optimality_gap_pct": null,
+      "solve_time_s": 0.0,
+      "total_time_s": 16.399,
+      "input_tokens": 718,
+      "output_tokens": 240,
+      "n_llm_calls": 3,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.000117,
+      "error": null
+    },
+    "llm": {
+      "solver": "llm",
+      "problem_type": "Multi-item capacitated lot sizing with shortages, batch production and changeover limits (DLS-mp-bp-cl-lc-sc)",
+      "category": "case-study",
+      "known_optimal": 59001,
+      "success": false,
+      "objective_value": null,
+      "optimality_gap_pct": null,
+      "solve_time_s": 60.018,
+      "total_time_s": 162.16,
+      "input_tokens": 983,
+      "output_tokens": 1478,
+      "n_llm_calls": 1,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.000386,
+      "error": "timeout"
+    }
+  }
+}

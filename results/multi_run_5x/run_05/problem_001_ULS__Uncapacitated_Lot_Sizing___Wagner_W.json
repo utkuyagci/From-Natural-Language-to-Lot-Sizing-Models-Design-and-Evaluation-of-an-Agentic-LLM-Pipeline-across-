@@ -1,0 +1,43 @@
+{
+  "problem_index": 1,
+  "problem_type": "ULS (Uncapacitated Lot Sizing / Wagner-Whitin)",
+  "category": "single-item",
+  "known_optimal": 1754.49,
+  "question_preview": "You manage production of a single product over a planning horizon of 6 periods (Period 0 through Period 5) with no capacity limit on production. The objective is to minimise the total cost made up of fixed setup costs, variable production costs and inventory holding costs while meeting a known, dete",
+  "results": {
+    "agent": {
+      "solver": "agent",
+      "problem_type": "ULS (Uncapacitated Lot Sizing / Wagner-Whitin)",
+      "category": "single-item",
+      "known_optimal": 1754.49,
+      "success": true,
+      "objective_value": 1754.49,
+      "optimality_gap_pct": 0.0,
+      "solve_time_s": 0.456,
+      "total_time_s": 28.092,
+      "input_tokens": 3954,
+      "output_tokens": 1319,
+      "n_llm_calls": 3,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.000646,
+      "error": null
+    },
+    "llm": {
+      "solver": "llm",
+      "problem_type": "ULS (Uncapacitated Lot Sizing / Wagner-Whitin)",
+      "category": "single-item",
+      "known_optimal": 1754.49,
+      "success": true,
+      "objective_value": 1754.49,
+      "optimality_gap_pct": 0.0,
+      "solve_time_s": 0.357,
+      "total_time_s": 31.605,
+      "input_tokens": 841,
+      "output_tokens": 694,
+      "n_llm_calls": 1,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.000218,
+      "error": null
+    }
+  }
+}

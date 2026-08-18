@@ -1,0 +1,36 @@
+{
+  "problem_index": 34,
+  "problem_type": "Green Lot Sizing (carbon emission cap)",
+  "category": "extension",
+  "known_optimal": 4110.75,
+  "question_preview": "Plan production of 4 items (Item 0 to Item 3) over 4 periods (Period 0 to Period 3) with no per-period machine capacity limit but subject to an overall carbon emission cap for the whole horizon. Each setup and each unit produced releases carbon, and total emissions across all items and periods must ",
+  "results": {
+    "agent": {
+      "solver": "agent",
+      "success": true,
+      "objective_value": 4110.75,
+      "optimality_gap_pct": 0.0,
+      "total_time_s": 57.6,
+      "tokens_combined": 9433,
+      "input_tokens": 7074,
+      "output_tokens": 2359,
+      "cost_displayed_usd": 0.05661,
+      "estimated_cost_usd": 0.001156,
+      "error": null
+    },
+    "llm": {
+      "solver": "llm",
+      "success": true,
+      "objective_value": 4110.75,
+      "optimality_gap_pct": 0.0,
+      "total_time_s": 13.1,
+      "tokens_combined": 2174,
+      "input_tokens": 1630,
+      "output_tokens": 544,
+      "estimated_cost_usd": 0.00034,
+      "n_llm_calls": 1,
+      "debug_count": 0,
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "run_timestamp": "2026-07-13T18:18:25.093874",
+  "dataset": "synthetic",
+  "n_problems": 36,
+  "agent": {
+    "pass_rate": "33/36",
+    "total_cost_usd": 0.03481,
+    "total_time_s": 3636.6
+  },
+  "llm": {
+    "pass_rate": "32/36",
+    "total_cost_usd": 0.01354,
+    "total_time_s": 822.6
+  }
+}

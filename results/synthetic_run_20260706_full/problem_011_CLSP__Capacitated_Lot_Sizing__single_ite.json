@@ -1,0 +1,36 @@
+{
+  "problem_index": 11,
+  "problem_type": "CLSP (Capacitated Lot Sizing, single item)",
+  "category": "single-item",
+  "known_optimal": 3934.58,
+  "question_preview": "Plan production of a single product over 10 periods (Period 0 to Period 9) subject to a finite production capacity in each period, which may force you to build stock ahead of demand. Minimise total fixed setup costs, variable production costs and inventory holding costs while meeting all demand on t",
+  "results": {
+    "agent": {
+      "solver": "agent",
+      "success": true,
+      "objective_value": 3934.58,
+      "optimality_gap_pct": 0.0,
+      "total_time_s": 52.1,
+      "tokens_combined": 6447,
+      "input_tokens": 4835,
+      "output_tokens": 1612,
+      "cost_displayed_usd": 0.0387,
+      "estimated_cost_usd": 0.00079,
+      "error": null
+    },
+    "llm": {
+      "solver": "llm",
+      "success": true,
+      "objective_value": 3934.58,
+      "optimality_gap_pct": 0.0,
+      "total_time_s": 29.2,
+      "tokens_combined": 1546,
+      "input_tokens": 1159,
+      "output_tokens": 387,
+      "estimated_cost_usd": 0.00022,
+      "n_llm_calls": 1,
+      "debug_count": 0,
+      "error": null
+    }
+  }
+}

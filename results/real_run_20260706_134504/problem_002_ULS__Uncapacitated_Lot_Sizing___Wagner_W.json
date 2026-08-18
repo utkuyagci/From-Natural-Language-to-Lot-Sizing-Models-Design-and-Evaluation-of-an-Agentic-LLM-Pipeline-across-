@@ -1,0 +1,43 @@
+{
+  "problem_index": 2,
+  "problem_type": "ULS (Uncapacitated Lot Sizing / Wagner-Whitin)",
+  "category": "single-item",
+  "known_optimal": 248,
+  "question_preview": "A shop assembles valve casings and must plan production over 4 weeks (Period 0 through Period 3) with no capacity limit. The net requirements (demands) per week are: 52, 87, 23, 56. Each production run incurs a fixed setup cost of 75, and end-of-week inventory is charged a holding cost of 1 per unit",
+  "results": {
+    "agent": {
+      "solver": "agent",
+      "problem_type": "ULS (Uncapacitated Lot Sizing / Wagner-Whitin)",
+      "category": "single-item",
+      "known_optimal": 248,
+      "success": true,
+      "objective_value": 248.0,
+      "optimality_gap_pct": 0.0,
+      "solve_time_s": 0.185,
+      "total_time_s": 36.072,
+      "input_tokens": 3686,
+      "output_tokens": 1230,
+      "n_llm_calls": 3,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.000602,
+      "error": null
+    },
+    "llm": {
+      "solver": "llm",
+      "problem_type": "ULS (Uncapacitated Lot Sizing / Wagner-Whitin)",
+      "category": "single-item",
+      "known_optimal": 248,
+      "success": true,
+      "objective_value": 248.0,
+      "optimality_gap_pct": 0.0,
+      "solve_time_s": 0.192,
+      "total_time_s": 37.874,
+      "input_tokens": 659,
+      "output_tokens": 520,
+      "n_llm_calls": 1,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.000167,
+      "error": null
+    }
+  }
+}

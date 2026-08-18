@@ -1,0 +1,36 @@
+{
+  "problem_index": 36,
+  "problem_type": "Multi-Echelon Lot Sizing (serial supply chain)",
+  "category": "extension",
+  "known_optimal": 3570.22,
+  "question_preview": "Plan ordering and inventory across a serial supply chain of 4 echelons over 6 periods (Period 0 to Period 5). Echelon 0 is the most upstream stocking point (supplier) and echelon 3 is the downstream point facing external customer demand; each echelon replenishes the next one downstream. Minimise the",
+  "results": {
+    "agent": {
+      "solver": "agent",
+      "success": true,
+      "objective_value": 3570.22,
+      "optimality_gap_pct": 0.0,
+      "total_time_s": 72.3,
+      "tokens_combined": 7757,
+      "input_tokens": 5817,
+      "output_tokens": 1940,
+      "cost_displayed_usd": 0.04655,
+      "estimated_cost_usd": 0.00095,
+      "error": null
+    },
+    "llm": {
+      "solver": "llm",
+      "success": true,
+      "objective_value": 3570.22,
+      "optimality_gap_pct": 0.0,
+      "total_time_s": 39.0,
+      "tokens_combined": 2991,
+      "input_tokens": 2243,
+      "output_tokens": 748,
+      "estimated_cost_usd": 0.00051,
+      "n_llm_calls": 1,
+      "debug_count": 0,
+      "error": null
+    }
+  }
+}

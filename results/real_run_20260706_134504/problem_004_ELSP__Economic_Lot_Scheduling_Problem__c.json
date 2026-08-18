@@ -1,0 +1,43 @@
+{
+  "problem_index": 4,
+  "problem_type": "ELSP (Economic Lot Scheduling Problem, common-cycle)",
+  "category": "multi-item",
+  "known_optimal": 41.17,
+  "question_preview": "A metal stamping facility must produce 10 different stamped parts (Item 1 to Item 10) on a single stamping press to meet constant, continuous, deterministic demand; the press can make only one part at a time and backlogging is not allowed. Find a cyclic production schedule minimising the long-run av",
+  "results": {
+    "agent": {
+      "solver": "agent",
+      "problem_type": "ELSP (Economic Lot Scheduling Problem, common-cycle)",
+      "category": "multi-item",
+      "known_optimal": 41.17,
+      "success": true,
+      "objective_value": 41.165723,
+      "optimality_gap_pct": 0.0104,
+      "solve_time_s": 0.314,
+      "total_time_s": 51.879,
+      "input_tokens": 3427,
+      "output_tokens": 1144,
+      "n_llm_calls": 3,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.00056,
+      "error": null
+    },
+    "llm": {
+      "solver": "llm",
+      "problem_type": "ELSP (Economic Lot Scheduling Problem, common-cycle)",
+      "category": "multi-item",
+      "known_optimal": 41.17,
+      "success": true,
+      "objective_value": 41.165735,
+      "optimality_gap_pct": 0.0104,
+      "solve_time_s": 0.243,
+      "total_time_s": 34.688,
+      "input_tokens": 985,
+      "output_tokens": 1727,
+      "n_llm_calls": 1,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.000435,
+      "error": null
+    }
+  }
+}

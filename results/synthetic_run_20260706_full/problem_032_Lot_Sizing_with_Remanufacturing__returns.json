@@ -1,0 +1,36 @@
+{
+  "problem_index": 32,
+  "problem_type": "Lot Sizing with Remanufacturing (returns/recovery)",
+  "category": "extension",
+  "known_optimal": 3394.74,
+  "question_preview": "Plan a hybrid manufacturing/remanufacturing system for a single product over 9 periods (Period 0 to Period 8). Demand in each period can be met by manufacturing brand-new units or by remanufacturing returned used units (cores). Returned cores arrive every period, are stored in a returns inventory un",
+  "results": {
+    "agent": {
+      "solver": "agent",
+      "success": true,
+      "objective_value": 3394.74,
+      "optimality_gap_pct": 0.0,
+      "total_time_s": 44.2,
+      "tokens_combined": 7609,
+      "input_tokens": 5706,
+      "output_tokens": 1903,
+      "cost_displayed_usd": 0.04568,
+      "estimated_cost_usd": 0.000932,
+      "error": null
+    },
+    "llm": {
+      "solver": "llm",
+      "success": true,
+      "objective_value": 3394.74,
+      "optimality_gap_pct": 0.0,
+      "total_time_s": 16.7,
+      "tokens_combined": 2534,
+      "input_tokens": 1900,
+      "output_tokens": 634,
+      "estimated_cost_usd": 0.00041,
+      "n_llm_calls": 1,
+      "debug_count": 0,
+      "error": null
+    }
+  }
+}

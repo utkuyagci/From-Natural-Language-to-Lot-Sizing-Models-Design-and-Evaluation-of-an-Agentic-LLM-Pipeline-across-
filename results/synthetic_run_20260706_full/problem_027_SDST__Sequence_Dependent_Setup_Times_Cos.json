@@ -1,0 +1,36 @@
+{
+  "problem_index": 27,
+  "problem_type": "SDST (Sequence-Dependent Setup Times/Costs)",
+  "category": "extension",
+  "known_optimal": 2131.01,
+  "question_preview": "A single machine produces 3 items (Item 0 to Item 2) over 4 periods (Period 0 to Period 3) and can produce exactly one item per period. The cost of changing the machine over from one item to another is sequence-dependent: switching from item i to a different item j between consecutive periods incurs",
+  "results": {
+    "agent": {
+      "solver": "agent",
+      "success": true,
+      "objective_value": 2131.01,
+      "optimality_gap_pct": 0.0,
+      "total_time_s": 64.4,
+      "tokens_combined": 9222,
+      "input_tokens": 6916,
+      "output_tokens": 2306,
+      "cost_displayed_usd": 0.05534,
+      "estimated_cost_usd": 0.00113,
+      "error": null
+    },
+    "llm": {
+      "solver": "llm",
+      "success": true,
+      "objective_value": 2131.01,
+      "optimality_gap_pct": 0.0,
+      "total_time_s": 51.4,
+      "tokens_combined": 3796,
+      "input_tokens": 2847,
+      "output_tokens": 949,
+      "estimated_cost_usd": 0.00066,
+      "n_llm_calls": 1,
+      "debug_count": 0,
+      "error": null
+    }
+  }
+}

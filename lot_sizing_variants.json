@@ -1,0 +1,506 @@
+[
+  {
+    "en_question": "You manage production of a single product over a planning horizon of 6 periods (Period 0 through Period 5) with no capacity limit on production. The objective is to minimise the total cost made up of fixed setup costs, variable production costs and inventory holding costs while meeting a known, deterministic demand in every period. In each period you decide whether to set up production (a binary decision), how many units to produce (a continuous, non-negative quantity) and how much inventory to carry into the next period. The deterministic demands per period are: 29, 49, 49, 80, 69, 31. A fixed setup cost is incurred whenever production takes place in a period; these setup costs are 130, 124, 135, 144, 94, 148 for the respective periods. The variable production costs per unit are 2.49, 4.95, 3.05, 4.64, 4.59, 2.82, and the holding costs per unit of end-of-period inventory are 1.46, 2.68, 2.97, 2.92, 1.28, 2.79. The inventory balance requires that the inventory carried in from the previous period plus the amount produced in the current period equals the current demand plus the inventory carried out. Production in a period is only allowed if the setup variable for that period is active (linked through a big-M of 307, the total demand). Starting inventory is zero and the ending inventory after the last period must also be zero. Production quantities and inventory levels must be non-negative and the setup decisions are binary. Determine the production plan that minimises the total setup, production and holding cost.",
+    "en_answer": 1754.49,
+    "problem_type": "ULS (Uncapacitated Lot Sizing / Wagner-Whitin)",
+    "difficulty": "O(T^2) (polynomial, exact DP)",
+    "category": "single-item",
+    "key_features": [
+      "single item",
+      "uncapacitated",
+      "deterministic demand",
+      "setup + holding cost",
+      "zero-inventory property holds"
+    ]
+  },
+  {
+    "en_question": "You manage production of a single product over a planning horizon of 8 periods (Period 0 through Period 7) with no capacity limit on production. The objective is to minimise the total cost made up of fixed setup costs, variable production costs and inventory holding costs while meeting a known, deterministic demand in every period. In each period you decide whether to set up production (a binary decision), how many units to produce (a continuous, non-negative quantity) and how much inventory to carry into the next period. The deterministic demands per period are: 57, 74, 32, 78, 54, 79, 42, 49. A fixed setup cost is incurred whenever production takes place in a period; these setup costs are 86, 144, 107, 157, 108, 116, 142, 107 for the respective periods. The variable production costs per unit are 3.32, 3.75, 3.02, 2.64, 3.78, 4.15, 2.77, 5.15, and the holding costs per unit of end-of-period inventory are 1.48, 2.58, 1.84, 1.13, 1.94, 1.42, 2.3, 2.25. The inventory balance requires that the inventory carried in from the previous period plus the amount produced in the current period equals the current demand plus the inventory carried out. Production in a period is only allowed if the setup variable for that period is active (linked through a big-M of 465, the total demand). Starting inventory is zero and the ending inventory after the last period must also be zero. Production quantities and inventory levels must be non-negative and the setup decisions are binary. Determine the production plan that minimises the total setup, production and holding cost.",
+    "en_answer": 2351.2,
+    "problem_type": "ULS (Uncapacitated Lot Sizing / Wagner-Whitin)",
+    "difficulty": "O(T^2) (polynomial, exact DP)",
+    "category": "single-item",
+    "key_features": [
+      "single item",
+      "uncapacitated",
+      "deterministic demand",
+      "setup + holding cost",
+      "zero-inventory property holds"
+    ]
+  },
+  {
+    "en_question": "You manage production of a single product over a planning horizon of 10 periods (Period 0 through Period 9) with no capacity limit on production. The objective is to minimise the total cost made up of fixed setup costs, variable production costs and inventory holding costs while meeting a known, deterministic demand in every period. In each period you decide whether to set up production (a binary decision), how many units to produce (a continuous, non-negative quantity) and how much inventory to carry into the next period. The deterministic demands per period are: 29, 63, 59, 42, 30, 55, 65, 62, 58, 31. A fixed setup cost is incurred whenever production takes place in a period; these setup costs are 129, 117, 159, 134, 152, 154, 85, 147, 149, 159 for the respective periods. The variable production costs per unit are 4.99, 5.54, 2.74, 5.16, 3.77, 4.04, 2.34, 2.21, 2.74, 4.3, and the holding costs per unit of end-of-period inventory are 2.8, 2.67, 2.43, 2.05, 1.98, 1.82, 1.96, 1.14, 2.22, 2.66. The inventory balance requires that the inventory carried in from the previous period plus the amount produced in the current period equals the current demand plus the inventory carried out. Production in a period is only allowed if the setup variable for that period is active (linked through a big-M of 494, the total demand). Starting inventory is zero and the ending inventory after the last period must also be zero. Production quantities and inventory levels must be non-negative and the setup decisions are binary. Determine the production plan that minimises the total setup, production and holding cost.",
+    "en_answer": 2746.97,
+    "problem_type": "ULS (Uncapacitated Lot Sizing / Wagner-Whitin)",
+    "difficulty": "O(T^2) (polynomial, exact DP)",
+    "category": "single-item",
+    "key_features": [
+      "single item",
+      "uncapacitated",
+      "deterministic demand",
+      "setup + holding cost",
+      "zero-inventory property holds"
+    ]
+  },
+  {
+    "en_question": "You plan production of a single product over 6 periods (Period 0 to Period 5) with no production capacity limit, but unmet demand may be backlogged (postponed) to a later period at a penalty rather than being lost. Minimise the total of fixed setup costs, variable production costs, inventory holding costs and backlogging penalties while satisfying all demand by the end of the horizon. In each period decide whether to set up (binary), how much to produce (continuous, non-negative), how much inventory to carry forward and how much demand to backlog. Demands per period are: 65, 49, 79, 66, 64, 67. Setup costs per period are 107, 89, 157, 95, 128, 139; unit production costs are 5.56, 5.49, 2.47, 2.33, 2.89, 5.31; unit holding costs are 1.05, 1.45, 1.21, 1.26, 2.05, 1.37; and unit backlogging penalties are 6.64, 7.93, 7.89, 6.66, 8.14, 7.29. The flow balance is: inventory carried in minus backlog carried in plus production equals demand plus inventory carried out minus backlog carried out. Production may occur only when the period's setup is active (big-M = 390). Starting inventory and starting backlog are zero, and both ending inventory and ending backlog after the final period must be zero (all demand must ultimately be served). All quantities are non-negative and setup decisions are binary.",
+    "en_answer": 2000.84,
+    "problem_type": "ULS-B (Uncapacitated Lot Sizing with Backlogging)",
+    "difficulty": "O(T^2) (polynomial, exact DP)",
+    "category": "single-item",
+    "key_features": [
+      "single item",
+      "uncapacitated",
+      "backlogging allowed",
+      "setup + holding + backlog cost"
+    ]
+  },
+  {
+    "en_question": "You plan production of a single product over 8 periods (Period 0 to Period 7) with no production capacity limit, but unmet demand may be backlogged (postponed) to a later period at a penalty rather than being lost. Minimise the total of fixed setup costs, variable production costs, inventory holding costs and backlogging penalties while satisfying all demand by the end of the horizon. In each period decide whether to set up (binary), how much to produce (continuous, non-negative), how much inventory to carry forward and how much demand to backlog. Demands per period are: 21, 75, 32, 66, 69, 34, 45, 41. Setup costs per period are 80, 96, 82, 101, 93, 98, 95, 89; unit production costs are 4.62, 3.32, 4.58, 5.45, 4.33, 3.56, 3.29, 4.49; unit holding costs are 2.26, 1.82, 1.93, 2.07, 1.52, 1.36, 2.14, 1.2; and unit backlogging penalties are 7.39, 8.21, 8.31, 6.01, 6.66, 8.69, 6.4, 8.97. The flow balance is: inventory carried in minus backlog carried in plus production equals demand plus inventory carried out minus backlog carried out. Production may occur only when the period's setup is active (big-M = 383). Starting inventory and starting backlog are zero, and both ending inventory and ending backlog after the final period must be zero (all demand must ultimately be served). All quantities are non-negative and setup decisions are binary.",
+    "en_answer": 2203.55,
+    "problem_type": "ULS-B (Uncapacitated Lot Sizing with Backlogging)",
+    "difficulty": "O(T^2) (polynomial, exact DP)",
+    "category": "single-item",
+    "key_features": [
+      "single item",
+      "uncapacitated",
+      "backlogging allowed",
+      "setup + holding + backlog cost"
+    ]
+  },
+  {
+    "en_question": "You plan production of a single product over 10 periods (Period 0 to Period 9) with no production capacity limit, but unmet demand may be backlogged (postponed) to a later period at a penalty rather than being lost. Minimise the total of fixed setup costs, variable production costs, inventory holding costs and backlogging penalties while satisfying all demand by the end of the horizon. In each period decide whether to set up (binary), how much to produce (continuous, non-negative), how much inventory to carry forward and how much demand to backlog. Demands per period are: 76, 57, 42, 57, 70, 26, 80, 20, 39, 53. Setup costs per period are 153, 122, 117, 100, 124, 101, 98, 92, 130, 124; unit production costs are 5.72, 5.39, 4.46, 5.32, 3.99, 5.49, 4.71, 4.83, 2.73, 3.24; unit holding costs are 2.83, 2.98, 2.83, 1.12, 1.65, 2.65, 2.88, 1.72, 2.45, 2.35; and unit backlogging penalties are 5.74, 8.36, 8.3, 8.73, 8.83, 8.52, 7.27, 7.52, 6.96, 7.48. The flow balance is: inventory carried in minus backlog carried in plus production equals demand plus inventory carried out minus backlog carried out. Production may occur only when the period's setup is active (big-M = 520). Starting inventory and starting backlog are zero, and both ending inventory and ending backlog after the final period must be zero (all demand must ultimately be served). All quantities are non-negative and setup decisions are binary.",
+    "en_answer": 3412.06,
+    "problem_type": "ULS-B (Uncapacitated Lot Sizing with Backlogging)",
+    "difficulty": "O(T^2) (polynomial, exact DP)",
+    "category": "single-item",
+    "key_features": [
+      "single item",
+      "uncapacitated",
+      "backlogging allowed",
+      "setup + holding + backlog cost"
+    ]
+  },
+  {
+    "en_question": "Plan production of a single product over 6 periods (Period 0 to Period 5) with unlimited capacity, where any demand that is not met in its own period is permanently lost (no backlogging) at a lost-sales penalty per unit. Minimise the sum of fixed setup costs, variable production costs, inventory holding costs and lost-sales penalties. Each period you decide whether to set up (binary), how much to produce (continuous, non-negative), how much inventory to carry forward and how much demand to leave unmet (lost). Demands per period are: 65, 77, 50, 21, 55, 80. Setup costs are 147, 140, 87, 113, 88, 104; unit production costs are 5.24, 3.98, 3.75, 4.96, 3.13, 2.89; unit holding costs are 1.94, 2.43, 2.3, 1.36, 1.73, 1.7; and unit lost-sales penalties are 9.73, 9.99, 13.19, 8.84, 8.51, 8.56. The balance is: inventory carried in plus production equals demand minus lost sales plus inventory carried out. The lost sales in a period cannot exceed that period's demand. Production may occur only if the period's setup is active (big-M = 348). Starting and ending inventory are zero. All quantities are non-negative and setup variables are binary.",
+    "en_answer": 1930.96,
+    "problem_type": "ULS-LS (Uncapacitated Lot Sizing with Lost Sales)",
+    "difficulty": "O(T^2) (polynomial, exact DP)",
+    "category": "single-item",
+    "key_features": [
+      "single item",
+      "uncapacitated",
+      "lost sales (no backlog)",
+      "setup + holding + lost-sales cost"
+    ]
+  },
+  {
+    "en_question": "Plan production of a single product over 8 periods (Period 0 to Period 7) with unlimited capacity, where any demand that is not met in its own period is permanently lost (no backlogging) at a lost-sales penalty per unit. Minimise the sum of fixed setup costs, variable production costs, inventory holding costs and lost-sales penalties. Each period you decide whether to set up (binary), how much to produce (continuous, non-negative), how much inventory to carry forward and how much demand to leave unmet (lost). Demands per period are: 35, 59, 57, 69, 66, 62, 47, 50. Setup costs are 119, 97, 134, 149, 95, 112, 117, 156; unit production costs are 2.14, 4.64, 5.7, 5.38, 2.76, 5.63, 2.77, 2.61; unit holding costs are 2.07, 1.49, 1.23, 2.91, 1.13, 1.38, 1.92, 1.18; and unit lost-sales penalties are 9.64, 10.61, 12.93, 8.43, 9.85, 13.51, 12.84, 13.53. The balance is: inventory carried in plus production equals demand minus lost sales plus inventory carried out. The lost sales in a period cannot exceed that period's demand. Production may occur only if the period's setup is active (big-M = 445). Starting and ending inventory are zero. All quantities are non-negative and setup variables are binary.",
+    "en_answer": 2245.39,
+    "problem_type": "ULS-LS (Uncapacitated Lot Sizing with Lost Sales)",
+    "difficulty": "O(T^2) (polynomial, exact DP)",
+    "category": "single-item",
+    "key_features": [
+      "single item",
+      "uncapacitated",
+      "lost sales (no backlog)",
+      "setup + holding + lost-sales cost"
+    ]
+  },
+  {
+    "en_question": "Plan production of a single product over 6 periods (Period 0 to Period 5) subject to a finite production capacity in each period, which may force you to build stock ahead of demand. Minimise total fixed setup costs, variable production costs and inventory holding costs while meeting all demand on time. In each period decide whether to set up (binary), the production quantity (continuous, non-negative) and the ending inventory. Demands per period are: 38, 75, 82, 35, 86, 72. Setup costs are 169, 213, 155, 168, 145, 130; unit production costs are 3.2, 2.72, 4.84, 3.27, 2.45, 2.34; unit holding costs are 2.12, 1.84, 2.07, 2.32, 2.72, 1.43. The per-period production capacities are 108, 101, 109, 105, 100, 111; production in a period cannot exceed its capacity and is zero unless the setup variable is active. The inventory balance is: inventory carried in plus production equals demand plus inventory carried out. Starting inventory is zero and ending inventory after the last period must be zero. All quantities are non-negative and setup variables are binary.",
+    "en_answer": 2148.23,
+    "problem_type": "CLSP (Capacitated Lot Sizing, single item)",
+    "difficulty": "NP-hard",
+    "category": "single-item",
+    "key_features": [
+      "single item",
+      "per-period capacity",
+      "deterministic demand",
+      "zero-inventory property fails",
+      "cross-period coupling"
+    ]
+  },
+  {
+    "en_question": "Plan production of a single product over 8 periods (Period 0 to Period 7) subject to a finite production capacity in each period, which may force you to build stock ahead of demand. Minimise total fixed setup costs, variable production costs and inventory holding costs while meeting all demand on time. In each period decide whether to set up (binary), the production quantity (continuous, non-negative) and the ending inventory. Demands per period are: 47, 44, 59, 58, 65, 33, 36, 44. Setup costs are 184, 183, 158, 192, 186, 130, 150, 177; unit production costs are 4.02, 3.71, 4.66, 5.65, 3.23, 4.91, 5.52, 3.27; unit holding costs are 2.04, 2.26, 1.02, 1.67, 1.41, 2.2, 1.36, 1.81. The per-period production capacities are 77, 81, 67, 72, 68, 78, 65, 82; production in a period cannot exceed its capacity and is zero unless the setup variable is active. The inventory balance is: inventory carried in plus production equals demand plus inventory carried out. Starting inventory is zero and ending inventory after the last period must be zero. All quantities are non-negative and setup variables are binary.",
+    "en_answer": 2841.62,
+    "problem_type": "CLSP (Capacitated Lot Sizing, single item)",
+    "difficulty": "NP-hard",
+    "category": "single-item",
+    "key_features": [
+      "single item",
+      "per-period capacity",
+      "deterministic demand",
+      "zero-inventory property fails",
+      "cross-period coupling"
+    ]
+  },
+  {
+    "en_question": "Plan production of a single product over 10 periods (Period 0 to Period 9) subject to a finite production capacity in each period, which may force you to build stock ahead of demand. Minimise total fixed setup costs, variable production costs and inventory holding costs while meeting all demand on time. In each period decide whether to set up (binary), the production quantity (continuous, non-negative) and the ending inventory. Demands per period are: 89, 54, 80, 82, 68, 45, 56, 60, 75, 47. Setup costs are 201, 189, 208, 129, 189, 173, 184, 160, 215, 125; unit production costs are 2.47, 4.06, 2.32, 3.77, 2.05, 5.57, 5.8, 5.17, 2.93, 3.15; unit holding costs are 1.73, 1.22, 1.81, 2.12, 2.75, 1.55, 2.81, 2.36, 1.25, 1.52. The per-period production capacities are 101, 93, 95, 91, 97, 95, 97, 94, 110, 96; production in a period cannot exceed its capacity and is zero unless the setup variable is active. The inventory balance is: inventory carried in plus production equals demand plus inventory carried out. Starting inventory is zero and ending inventory after the last period must be zero. All quantities are non-negative and setup variables are binary.",
+    "en_answer": 3934.58,
+    "problem_type": "CLSP (Capacitated Lot Sizing, single item)",
+    "difficulty": "NP-hard",
+    "category": "single-item",
+    "key_features": [
+      "single item",
+      "per-period capacity",
+      "deterministic demand",
+      "zero-inventory property fails",
+      "cross-period coupling"
+    ]
+  },
+  {
+    "en_question": "Plan production of a single product on one machine over 6 periods (Period 0 to Period 5) with limited per-period capacity, distinguishing between keeping the machine running and starting it from cold. A setup cost is charged whenever the machine is on in a period, and an additional startup cost is charged whenever the machine is switched on after having been off in the previous period. Minimise the total of setup costs, startup costs, unit production costs and inventory holding costs while meeting demand. Demands per period are: 82, 90, 43, 88, 90, 50. The 'machine-on' setup costs are 163, 124, 150, 153, 178, 121; the startup costs are 90, 62, 94, 76, 85, 64; unit production costs are 2.73, 3.85, 5.29, 4.86, 3.51, 5.23; unit holding costs are 2.45, 2.55, 2.0, 1.07, 2.36, 2.36; and per-period capacities are 114, 102, 91, 101, 103, 97. Production cannot exceed capacity and is zero unless the machine is on. A startup must be triggered (its binary variable set to one) whenever the machine is on in a period but was off in the previous one; the machine is considered off before Period 0. The inventory balance is the usual carry-in plus production equals demand plus carry-out. Starting and ending inventory are zero. All quantities are non-negative and the machine-on and startup decisions are binary.",
+    "en_answer": 2781.91,
+    "problem_type": "CLSP-ST (Capacitated Lot Sizing with Startup Costs)",
+    "difficulty": "NP-hard",
+    "category": "single-item",
+    "key_features": [
+      "single item",
+      "per-period capacity",
+      "machine on/off state",
+      "startup cost on cold start",
+      "setup + startup + holding cost"
+    ]
+  },
+  {
+    "en_question": "Plan production of a single product on one machine over 8 periods (Period 0 to Period 7) with limited per-period capacity, distinguishing between keeping the machine running and starting it from cold. A setup cost is charged whenever the machine is on in a period, and an additional startup cost is charged whenever the machine is switched on after having been off in the previous period. Minimise the total of setup costs, startup costs, unit production costs and inventory holding costs while meeting demand. Demands per period are: 60, 83, 72, 67, 69, 49, 74, 59. The 'machine-on' setup costs are 153, 120, 146, 128, 167, 158, 103, 149; the startup costs are 88, 65, 96, 79, 79, 66, 72, 62; unit production costs are 2.91, 4.41, 5.7, 2.67, 3.81, 3.38, 4.44, 3.02; unit holding costs are 1.13, 2.35, 1.61, 2.29, 2.81, 2.16, 2.82, 2.61; and per-period capacities are 84, 89, 99, 94, 83, 103, 99, 93. Production cannot exceed capacity and is zero unless the machine is on. A startup must be triggered (its binary variable set to one) whenever the machine is on in a period but was off in the previous one; the machine is considered off before Period 0. The inventory balance is the usual carry-in plus production equals demand plus carry-out. Starting and ending inventory are zero. All quantities are non-negative and the machine-on and startup decisions are binary.",
+    "en_answer": 3268.29,
+    "problem_type": "CLSP-ST (Capacitated Lot Sizing with Startup Costs)",
+    "difficulty": "NP-hard",
+    "category": "single-item",
+    "key_features": [
+      "single item",
+      "per-period capacity",
+      "machine on/off state",
+      "startup cost on cold start",
+      "setup + startup + holding cost"
+    ]
+  },
+  {
+    "en_question": "You coordinate replenishment of 3 items (Item 0 to Item 2) over 5 periods (Period 0 to Period 4) with no capacity limit. Whenever any item is ordered in a period a shared major setup cost is incurred (for example dispatching a truck), and in addition each ordered item incurs its own minor (item-specific) setup cost. Minimise the total of major setup costs, minor setup costs and inventory holding costs while meeting every item's demand. The major (joint) setup cost is 276 and is charged once in any period in which at least one item is replenished. The minor setup costs per item are 48, 49, 57, charged whenever the corresponding item is ordered. Unit holding costs per item are 1.68, 1.39, 1.77. Demands per item and period are: Item 0: 16, 56, 32, 16, 45; Item 1: 50, 37, 30, 42, 16; Item 2: 19, 34, 23, 53, 34. For each item and period decide whether to order it (binary), how much to order (continuous, non-negative) and the ending inventory; for each period decide whether the major setup is incurred (binary). An item can be ordered in a period only if the major setup is active in that period. Each item satisfies the usual inventory balance, starts with zero inventory and must end with zero inventory. All quantities are non-negative and all setup decisions are binary.",
+    "en_answer": 1496.05,
+    "problem_type": "JRP (Joint Replenishment Problem)",
+    "difficulty": "NP-hard",
+    "category": "multi-item",
+    "key_features": [
+      "multiple items",
+      "shared major setup cost",
+      "item-specific minor setups",
+      "coordinated replenishment",
+      "uncapacitated"
+    ]
+  },
+  {
+    "en_question": "You coordinate replenishment of 4 items (Item 0 to Item 3) over 5 periods (Period 0 to Period 4) with no capacity limit. Whenever any item is ordered in a period a shared major setup cost is incurred (for example dispatching a truck), and in addition each ordered item incurs its own minor (item-specific) setup cost. Minimise the total of major setup costs, minor setup costs and inventory holding costs while meeting every item's demand. The major (joint) setup cost is 177 and is charged once in any period in which at least one item is replenished. The minor setup costs per item are 35, 80, 59, 55, charged whenever the corresponding item is ordered. Unit holding costs per item are 1.22, 2.5, 2.94, 1.6. Demands per item and period are: Item 0: 30, 51, 21, 36, 57; Item 1: 30, 55, 54, 18, 24; Item 2: 48, 48, 58, 48, 33; Item 3: 52, 19, 49, 38, 36. For each item and period decide whether to order it (binary), how much to order (continuous, non-negative) and the ending inventory; for each period decide whether the major setup is incurred (binary). An item can be ordered in a period only if the major setup is active in that period. Each item satisfies the usual inventory balance, starts with zero inventory and must end with zero inventory. All quantities are non-negative and all setup decisions are binary.",
+    "en_answer": 1873.4,
+    "problem_type": "JRP (Joint Replenishment Problem)",
+    "difficulty": "NP-hard",
+    "category": "multi-item",
+    "key_features": [
+      "multiple items",
+      "shared major setup cost",
+      "item-specific minor setups",
+      "coordinated replenishment",
+      "uncapacitated"
+    ]
+  },
+  {
+    "en_question": "You schedule production of 3 items (Item 0 to Item 2) that share a single machine over 4 periods (Period 0 to Period 3). In each period the machine has a finite capacity that is consumed both by the units produced and by a fixed amount of capacity for every item that is set up. Minimise total setup costs, unit production costs and inventory holding costs while meeting all demand on time. Setup costs per item are 127, 190, 190; unit production costs are 2.43, 2.13, 4.61; unit holding costs are 2.6, 2.93, 2.48; and each setup of an item consumes 6, 3, 3 units of capacity respectively. The per-period machine capacities are 153, 152, 155, 186. Demands per item and period are: Item 0: 33, 27, 22, 49; Item 1: 22, 36, 50, 33; Item 2: 55, 33, 36, 45. For each item and period decide whether to set it up (binary), how much to produce (continuous, non-negative) and the ending inventory. Each item follows the usual inventory balance and an item may be produced in a period only if it is set up that period. In every period the sum over items of units produced plus capacity consumed by setups cannot exceed that period's capacity. Each item starts and ends with zero inventory. All quantities are non-negative and setup variables are binary.",
+    "en_answer": 3174.92,
+    "problem_type": "CLSP (Capacitated Lot Sizing, multi-item)",
+    "difficulty": "NP-hard",
+    "category": "multi-item",
+    "key_features": [
+      "multiple items",
+      "shared machine capacity",
+      "per-item setup",
+      "setup consumes capacity",
+      "embeds bin-packing/scheduling"
+    ]
+  },
+  {
+    "en_question": "You schedule production of 4 items (Item 0 to Item 3) that share a single machine over 4 periods (Period 0 to Period 3). In each period the machine has a finite capacity that is consumed both by the units produced and by a fixed amount of capacity for every item that is set up. Minimise total setup costs, unit production costs and inventory holding costs while meeting all demand on time. Setup costs per item are 128, 160, 217, 186; unit production costs are 2.97, 2.17, 3.67, 3.55; unit holding costs are 2.66, 1.88, 2.37, 1.73; and each setup of an item consumes 5, 6, 2, 6 units of capacity respectively. The per-period machine capacities are 206, 193, 203, 196. Demands per item and period are: Item 0: 53, 49, 34, 15; Item 1: 22, 23, 45, 45; Item 2: 30, 32, 41, 52; Item 3: 42, 51, 19, 43. For each item and period decide whether to set it up (binary), how much to produce (continuous, non-negative) and the ending inventory. Each item follows the usual inventory balance and an item may be produced in a period only if it is set up that period. In every period the sum over items of units produced plus capacity consumed by setups cannot exceed that period's capacity. Each item starts and ends with zero inventory. All quantities are non-negative and setup variables are binary.",
+    "en_answer": 4092.06,
+    "problem_type": "CLSP (Capacitated Lot Sizing, multi-item)",
+    "difficulty": "NP-hard",
+    "category": "multi-item",
+    "key_features": [
+      "multiple items",
+      "shared machine capacity",
+      "per-item setup",
+      "setup consumes capacity",
+      "embeds bin-packing/scheduling"
+    ]
+  },
+  {
+    "en_question": "A single machine must produce 4 different items (Item 0 to Item 3) to meet constant, continuous and deterministic demand. The machine can make only one item at a time, backlogging is not allowed, and you must find a cyclic production schedule that minimises the long-run average cost per unit time (setup costs plus inventory holding costs). Use the common-cycle policy in which every item is produced exactly once per cycle of common length T. For each item the demand rate, production rate (always greater than the demand rate), setup cost and unit holding cost per unit time are given as follows. Demand rates: 12.08, 10.79, 14.8, 10.7. Production rates: 50.98, 36.17, 67.81, 50.28. Setup costs: 121.86, 177.27, 83.82, 197.05. Holding costs: 0.69, 0.45, 0.65, 0.68. The setup times per item are 0.05, 0.16, 0.15, 0.14 and the machine must spend, within each cycle, the production time plus the setup time for every item without exceeding the cycle length (the Bomberger machine-load feasibility constraint), which imposes a lower bound on the cycle length. The average cost as a function of the cycle length T is the sum over items of the setup cost divided by T plus the holding cost term h_i*(p_i - d_i)*d_i*T/(2*p_i); this is convex in T. Determine the optimal feasible common cycle length and report the minimum average total cost per unit time.",
+    "en_answer": 209.961856,
+    "problem_type": "ELSP (Economic Lot Scheduling Problem, common-cycle)",
+    "difficulty": "NP-hard in general; common-cycle case has closed-form optimum",
+    "category": "multi-item",
+    "key_features": [
+      "single machine",
+      "multiple items",
+      "continuous constant demand",
+      "cyclic schedule",
+      "common-cycle policy",
+      "Bomberger feasibility constraint"
+    ]
+  },
+  {
+    "en_question": "A single machine must produce 5 different items (Item 0 to Item 4) to meet constant, continuous and deterministic demand. The machine can make only one item at a time, backlogging is not allowed, and you must find a cyclic production schedule that minimises the long-run average cost per unit time (setup costs plus inventory holding costs). Use the common-cycle policy in which every item is produced exactly once per cycle of common length T. For each item the demand rate, production rate (always greater than the demand rate), setup cost and unit holding cost per unit time are given as follows. Demand rates: 20.09, 11.1, 9.68, 14.16, 21.06. Production rates: 78.58, 62.8, 46.69, 64.05, 101.6. Setup costs: 148.32, 142.02, 177.57, 162.24, 141.68. Holding costs: 0.31, 0.49, 0.42, 1.09, 1.16. The setup times per item are 0.11, 0.16, 0.06, 0.18, 0.06 and the machine must spend, within each cycle, the production time plus the setup time for every item without exceeding the cycle length (the Bomberger machine-load feasibility constraint), which imposes a lower bound on the cycle length. The average cost as a function of the cycle length T is the sum over items of the setup cost divided by T plus the holding cost term h_i*(p_i - d_i)*d_i*T/(2*p_i); this is convex in T. Determine the optimal feasible common cycle length and report the minimum average total cost per unit time.",
+    "en_answer": 259.797851,
+    "problem_type": "ELSP (Economic Lot Scheduling Problem, common-cycle)",
+    "difficulty": "NP-hard in general; common-cycle case has closed-form optimum",
+    "category": "multi-item",
+    "key_features": [
+      "single machine",
+      "multiple items",
+      "continuous constant demand",
+      "cyclic schedule",
+      "common-cycle policy",
+      "Bomberger feasibility constraint"
+    ]
+  },
+  {
+    "en_question": "A single machine must produce 6 different items (Item 0 to Item 5) to meet constant, continuous and deterministic demand. The machine can make only one item at a time, backlogging is not allowed, and you must find a cyclic production schedule that minimises the long-run average cost per unit time (setup costs plus inventory holding costs). Use the common-cycle policy in which every item is produced exactly once per cycle of common length T. For each item the demand rate, production rate (always greater than the demand rate), setup cost and unit holding cost per unit time are given as follows. Demand rates: 23.75, 11.06, 21.33, 17.16, 24.63, 17.41. Production rates: 102.08, 35.81, 91.38, 101.1, 147.08, 65.45. Setup costs: 177.34, 105.31, 149.97, 128.65, 110.7, 131.66. Holding costs: 0.96, 0.91, 0.61, 0.42, 0.31, 1.13. The setup times per item are 0.13, 0.12, 0.11, 0.07, 0.09, 0.2 and the machine must spend, within each cycle, the production time plus the setup time for every item without exceeding the cycle length (the Bomberger machine-load feasibility constraint), which imposes a lower bound on the cycle length. The average cost as a function of the cycle length T is the sum over items of the setup cost divided by T plus the holding cost term h_i*(p_i - d_i)*d_i*T/(2*p_i); this is convex in T. Determine the optimal feasible common cycle length and report the minimum average total cost per unit time.",
+    "en_answer": 313.647148,
+    "problem_type": "ELSP (Economic Lot Scheduling Problem, common-cycle)",
+    "difficulty": "NP-hard in general; common-cycle case has closed-form optimum",
+    "category": "multi-item",
+    "key_features": [
+      "single machine",
+      "multiple items",
+      "continuous constant demand",
+      "cyclic schedule",
+      "common-cycle policy",
+      "Bomberger feasibility constraint"
+    ]
+  },
+  {
+    "en_question": "You plan production across a 3-level bill-of-materials (BOM) over 5 periods (Period 0 to Period 4) with no capacity limit. The items form a serial product structure: Item 0 is the finished product with external customer demand, and each item is assembled from the next item downstream. The BOM requirements are: one unit of Item 0 requires 3 units of Item 1; one unit of Item 1 requires 2 units of Item 2. External demand for the finished Item 0 per period is 52, 35, 32, 60, 57. Producing a component creates internal (dependent) demand for its child item in the same period. Minimise the total of setup costs, unit production costs and echelon inventory holding costs across all levels. Setup costs per item are 111, 140, 127; unit production costs are 1.67, 1.75, 1.96; unit holding costs per item are 1.98, 2.38, 1.91. For each item and period decide whether to set up (binary), how much to produce (continuous, non-negative) and the ending inventory. The inventory balance for the finished item uses the external demand, while for every component the demand equals the BOM multiplier times the production of its parent in that period. Production of an item is allowed only when its setup is active. Every item starts and ends the horizon with zero inventory. All quantities are non-negative and setup variables are binary.",
+    "en_answer": 5473.36,
+    "problem_type": "MLLS (Multi-Level Lot Sizing, uncapacitated)",
+    "difficulty": "NP-hard",
+    "category": "multi-level",
+    "key_features": [
+      "bill-of-materials structure",
+      "dependent (internal) demand",
+      "serial product structure",
+      "uncapacitated",
+      "MRP setting"
+    ]
+  },
+  {
+    "en_question": "You plan production across a 3-level bill-of-materials (BOM) over 6 periods (Period 0 to Period 5) with no capacity limit. The items form a serial product structure: Item 0 is the finished product with external customer demand, and each item is assembled from the next item downstream. The BOM requirements are: one unit of Item 0 requires 3 units of Item 1; one unit of Item 1 requires 3 units of Item 2. External demand for the finished Item 0 per period is 25, 33, 57, 45, 60, 31. Producing a component creates internal (dependent) demand for its child item in the same period. Minimise the total of setup costs, unit production costs and echelon inventory holding costs across all levels. Setup costs per item are 122, 142, 136; unit production costs are 1.55, 2.91, 1.17; unit holding costs per item are 1.95, 2.24, 2.21. For each item and period decide whether to set up (binary), how much to produce (continuous, non-negative) and the ending inventory. The inventory balance for the finished item uses the external demand, while for every component the demand equals the BOM multiplier times the production of its parent in that period. Production of an item is allowed only when its setup is active. Every item starts and ends the horizon with zero inventory. All quantities are non-negative and setup variables are binary.",
+    "en_answer": 6547.86,
+    "problem_type": "MLLS (Multi-Level Lot Sizing, uncapacitated)",
+    "difficulty": "NP-hard",
+    "category": "multi-level",
+    "key_features": [
+      "bill-of-materials structure",
+      "dependent (internal) demand",
+      "serial product structure",
+      "uncapacitated",
+      "MRP setting"
+    ]
+  },
+  {
+    "en_question": "You plan production across a 3-level bill-of-materials (BOM) over 5 periods (Period 0 to Period 4) where all items share a single capacitated resource in every period. The items form a serial structure: Item 0 is the finished product with external demand and each item is built from the next item downstream. The BOM requirements are: one unit of Item 0 requires 1 units of Item 1; one unit of Item 1 requires 2 units of Item 2. External demand for the finished Item 0 per period is 31, 21, 34, 42, 24. Minimise total setup costs, unit production costs and inventory holding costs across all levels subject to the shared capacity. Setup costs per item are 118, 148, 175; unit production costs are 3.2, 2.78, 1.32; unit holding costs are 1.4, 2.44, 1.62; producing one unit of each item consumes 1.38, 1.63, 1.14 units of the shared resource respectively. The per-period resource capacities are 273.61, 313.66, 286.28, 278.8, 330.91. For each item and period decide whether to set up (binary), how much to produce (continuous, non-negative) and the ending inventory. The finished item's demand is the external demand, and every component's demand equals its BOM multiplier times its parent's production in that period. Production requires the setup to be active, and in every period the total capacity consumed across all items cannot exceed that period's capacity. Every item starts and ends with zero inventory. All quantities are non-negative and setup variables are binary.",
+    "en_answer": 2764.276301,
+    "problem_type": "MLCLSP (Multi-Level Capacitated Lot Sizing)",
+    "difficulty": "strongly NP-hard",
+    "category": "multi-level",
+    "key_features": [
+      "bill-of-materials structure",
+      "dependent demand",
+      "shared capacity across levels",
+      "MRP setting",
+      "strongly coupled"
+    ]
+  },
+  {
+    "en_question": "You plan production across a 3-level bill-of-materials (BOM) over 6 periods (Period 0 to Period 5) where all items share a single capacitated resource in every period. The items form a serial structure: Item 0 is the finished product with external demand and each item is built from the next item downstream. The BOM requirements are: one unit of Item 0 requires 1 units of Item 1; one unit of Item 1 requires 1 units of Item 2. External demand for the finished Item 0 per period is 16, 23, 17, 39, 28, 23. Minimise total setup costs, unit production costs and inventory holding costs across all levels subject to the shared capacity. Setup costs per item are 138, 158, 161; unit production costs are 2.0, 3.56, 1.48; unit holding costs are 1.17, 1.17, 0.99; producing one unit of each item consumes 1.0, 1.44, 1.09 units of the shared resource respectively. The per-period resource capacities are 184.35, 155.28, 168.81, 176.13, 201.3, 156.55. For each item and period decide whether to set up (binary), how much to produce (continuous, non-negative) and the ending inventory. The finished item's demand is the external demand, and every component's demand equals its BOM multiplier times its parent's production in that period. Production requires the setup to be active, and in every period the total capacity consumed across all items cannot exceed that period's capacity. Every item starts and ends with zero inventory. All quantities are non-negative and setup variables are binary.",
+    "en_answer": 2405.815931,
+    "problem_type": "MLCLSP (Multi-Level Capacitated Lot Sizing)",
+    "difficulty": "strongly NP-hard",
+    "category": "multi-level",
+    "key_features": [
+      "bill-of-materials structure",
+      "dependent demand",
+      "shared capacity across levels",
+      "MRP setting",
+      "strongly coupled"
+    ]
+  },
+  {
+    "en_question": "Plan production of a single product over 6 periods (Period 0 to Period 5) when demand is uncertain and described by 3 equally likely scenarios. The setup decisions must be made here-and-now (before demand is observed and identical across scenarios), while the production quantities, inventory and backlog are recourse decisions adapted to each scenario. Minimise the setup cost plus the expected (probability-weighted) production, holding and backlogging cost. Setup costs per period are 135, 170, 100, 122, 107, 153; unit production costs are 2.84, 3.09, 2.95, 3.19, 2.93, 3.26; unit holding costs are 2.09, 2.23, 1.04, 1.44, 1.81, 1.42; unit backlogging penalties are 7.55, 9.08, 8.6, 8.15, 9.02, 6.68. The scenario demands per period are: Scenario 0 (probability 0.333333): 42, 67, 60, 65, 67, 84; Scenario 1 (probability 0.333333): 63, 58, 61, 76, 66, 57; Scenario 2 (probability 0.333333): 43, 78, 59, 60, 77, 62. For each period decide whether to set up (a single binary decision shared by all scenarios); for each scenario and period decide the production quantity, ending inventory and backlog. In each scenario the flow balance is carry-in inventory minus carry-in backlog plus production equals demand plus carry-out inventory minus carry-out backlog, production is zero unless the period is set up, and ending inventory and ending backlog are zero. All quantities are non-negative and the setup variables are binary.",
+    "en_answer": 1785.871889,
+    "problem_type": "Stochastic Lot Sizing (two-stage scenario)",
+    "difficulty": "NP-hard (with stochastic recourse)",
+    "category": "extension",
+    "key_features": [
+      "uncertain demand",
+      "scenario-based",
+      "here-and-now setups",
+      "recourse production",
+      "expected-cost objective"
+    ]
+  },
+  {
+    "en_question": "Plan production of a single product over 7 periods (Period 0 to Period 6) when demand is uncertain and described by 4 equally likely scenarios. The setup decisions must be made here-and-now (before demand is observed and identical across scenarios), while the production quantities, inventory and backlog are recourse decisions adapted to each scenario. Minimise the setup cost plus the expected (probability-weighted) production, holding and backlogging cost. Setup costs per period are 131, 128, 176, 138, 172, 123, 144; unit production costs are 2.45, 2.92, 3.9, 2.23, 3.92, 3.41, 4.01; unit holding costs are 1.83, 1.2, 1.52, 1.32, 2.8, 2.73, 2.87; unit backlogging penalties are 9.61, 6.2, 8.83, 8.53, 9.4, 6.11, 8.36. The scenario demands per period are: Scenario 0 (probability 0.25): 80, 83, 39, 45, 16, 25, 51; Scenario 1 (probability 0.25): 75, 70, 22, 35, 20, 32, 40; Scenario 2 (probability 0.25): 78, 65, 39, 40, 27, 37, 44; Scenario 3 (probability 0.25): 81, 54, 34, 45, 31, 20, 60. For each period decide whether to set up (a single binary decision shared by all scenarios); for each scenario and period decide the production quantity, ending inventory and backlog. In each scenario the flow balance is carry-in inventory minus carry-in backlog plus production equals demand plus carry-out inventory minus carry-out backlog, production is zero unless the period is set up, and ending inventory and ending backlog are zero. All quantities are non-negative and the setup variables are binary.",
+    "en_answer": 1620.8275,
+    "problem_type": "Stochastic Lot Sizing (two-stage scenario)",
+    "difficulty": "NP-hard (with stochastic recourse)",
+    "category": "extension",
+    "key_features": [
+      "uncertain demand",
+      "scenario-based",
+      "here-and-now setups",
+      "recourse production",
+      "expected-cost objective"
+    ]
+  },
+  {
+    "en_question": "A single machine produces 3 items (Item 0 to Item 2) over 4 periods (Period 0 to Period 3) and can produce exactly one item per period. The cost of changing the machine over from one item to another is sequence-dependent: switching from item i to a different item j between consecutive periods incurs a changeover cost that depends on both i and j (staying on the same item costs nothing). Unmet demand may be backlogged at a penalty. Minimise the total of unit production costs, inventory holding costs, backlogging penalties and sequence-dependent changeover costs. Unit production costs per item are 2.47, 2.4, 3.88; unit holding costs are 1.18, 2.35, 2.08; unit backlogging penalties are 7.43, 9.06, 7.55. The changeover cost matrix (row i to column j) is: from Item 0: [0, 93, 92]; from Item 1: [75, 0, 101]; from Item 2: [102, 106, 0]. Demands per item and period are: Item 0: 28, 11, 28, 29; Item 1: 24, 17, 30, 15; Item 2: 25, 38, 25, 17. In each period exactly one item is assigned to the machine; an item can be produced only if it is the assigned item that period. A changeover cost is charged whenever the item assigned in a period differs from the item assigned in the previous period. Each item satisfies the inventory/backlog balance, starts with zero inventory and backlog, and must end with both at zero. All quantities are non-negative and the assignment and changeover variables are binary.",
+    "en_answer": 2131.01,
+    "problem_type": "SDST (Sequence-Dependent Setup Times/Costs)",
+    "difficulty": "NP-hard (embeds TSP-like sequencing)",
+    "category": "extension",
+    "key_features": [
+      "single machine",
+      "multiple items",
+      "sequence-dependent changeover cost",
+      "one item per period",
+      "backlogging",
+      "TSP-like structure"
+    ]
+  },
+  {
+    "en_question": "A single machine produces 3 items (Item 0 to Item 2) over 5 periods (Period 0 to Period 4) and can produce exactly one item per period. The cost of changing the machine over from one item to another is sequence-dependent: switching from item i to a different item j between consecutive periods incurs a changeover cost that depends on both i and j (staying on the same item costs nothing). Unmet demand may be backlogged at a penalty. Minimise the total of unit production costs, inventory holding costs, backlogging penalties and sequence-dependent changeover costs. Unit production costs per item are 4.02, 4.61, 4.77; unit holding costs are 1.76, 1.12, 1.59; unit backlogging penalties are 8.14, 9.31, 9.75. The changeover cost matrix (row i to column j) is: from Item 0: [0, 88, 53]; from Item 1: [51, 0, 115]; from Item 2: [87, 84, 0]. Demands per item and period are: Item 0: 11, 39, 29, 28, 28; Item 1: 36, 13, 10, 10, 18; Item 2: 40, 16, 23, 17, 19. In each period exactly one item is assigned to the machine; an item can be produced only if it is the assigned item that period. A changeover cost is charged whenever the item assigned in a period differs from the item assigned in the previous period. Each item satisfies the inventory/backlog balance, starts with zero inventory and backlog, and must end with both at zero. All quantities are non-negative and the assignment and changeover variables are binary.",
+    "en_answer": 2835.05,
+    "problem_type": "SDST (Sequence-Dependent Setup Times/Costs)",
+    "difficulty": "NP-hard (embeds TSP-like sequencing)",
+    "category": "extension",
+    "key_features": [
+      "single machine",
+      "multiple items",
+      "sequence-dependent changeover cost",
+      "one item per period",
+      "backlogging",
+      "TSP-like structure"
+    ]
+  },
+  {
+    "en_question": "Plan production of a single perishable product over 8 periods (Period 0 to Period 7). Any unit produced has a fixed shelf life of 2 periods: a unit made in period s can only be used to satisfy demand in periods s through s+1 and perishes afterwards. Minimise the total of fixed setup costs, unit production costs and inventory holding costs (holding cost is charged per unit for each period a unit is stored before consumption) while meeting all demand on time. Demands per period are: 40, 50, 57, 48, 33, 55, 26, 34. Setup costs per period are 140, 169, 132, 180, 173, 171, 138, 108; unit production costs are 4.33, 2.09, 4.28, 2.37, 4.5, 3.93, 4.73, 4.91; unit holding costs are 2.04, 1.71, 1.94, 1.99, 2.05, 1.83, 1.62, 1.51 (charged per period of storage). For each period decide whether to set up (binary) and how much to produce; also decide how much of each period's production is used to cover each eligible later period's demand. The amount of a period's production allocated across the periods within its shelf life cannot exceed what was produced, production is zero unless the period is set up (big-M = 343), and every period's demand must be exactly covered by units that are still within their shelf life. All quantities are non-negative and setup variables are binary.",
+    "en_answer": 2052.79,
+    "problem_type": "Perishable Lot Sizing (fixed shelf life)",
+    "difficulty": "NP-hard",
+    "category": "extension",
+    "key_features": [
+      "single item",
+      "fixed shelf life",
+      "age-tracked inventory",
+      "FIFO-feasible flows",
+      "setup + holding cost"
+    ]
+  },
+  {
+    "en_question": "Plan production of a single perishable product over 9 periods (Period 0 to Period 8). Any unit produced has a fixed shelf life of 3 periods: a unit made in period s can only be used to satisfy demand in periods s through s+2 and perishes afterwards. Minimise the total of fixed setup costs, unit production costs and inventory holding costs (holding cost is charged per unit for each period a unit is stored before consumption) while meeting all demand on time. Demands per period are: 62, 58, 42, 27, 69, 50, 65, 39, 46. Setup costs per period are 129, 114, 170, 119, 117, 135, 172, 129, 117; unit production costs are 3.44, 3.79, 3.37, 4.88, 2.78, 4.29, 4.25, 4.39, 5.0; unit holding costs are 2.8, 1.08, 2.16, 2.86, 1.48, 2.56, 1.51, 1.59, 2.84 (charged per period of storage). For each period decide whether to set up (binary) and how much to produce; also decide how much of each period's production is used to cover each eligible later period's demand. The amount of a period's production allocated across the periods within its shelf life cannot exceed what was produced, production is zero unless the period is set up (big-M = 458), and every period's demand must be exactly covered by units that are still within their shelf life. All quantities are non-negative and setup variables are binary.",
+    "en_answer": 2511.5,
+    "problem_type": "Perishable Lot Sizing (fixed shelf life)",
+    "difficulty": "NP-hard",
+    "category": "extension",
+    "key_features": [
+      "single item",
+      "fixed shelf life",
+      "age-tracked inventory",
+      "FIFO-feasible flows",
+      "setup + holding cost"
+    ]
+  },
+  {
+    "en_question": "Plan a hybrid manufacturing/remanufacturing system for a single product over 7 periods (Period 0 to Period 6). Demand in each period can be met by manufacturing brand-new units or by remanufacturing returned used units (cores). Returned cores arrive every period, are stored in a returns inventory until remanufactured, and remanufacturing consumes them. Minimise the total of manufacturing setup costs, remanufacturing setup costs, unit manufacturing and remanufacturing costs, and holding costs for both serviceable stock and returned cores. Demands per period are: 58, 52, 42, 53, 54, 26, 47. Quantities of returned cores arriving per period are: 17, 28, 20, 17, 20, 31, 40. The manufacturing setup cost is 187 and the remanufacturing setup cost is 103, each charged in any period the respective process is used. The unit manufacturing cost is 5.68 and the unit remanufacturing cost is 3.9. Holding costs are 2.97 per serviceable unit and 1.32 per returned core per period. For each period decide whether to set up manufacturing and/or remanufacturing (binaries), the manufacturing and remanufacturing quantities, and the serviceable and returns inventory levels. The serviceable balance is carry-in serviceable plus manufactured plus remanufactured equals demand plus carry-out serviceable; the returns balance is carry-in cores plus arriving returns equals remanufactured quantity plus carry-out cores. Manufacturing (remanufacturing) is zero unless its setup is active (big-M = 332). Initial inventories are zero and ending serviceable inventory is zero. All quantities are non-negative and the setup decisions are binary.",
+    "en_answer": 2657.32,
+    "problem_type": "Lot Sizing with Remanufacturing (returns/recovery)",
+    "difficulty": "NP-hard",
+    "category": "extension",
+    "key_features": [
+      "manufacturing + remanufacturing",
+      "returned cores stream",
+      "two inventory streams",
+      "separate setups",
+      "closed-loop / reverse logistics"
+    ]
+  },
+  {
+    "en_question": "Plan a hybrid manufacturing/remanufacturing system for a single product over 9 periods (Period 0 to Period 8). Demand in each period can be met by manufacturing brand-new units or by remanufacturing returned used units (cores). Returned cores arrive every period, are stored in a returns inventory until remanufactured, and remanufacturing consumes them. Minimise the total of manufacturing setup costs, remanufacturing setup costs, unit manufacturing and remanufacturing costs, and holding costs for both serviceable stock and returned cores. Demands per period are: 45, 48, 57, 30, 50, 43, 26, 49, 32. Quantities of returned cores arriving per period are: 21, 28, 29, 40, 13, 32, 15, 17, 32. The manufacturing setup cost is 190 and the remanufacturing setup cost is 146, each charged in any period the respective process is used. The unit manufacturing cost is 6.93 and the unit remanufacturing cost is 3.5. Holding costs are 2.89 per serviceable unit and 1.04 per returned core per period. For each period decide whether to set up manufacturing and/or remanufacturing (binaries), the manufacturing and remanufacturing quantities, and the serviceable and returns inventory levels. The serviceable balance is carry-in serviceable plus manufactured plus remanufactured equals demand plus carry-out serviceable; the returns balance is carry-in cores plus arriving returns equals remanufactured quantity plus carry-out cores. Manufacturing (remanufacturing) is zero unless its setup is active (big-M = 380). Initial inventories are zero and ending serviceable inventory is zero. All quantities are non-negative and the setup decisions are binary.",
+    "en_answer": 3394.74,
+    "problem_type": "Lot Sizing with Remanufacturing (returns/recovery)",
+    "difficulty": "NP-hard",
+    "category": "extension",
+    "key_features": [
+      "manufacturing + remanufacturing",
+      "returned cores stream",
+      "two inventory streams",
+      "separate setups",
+      "closed-loop / reverse logistics"
+    ]
+  },
+  {
+    "en_question": "Plan production of 3 items (Item 0 to Item 2) over 4 periods (Period 0 to Period 3) with no per-period machine capacity limit but subject to an overall carbon emission cap for the whole horizon. Each setup and each unit produced releases carbon, and total emissions across all items and periods must not exceed the cap. Minimise total setup costs, unit production costs and inventory holding costs while meeting all demand and respecting the emission cap. Setup costs per item are 153, 145, 177; unit production costs are 2.51, 3.73, 3.2; unit holding costs are 2.38, 2.54, 2.69. Emissions per setup are 46, 49, 47 and emissions per unit produced are 1.4, 1.3, 1.38 for the respective items. The total carbon emission cap over the horizon is 814.21. Demands per item and period are: Item 0: 41, 24, 41, 18; Item 1: 25, 17, 34, 22; Item 2: 49, 16, 30, 43. For each item and period decide whether to set up (binary), the production quantity and the ending inventory. Each item follows the usual inventory balance, production requires an active setup, and the sum of all setup and production emissions over the entire horizon cannot exceed the cap. Each item starts and ends with zero inventory. All quantities are non-negative and setup variables are binary.",
+    "en_answer": 2426.11,
+    "problem_type": "Green Lot Sizing (carbon emission cap)",
+    "difficulty": "NP-hard",
+    "category": "extension",
+    "key_features": [
+      "multiple items",
+      "carbon emission cap",
+      "emissions from setups and production",
+      "sustainability constraint",
+      "uncapacitated machine"
+    ]
+  },
+  {
+    "en_question": "Plan production of 4 items (Item 0 to Item 3) over 4 periods (Period 0 to Period 3) with no per-period machine capacity limit but subject to an overall carbon emission cap for the whole horizon. Each setup and each unit produced releases carbon, and total emissions across all items and periods must not exceed the cap. Minimise total setup costs, unit production costs and inventory holding costs while meeting all demand and respecting the emission cap. Setup costs per item are 140, 131, 156, 139; unit production costs are 4.98, 4.72, 3.22, 4.79; unit holding costs are 2.13, 1.36, 1.14, 2.92. Emissions per setup are 39, 23, 42, 30 and emissions per unit produced are 0.59, 1.49, 0.75, 1.38 for the respective items. The total carbon emission cap over the horizon is 878.89. Demands per item and period are: Item 0: 46, 37, 45, 35; Item 1: 36, 49, 17, 20; Item 2: 33, 31, 33, 28; Item 3: 15, 39, 47, 42. For each item and period decide whether to set up (binary), the production quantity and the ending inventory. Each item follows the usual inventory balance, production requires an active setup, and the sum of all setup and production emissions over the entire horizon cannot exceed the cap. Each item starts and ends with zero inventory. All quantities are non-negative and setup variables are binary.",
+    "en_answer": 4110.75,
+    "problem_type": "Green Lot Sizing (carbon emission cap)",
+    "difficulty": "NP-hard",
+    "category": "extension",
+    "key_features": [
+      "multiple items",
+      "carbon emission cap",
+      "emissions from setups and production",
+      "sustainability constraint",
+      "uncapacitated machine"
+    ]
+  },
+  {
+    "en_question": "Plan ordering and inventory across a serial supply chain of 3 echelons over 6 periods (Period 0 to Period 5). Echelon 0 is the most upstream stocking point (supplier) and echelon 2 is the downstream point facing external customer demand; each echelon replenishes the next one downstream. Minimise the total of ordering/setup costs, unit handling costs and echelon inventory holding costs while meeting external demand on time. External demand at the downstream echelon per period is 55, 58, 37, 60, 33, 26. Ordering/setup costs per echelon are 173, 152, 104; unit handling costs per echelon are 2.94, 1.45, 2.91; unit holding costs per echelon are 1.99, 2.88, 2.99 (holding generally becomes more expensive downstream). For each echelon and period decide whether to place an order/setup (binary), how much to order/ship (continuous, non-negative) and the ending inventory. The flow balance at each echelon is carry-in inventory plus quantity received equals the quantity shipped downstream (or external demand at the most downstream echelon) plus carry-out inventory. An echelon can receive a positive quantity only if its setup is active (big-M = 269). Every echelon starts and ends the horizon with zero inventory. All quantities are non-negative and setup decisions are binary.",
+    "en_answer": 3470.53,
+    "problem_type": "Multi-Echelon Lot Sizing (serial supply chain)",
+    "difficulty": "NP-hard",
+    "category": "extension",
+    "key_features": [
+      "serial multi-echelon",
+      "multiple stocking points",
+      "echelon inventory",
+      "downstream demand propagation",
+      "stage-wise setups"
+    ]
+  },
+  {
+    "en_question": "Plan ordering and inventory across a serial supply chain of 4 echelons over 6 periods (Period 0 to Period 5). Echelon 0 is the most upstream stocking point (supplier) and echelon 3 is the downstream point facing external customer demand; each echelon replenishes the next one downstream. Minimise the total of ordering/setup costs, unit handling costs and echelon inventory holding costs while meeting external demand on time. External demand at the downstream echelon per period is 48, 42, 56, 43, 32, 53. Ordering/setup costs per echelon are 126, 91, 165, 109; unit handling costs per echelon are 1.75, 1.53, 1.69, 1.62; unit holding costs per echelon are 1.98, 2.59, 2.61, 2.68 (holding generally becomes more expensive downstream). For each echelon and period decide whether to place an order/setup (binary), how much to order/ship (continuous, non-negative) and the ending inventory. The flow balance at each echelon is carry-in inventory plus quantity received equals the quantity shipped downstream (or external demand at the most downstream echelon) plus carry-out inventory. An echelon can receive a positive quantity only if its setup is active (big-M = 274). Every echelon starts and ends the horizon with zero inventory. All quantities are non-negative and setup decisions are binary.",
+    "en_answer": 3570.22,
+    "problem_type": "Multi-Echelon Lot Sizing (serial supply chain)",
+    "difficulty": "NP-hard",
+    "category": "extension",
+    "key_features": [
+      "serial multi-echelon",
+      "multiple stocking points",
+      "echelon inventory",
+      "downstream demand propagation",
+      "stage-wise setups"
+    ]
+  }
+]

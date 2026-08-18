@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find /Users/utku/Desktop/projects/demo -iname \"*.yaml\" -o -iname \"*.yml\" 2>/dev/null)",
+      "Read(//Users/utku/Desktop/projects/demo/**)"
+    ]
+  }
+}

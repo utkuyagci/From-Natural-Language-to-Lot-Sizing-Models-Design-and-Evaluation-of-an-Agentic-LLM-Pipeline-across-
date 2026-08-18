@@ -1,0 +1,36 @@
+{
+  "problem_index": 25,
+  "problem_type": "Stochastic Lot Sizing (two-stage scenario)",
+  "category": "extension",
+  "known_optimal": 1785.871889,
+  "question_preview": "Plan production of a single product over 6 periods (Period 0 to Period 5) when demand is uncertain and described by 3 equally likely scenarios. The setup decisions must be made here-and-now (before demand is observed and identical across scenarios), while the production quantities, inventory and bac",
+  "results": {
+    "agent": {
+      "solver": "agent",
+      "success": true,
+      "objective_value": 1785.871889,
+      "optimality_gap_pct": 0.0,
+      "total_time_s": 32.0,
+      "tokens_combined": 6445,
+      "input_tokens": 4833,
+      "output_tokens": 1612,
+      "cost_displayed_usd": 0.03869,
+      "estimated_cost_usd": 0.00079,
+      "error": null
+    },
+    "llm": {
+      "solver": "llm",
+      "success": true,
+      "objective_value": 1785.873333,
+      "optimality_gap_pct": 0.0001,
+      "total_time_s": 20.2,
+      "tokens_combined": 2659,
+      "input_tokens": 1994,
+      "output_tokens": 665,
+      "estimated_cost_usd": 0.00044,
+      "n_llm_calls": 1,
+      "debug_count": 0,
+      "error": null
+    }
+  }
+}

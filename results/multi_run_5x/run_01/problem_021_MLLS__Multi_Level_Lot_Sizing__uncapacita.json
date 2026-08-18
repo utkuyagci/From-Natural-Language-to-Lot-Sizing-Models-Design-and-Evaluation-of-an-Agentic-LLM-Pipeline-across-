@@ -1,0 +1,43 @@
+{
+  "problem_index": 21,
+  "problem_type": "MLLS (Multi-Level Lot Sizing, uncapacitated)",
+  "category": "multi-level",
+  "known_optimal": 5473.36,
+  "question_preview": "You plan production across a 3-level bill-of-materials (BOM) over 5 periods (Period 0 to Period 4) with no capacity limit. The items form a serial product structure: Item 0 is the finished product with external customer demand, and each item is assembled from the next item downstream. The BOM requir",
+  "results": {
+    "agent": {
+      "solver": "agent",
+      "problem_type": "MLLS (Multi-Level Lot Sizing, uncapacitated)",
+      "category": "multi-level",
+      "known_optimal": 5473.36,
+      "success": true,
+      "objective_value": 6298.48,
+      "optimality_gap_pct": 15.0752,
+      "solve_time_s": 0.491,
+      "total_time_s": 135.785,
+      "input_tokens": 9441,
+      "output_tokens": 3148,
+      "n_llm_calls": 3,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.001542,
+      "error": null
+    },
+    "llm": {
+      "solver": "llm",
+      "problem_type": "MLLS (Multi-Level Lot Sizing, uncapacitated)",
+      "category": "multi-level",
+      "known_optimal": 5473.36,
+      "success": true,
+      "objective_value": 5473.36,
+      "optimality_gap_pct": 0.0,
+      "solve_time_s": 0.427,
+      "total_time_s": 34.248,
+      "input_tokens": 802,
+      "output_tokens": 4090,
+      "n_llm_calls": 1,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.00088,
+      "error": null
+    }
+  }
+}

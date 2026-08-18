@@ -1,0 +1,36 @@
+{
+  "problem_index": 12,
+  "problem_type": "CLSP-ST (Capacitated Lot Sizing with Startup Costs)",
+  "category": "single-item",
+  "known_optimal": 2781.91,
+  "question_preview": "Plan production of a single product on one machine over 6 periods (Period 0 to Period 5) with limited per-period capacity, distinguishing between keeping the machine running and starting it from cold. A setup cost is charged whenever the machine is on in a period, and an additional startup cost is c",
+  "results": {
+    "agent": {
+      "solver": "agent",
+      "success": true,
+      "objective_value": 2781.91,
+      "optimality_gap_pct": 0.0,
+      "total_time_s": 46.0,
+      "tokens_combined": 4747,
+      "input_tokens": 3560,
+      "output_tokens": 1187,
+      "cost_displayed_usd": 0.0285,
+      "estimated_cost_usd": 0.000582,
+      "error": null
+    },
+    "llm": {
+      "solver": "llm",
+      "success": true,
+      "objective_value": 2781.91,
+      "optimality_gap_pct": 0.0,
+      "total_time_s": 24.9,
+      "tokens_combined": 1752,
+      "input_tokens": 1314,
+      "output_tokens": 438,
+      "estimated_cost_usd": 0.00026,
+      "n_llm_calls": 1,
+      "debug_count": 0,
+      "error": null
+    }
+  }
+}

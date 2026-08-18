@@ -1,0 +1,43 @@
+{
+  "problem_index": 7,
+  "problem_type": "ELSP discretised as multi-item capacitated lot-sizing MIP (DLS-mp-qc-st)",
+  "category": "multi-item",
+  "known_optimal": 109.88,
+  "question_preview": "Solve the Bomberger (1966) 10-item stamping problem reformulated as a discrete-period lot-sizing MIP (DLS-mp-qc-st) instead of a continuous cyclic schedule. Use the classic Bomberger data (setup costs 15, 20, 30, 10, 110, 50, 310, 130, 200, 5; piece costs 0.0065, 0.1775, 0.1275, 0.10, 2.785, 0.2675,",
+  "results": {
+    "agent": {
+      "solver": "agent",
+      "problem_type": "ELSP discretised as multi-item capacitated lot-sizing MIP (DLS-mp-qc-st)",
+      "category": "multi-item",
+      "known_optimal": 109.88,
+      "success": false,
+      "objective_value": null,
+      "optimality_gap_pct": null,
+      "solve_time_s": 0.299,
+      "total_time_s": 242.304,
+      "input_tokens": 19739,
+      "output_tokens": 6582,
+      "n_llm_calls": 6,
+      "debug_count": 3,
+      "estimated_cost_usd": 0.003224,
+      "error": null
+    },
+    "llm": {
+      "solver": "llm",
+      "problem_type": "ELSP discretised as multi-item capacitated lot-sizing MIP (DLS-mp-qc-st)",
+      "category": "multi-item",
+      "known_optimal": 109.88,
+      "success": false,
+      "objective_value": null,
+      "optimality_gap_pct": null,
+      "solve_time_s": 60.017,
+      "total_time_s": 80.41,
+      "input_tokens": 879,
+      "output_tokens": 1288,
+      "n_llm_calls": 1,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.000339,
+      "error": "timeout"
+    }
+  }
+}

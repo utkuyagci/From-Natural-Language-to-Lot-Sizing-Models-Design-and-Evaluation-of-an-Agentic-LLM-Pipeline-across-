@@ -1,0 +1,119 @@
+[
+  {
+    "en_question": "You manage production of a single product over a planning horizon of 12 periods (Period 0 through Period 11) with no capacity limit on production. The objective is to minimise the total cost made up of fixed setup costs and inventory holding costs while meeting a known, deterministic demand in every period. In each period you decide whether to set up production (a binary decision), how many units to produce (a continuous, non-negative quantity) and how much inventory to carry into the next period. The deterministic demands per period are: 69, 29, 36, 61, 61, 26, 34, 67, 45, 67, 79, 56. A fixed setup cost is incurred whenever production takes place in a period; these setup costs are 85, 102, 102, 101, 98, 114, 105, 86, 119, 110, 98, 114 for the respective periods. The holding cost is 1 per unit of end-of-period inventory in every period; there is no variable production cost. The inventory balance requires that the inventory carried in from the previous period plus the amount produced equals the current demand plus the inventory carried out. Starting inventory is zero and ending inventory after the last period must also be zero. Determine the production plan that minimises the total setup and holding cost.",
+    "en_answer": 864,
+    "problem_type": "ULS (Uncapacitated Lot Sizing / Wagner-Whitin)",
+    "difficulty": "O(T^2) (polynomial, exact DP)",
+    "category": "single-item",
+    "source": "Wagner, H.M. & Whitin, T.M. (1958). Dynamic Version of the Economic Lot Size Model. Management Science, 5(1), 89-96. This is the original numerical example used in the 1958 paper to illustrate the forward DP algorithm; reproduced e.g. in Garn (2020), arXiv:2004.02740, Example 1.1.",
+    "answer_verification": "Optimal cost 864 stated in the original paper and in Garn (2020); independently re-verified by Wagner-Whitin dynamic programming.",
+    "key_features": [
+      "single item",
+      "uncapacitated",
+      "deterministic time-varying demand",
+      "time-varying setup cost",
+      "zero-inventory property holds",
+      "historical original instance"
+    ]
+  },
+  {
+    "en_question": "A shop assembles valve casings and must plan production over 4 weeks (Period 0 through Period 3) with no capacity limit. The net requirements (demands) per week are: 52, 87, 23, 56. Each production run incurs a fixed setup cost of 75, and end-of-week inventory is charged a holding cost of 1 per unit per week; there is no variable production cost. In each week you decide whether to set up (binary), how much to produce (continuous, non-negative) and the ending inventory. The usual inventory balance holds, starting inventory is zero, ending inventory after week 4 must be zero, and no backlogging is allowed. Determine the production plan that minimises total setup plus holding cost.",
+    "en_answer": 248,
+    "problem_type": "ULS (Uncapacitated Lot Sizing / Wagner-Whitin)",
+    "difficulty": "O(T^2) (polynomial, exact DP)",
+    "category": "single-item",
+    "source": "Nahmias, S., Production and Operations Analysis (McGraw-Hill/Irwin), Chapter 7 (MRP/lot sizing), valve-casing assembly example and Example 7-A.2 (Wagner-Whitin as shortest path). The same instance is used across editions to compare EOQ, Silver-Meal, LUC, PPB and the exact WW solution.",
+    "answer_verification": "The textbook's shortest-path enumeration gives minimum-cost path 1-2-4-5 with cost 248 (produce 52 in week 1; 110 in week 2 covering weeks 2-3; 56 in week 4); independently re-verified by DP.",
+    "key_features": [
+      "single item",
+      "uncapacitated",
+      "textbook MRP setting",
+      "setup + holding cost",
+      "shortest-path / DP illustration"
+    ]
+  },
+  {
+    "en_question": "Plan production of a single product over 12 periods (Period 0 through Period 11) with no capacity limit. The deterministic, lumpy demands per period are: 2, 12, 4, 8, 15, 25, 20, 5, 10, 20, 5, 20. Each production run incurs a fixed setup cost of 40, and end-of-period inventory is charged a holding cost of 1 per unit per period; there is no variable production cost. Decide in each period whether to set up (binary), how much to produce and the ending inventory. Starting and ending inventory are zero and no backlogging is allowed. Determine the minimum total setup plus holding cost. (In the textbook this instance is used to compare the Silver-Meal, Least Unit Cost and Part-Period Balancing heuristics; Silver-Meal yields lots (18, -, -, 23, -, 50, -, -, 35, -, -, 20) with cost 295, LUC yields 304, PPB yields 299.)",
+    "en_answer": 295,
+    "problem_type": "ULS (Uncapacitated Lot Sizing / Wagner-Whitin)",
+    "difficulty": "O(T^2) (polynomial, exact DP)",
+    "category": "single-item",
+    "source": "Nahmias, S., Production and Operations Analysis (McGraw-Hill/Irwin), Chapter 7, the standard 12-period example used for the Silver-Meal, Least-Unit-Cost and Part-Period-Balancing heuristics (r = (2,12,4,8,15,25,20,5,10,20,5,20), K = 40, h = 1).",
+    "answer_verification": "Exact Wagner-Whitin DP gives 295; interestingly the Silver-Meal heuristic solution (5 setups, holding 95, total 295) is optimal for this instance, while LUC (304) and PPB (299) are not.",
+    "key_features": [
+      "single item",
+      "uncapacitated",
+      "lumpy demand",
+      "heuristic comparison instance (SM/LUC/PPB)",
+      "setup + holding cost"
+    ]
+  },
+  {
+    "en_question": "A metal stamping facility must produce 10 different stamped parts (Item 1 to Item 10) on a single stamping press to meet constant, continuous, deterministic demand; the press can make only one part at a time and backlogging is not allowed. Find a cyclic production schedule minimising the long-run average cost per day (setup plus inventory holding), using the common-cycle policy in which every item is produced exactly once per cycle of common length T days. The plant works 240 days per year and the inventory carrying charge is 10% of item value per year, so the holding cost per unit per day for item i is 0.10 x (piece cost)_i / 240. The data per item (setup cost in $; piece cost in $/unit; production rate in units/day; demand in units/day; setup time in hours, with an 8-hour working day) are: Item 1: 15, 0.0065, 30000, 400, 1; Item 2: 20, 0.1775, 8000, 400, 1; Item 3: 30, 0.1275, 9500, 800, 2; Item 4: 10, 0.1000, 7500, 1600, 1; Item 5: 110, 2.7850, 2000, 80, 4; Item 6: 50, 0.2675, 6000, 80, 2; Item 7: 310, 1.5000, 2400, 24, 8; Item 8: 130, 5.9000, 1300, 340, 4; Item 9: 200, 0.9000, 2000, 340, 6; Item 10: 5, 0.0400, 15000, 400, 1. Within each cycle the machine must accommodate every item's setup time plus production time without exceeding the cycle length (the Bomberger machine-load feasibility constraint). The average daily cost as a function of T is the sum over items of the setup cost divided by T plus h_i*(p_i-d_i)*d_i*T/(2*p_i). Determine the optimal feasible common cycle length and the minimum average total cost per day.",
+    "en_answer": 41.17,
+    "problem_type": "ELSP (Economic Lot Scheduling Problem, common-cycle)",
+    "difficulty": "NP-hard in general; common-cycle case has closed-form optimum",
+    "category": "multi-item",
+    "source": "Bomberger, E.E. (1966). A Dynamic Programming Approach to a Lot Size Scheduling Problem. Management Science, 12(11), 778-784. The famous 10-item stamping-press problem, the standard ELSP benchmark for six decades. Data table reproduced in Garn (2020), arXiv:2004.02740, Table 3, and in Holmbom & Segerstedt (2014), Int. J. Production Economics 155.",
+    "answer_verification": "Computed common-cycle optimum: T* = 42.75 days (unconstrained optimum is feasible since T_min = 31.9 days), cost = 41.17 $/day, matching the common-cycle value reported in the ELSP literature. Note: relaxing the common-cycle restriction to Bomberger's basic-period policy, the best known solution is 32.07 $/day with multipliers f = (1,4,4,8,4,2,1,8,4,4) and T = 187.40 days (Doll & Whybark 1973; Goyal 1975; Segerstedt 1999), later proven optimal under basic-period assumptions.",
+    "key_features": [
+      "single machine",
+      "10 items",
+      "continuous constant demand",
+      "cyclic schedule",
+      "common-cycle policy",
+      "Bomberger feasibility constraint",
+      "real industrial origin (metal stamping)"
+    ]
+  },
+  {
+    "en_question": "CASE STUDY (data partially in the paper): A food manufacturer produces 10 SKUs on a single production line over a 2-year horizon (104 weekly periods) and needs a production schedule minimising holding, shortage (backorder) and changeover/setup costs, subject to a weekly production capacity of 5,000 units and product-specific batch sizes. Total demand was 404k packages in year 1 and 608k in year 2. Per-SKU data (holding $/pkg/week; setup $; shortage $/pkg/week; batch size; 2-year demand): G01SL: 1.30, 5600, 7.20, 4000, 200626; G02SN: 2.40, 7900, 7.60, 5000, 381381; G03MH: 1.50, 5600, 6.60, 700, 38241; R04TN: 2.20, 6500, 8.10, 100, 320; G05MM: 1.10, 7000, 4.60, 1100, 59228; O06MN: 1.60, 7100, 8.60, 1300, 70167; G07ML: 2.30, 5600, 7.30, 700, 38429; O08SN: 3.00, 7700, 8.10, 3800, 199239; O09LN: 2.30, 5200, 6.80, 300, 17759; R10LN: 2.20, 8300, 8.30, 100, 6576. Backordering is allowed for all products; quantities are produced in integer multiples of the batch size; at most a limited number of products can be produced per week. The weekly demand series per SKU is given graphically in the source papers. Reference instance for the answer: the 10-week, single-product sub-instance (top product G02SN only, first 10 weeks of demand), solved to proven optimality; total cost = 59,001. Task: formulate and solve the resulting multi-item capacitated lot-sizing/scheduling MIP (DLS-mp-bp-cl-lc-sc).",
+    "en_answer": 59001,
+    "problem_type": "Multi-item capacitated lot sizing with shortages, batch production and changeover limits (DLS-mp-bp-cl-lc-sc)",
+    "difficulty": "NP-hard",
+    "category": "case-study",
+    "source": "Garn, W. & Aitken, J. (2015). Agile factorial production for a single manufacturing line with multiple products. European Journal of Operational Research, 245, 754-766; cost/batch/demand table reproduced in Garn (2020), arXiv:2004.02740, Table 2 (real anonymised industrial case).",
+    "answer_verification": "Garn (2020), arXiv:2004.02740, Tables 4-5 report runtimes and objective values for 100 derived test instances (first w weeks x top p products); 46 were solved to proven optimality by Matlab's MIP engine within a 2-hour limit. Documented proven optima include: 10 weeks x 1 product = 59,001 (0.3 s); 10w x 2p = 95,016; 20w x 1p = 165,915; 20w x 2p = 451,359; 30w x 1p = 249,965; 50 weeks x top-3 products = 15.00M (3,207 s = 53.5 min); 10w x 10p (all products) = 469,644. Instances whose runtime hit the 7,200 s limit in Table 4 are sub-optimal upper bounds. The weekly demand series itself is published only graphically (Fig. 4), so reproduction requires the source data.",
+    "key_features": [
+      "real industrial case (food manufacturing)",
+      "10 SKUs, 104 weekly periods",
+      "capacity limit and batch sizes",
+      "backordering/shortage costs",
+      "changeover costs",
+      "MIP benchmark with published runtimes"
+    ]
+  },
+  {
+    "en_question": "Solve the standard Trigeiro-Thomas-McClain capacitated lot-sizing instances with setup times (CLSP-ST) from the lot-sizing library LOTSIZELIB: cases tr6-15, tr6-30, tr12-15, tr12-30, tr24-15 and tr24-30, where trN-T has N items and T periods. Each instance is a single-machine, multi-item CLSP: minimise setup + holding (+ production) costs subject to per-period capacity, where each lot of an item consumes both a setup time and one unit of resource per unit produced, demand must be met on time, and the instances feature tight capacities (average capacity/demand ratio about 1.32), significant setup costs and small setup times. Reference instance for the answer: tr6-15 (6 items, 15 periods); report the proven optimal objective value.",
+    "en_answer": 37092,
+    "problem_type": "CLSP with setup times (benchmark library)",
+    "difficulty": "NP-hard (feasibility already NP-complete with setup times)",
+    "category": "benchmark-library",
+    "source": "Trigeiro, W.W., Thomas, L.J. & McClain, J.O. (1989). Capacitated Lot Sizing with Setup Times. Management Science, 35(3), 353-366. Instances distributed via Belvaux, G. & Wolsey, L.A., LOTSIZELIB: A Library of Models and Matrices for Lot-Sizing Problems (CORE, Universite catholique de Louvain); also used/extended in Absi & Kedad-Sidhoum (2009), Computers & OR 36.",
+    "answer_verification": "Proven optimal objective values (CPLEX 12.2, branch-and-bound to optimality) published in Haugen, Lanquepin-Chesnais & Olstad (2012), 'A fast Lagrangian heuristic for large-scale Capacitated Lot-size Problems with restricted cost structures', Kybernetika 48(2), 329-345, Table 1: tr6-15 = 37,092 (0.12 s); tr6-30 = 60,835 (0.66 s); tr12-15 = 70,922 (0.88 s); tr12-30 = 129,788 (12.06 s); tr24-15 = 135,970 (0.96 s); tr24-30 = 287,425 (3.84 s). Instance data files (MPS/AMPL) are distributed via LOTSIZELIB (Belvaux & Wolsey, 1999, CORE, UCLouvain).",
+    "key_features": [
+      "multi-item",
+      "capacity and setup times",
+      "540+ instances",
+      "de-facto standard CLSP benchmark",
+      "machine-readable data available"
+    ]
+  },
+  {
+    "en_question": "Solve the Bomberger (1966) 10-item stamping problem reformulated as a discrete-period lot-sizing MIP (DLS-mp-qc-st) instead of a continuous cyclic schedule. Use the classic Bomberger data (setup costs 15, 20, 30, 10, 110, 50, 310, 130, 200, 5; piece costs 0.0065, 0.1775, 0.1275, 0.10, 2.785, 0.2675, 1.50, 5.90, 0.90, 0.04 $/unit; production rates 30000, 8000, 9500, 7500, 2000, 6000, 2400, 1300, 2000, 15000 units/day; demand rates 400, 400, 800, 1600, 80, 80, 24, 340, 340, 400 units/day; setup times 1, 1, 2, 1, 4, 2, 8, 4, 6, 1 hours; 240-day year). Divide the year into periods of length tau = 10 working days (n = 24 periods), provide an initial inventory equal to five days of demand for every product, and require a minimum production quantity of a two-hour runtime (one quarter of the daily production rate) whenever a product is set up. Holding cost per unit per period is 0.10 x piece cost x tau / 240; a setup cost is charged in every period in which a product is produced; within each period the production days plus setup times of all scheduled products cannot exceed tau; no shortages are allowed; the usual inventory balance holds. Minimise the average daily total cost (setup + holding) and report it.",
+    "en_answer": 109.88,
+    "problem_type": "ELSP discretised as multi-item capacitated lot-sizing MIP (DLS-mp-qc-st)",
+    "difficulty": "NP-hard",
+    "category": "multi-item",
+    "source": "Garn, W. (2020). Dynamic lot size MIPs for multiple products and ELSPs with shortages, capacity and changeover limits. arXiv:2004.02740, Section 3.2 (MIP (20)) applied to the Bomberger (1966) data, Table 3.",
+    "answer_verification": "The source reports an average daily cost of $109.88 solved to proven optimality for tau = 10 (and $241.78 with a 36.8% remaining gap for tau = 5 after 90 min); the resulting near-cyclic solution has average days between setups of (20.0, 10.0, 10.0, 10.0, 10.0, 20.4, 30.0, 10.0, 10.0, 10.2) per item. Note this discretised model is not cost-comparable to the continuous common-cycle optimum (41.17 $/day) because setup costs are recharged every period and holding is charged per period block. For multi-level (MLCLSP) benchmarks with BOM structures, the standard library remains Tempelmeier & Derstroff (1996), Management Science 42(5), 738-757, whose results are reported as class averages rather than per-instance optima.",
+    "key_features": [
+      "10 items, 24 periods",
+      "capacity: production + setup time per period",
+      "minimum lot size",
+      "initial inventories",
+      "ELSP-to-DLS discretisation",
+      "documented optimal MIP solution"
+    ]
+  }
+]

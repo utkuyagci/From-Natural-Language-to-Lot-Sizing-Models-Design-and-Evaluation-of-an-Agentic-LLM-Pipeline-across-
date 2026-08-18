@@ -1,0 +1,17 @@
+{
+  "run_timestamp": "2026-07-06_full_run_reconstructed",
+  "dataset": "synthetic",
+  "n_problems": 36,
+  "note": "Reconstructed from terminal output. Agent n_llm_calls/debug_count not captured per-problem (run mean=3.2). Agent cost_displayed used wrong Sonnet fallback pricing; estimated_cost_usd is corrected to DeepSeek V4 Flash rates.",
+  "agent": {
+    "pass_rate": "34/36",
+    "total_cost_displayed_usd": 1.67145,
+    "total_cost_corrected_usd": 0.03412,
+    "total_time_s": 2486.7
+  },
+  "llm": {
+    "pass_rate": "30/36",
+    "total_cost_usd": 0.0144,
+    "total_time_s": 13.7
+  }
+}
