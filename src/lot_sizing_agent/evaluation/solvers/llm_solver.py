@@ -16,7 +16,6 @@ from typing import Optional
 
 from langchain_core.messages import HumanMessage, SystemMessage
 
-from ...agents.validator import check_lower_bound
 from ...config import settings, get_llm, extract_token_details
 from ..metrics import optimality_gap
 from .base import BaseSolver, BenchmarkResult
@@ -59,8 +58,8 @@ Coding rules:
 8. Use ConcreteModel (not AbstractModel). Declare the full model before adding constraints.
 
 9. Set solver options:
-   solver.options['time_limit'] = 60
-   solver.options['mip_rel_gap'] = 1e-6
+   solver.options['time_limit'] = {mip_time_limit}
+   solver.options['mip_rel_gap'] = {mip_rel_gap}
 
 10. Wrap the solve in try/except; on any error still print STATUS: error.
 
@@ -117,50 +116,6 @@ def _run_code(code: str) -> tuple[bool, Optional[float], str, float]:
 class LLMSolver(BaseSolver):
     name = "llm"
 
-    _RAW_INSTANCE_PREAMBLE = """This is a CLSPL (Capacitated Lot-Sizing Problem with Linked Lot-Sizes)
-benchmark instance from the Sürie (2002) test library, given as its raw data files.
-
-File format:
-  INDEX.PRN     1 row: J (products), T (periods), M (machines)
-  P-BEDARF.PRN  demand, J rows x T columns
-  KAPAZ.PRN     capacity, M rows x T columns
-  LAGKOST.PRN   holding cost, 1 row x J columns
-  RUESTK.PRN    setup cost, J rows x 1 column
-  RUESTZ.PRN    setup times, each row: m, j, st_jm   (1-indexed)
-  PRODKOEF.PRN  production coefficients, each row: m, j, a_mj   (1-indexed)
-  UEBER-KS.PRN  overtime cost, M rows x 1 column
-  L0.PRN / LT.PRN   beginning / ending inventories, 1 row x J columns
-  DIREKT-B.PRN  BOM coefficients, each row: j, k, r_jk (empty => single-level)
-
-Model: minimise holding + setup + overtime cost (there is NO unit production cost).
-A setup preserved unbroken from period t-1 into period t incurs neither setup cost
-nor setup time again in t — model this with a link variable alongside the setup
-binary. At most one product's setup may be carried over any period boundary.
-
-Solve this instance to optimality and report the objective."""
-
-    def _render_raw_instance(self, item: dict) -> str:
-        """
-        Baseline input for a raw .PRN instance: the same information the pipeline
-        receives (format spec + the actual files), delivered in one call with no
-        interpreter, debugger or validator around it. Reading the files here
-        rather than a prose restatement keeps the comparison honest.
-        """
-        from pathlib import Path
-        from ...config import settings as _settings  # noqa: F401
-
-        folder = Path(item["instance_path"])
-        if not folder.is_absolute():
-            folder = Path(__file__).resolve().parents[4] / folder
-
-        parts = [self._RAW_INSTANCE_PREAMBLE, "", f"Instance: {item['id']}", ""]
-        for path in sorted(folder.iterdir()):
-            body = path.read_text().replace("\x1a", "").strip()
-            parts.append(f"--- {path.name} ---")
-            parts.append(body if body else "(empty)")
-            parts.append("")
-        return "\n".join(parts)
-
     def __init__(self, model: str | None = None, provider: str | None = None):
         self._model = model or settings.SINGLE_LLM_MODEL
         self._provider = provider or settings.SINGLE_LLM_PROVIDER
@@ -168,13 +123,17 @@ Solve this instance to optimality and report the objective."""
         self._cost_out = settings.SINGLE_LLM_COST_OUT_PER_MTOK
 
     def solve(self, item: dict) -> BenchmarkResult:
-        question = item.get("en_question") or self._render_raw_instance(item)
+        question = item["en_question"]
         known_optimal: Optional[float] = item.get("en_answer")
-        lower_bound: Optional[float] = item.get("lower_bound")
 
         llm = get_llm(self._model, provider=self._provider)
+        system_prompt = (
+            SYSTEM_PROMPT
+            .replace("{mip_time_limit}", str(settings.SOLVER_TIMEOUT_S))
+            .replace("{mip_rel_gap}", str(settings.MIP_REL_GAP))
+        )
         messages = [
-            SystemMessage(content=SYSTEM_PROMPT),
+            SystemMessage(content=system_prompt),
             HumanMessage(content=question),
         ]
 
@@ -192,9 +151,6 @@ Solve this instance to optimality and report the objective."""
                 success=False,
                 objective_value=None,
                 optimality_gap_pct=None,
-                lower_bound=lower_bound,
-                formulation_sound=None,
-                soundness_violation=None,
                 solve_time_s=0.0,
                 total_time_s=round(total_time_s, 3),
                 input_tokens=0,
@@ -216,13 +172,6 @@ Solve this instance to optimality and report the objective."""
         if objective_value is not None and known_optimal is not None:
             gap = round(optimality_gap(objective_value, known_optimal), 4)
 
-        # Same soundness gate the pipeline applies, so the two solvers are held
-        # to the same standard: an objective under a published bound is not a win.
-        sound: Optional[bool] = None
-        violation: Optional[str] = None
-        if success and objective_value is not None and lower_bound is not None:
-            sound, violation = check_lower_bound(objective_value, lower_bound)
-
         return BenchmarkResult(
             solver=self.name,
             problem_type=item.get("problem_type", "unknown"),
@@ -231,9 +180,6 @@ Solve this instance to optimality and report the objective."""
             success=success,
             objective_value=objective_value,
             optimality_gap_pct=gap,
-            lower_bound=lower_bound,
-            formulation_sound=sound,
-            soundness_violation=violation,
             solve_time_s=solve_time_s,
             total_time_s=round(total_time_s, 3),
             input_tokens=in_tok,

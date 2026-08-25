@@ -29,10 +29,18 @@ class Settings(BaseSettings):
     LANGFUSE_BASE_URL: str = "https://cloud.langfuse.com"
 
     # ── Agent models ───────────────────────────────────────────────────────
+    # Formulation runs on the stronger model; the rest stay on flash. Deriving
+    # a mathematical model from a description is not a transcription task the
+    # small model handles reliably.
     ORCHESTRATOR_MODEL: str = "deepseek/deepseek-v4-flash"
-    FORMULATOR_MODEL: str = "deepseek/deepseek-v4-flash"
+    FORMULATOR_MODEL: str = "deepseek/deepseek-v4-pro"
     CODEGEN_MODEL: str = "deepseek/deepseek-v4-flash"
     DEBUGGER_MODEL: str = "deepseek/deepseek-v4-flash"
+
+    # Pricing for the stronger model, $/million tokens. PLACEHOLDER — set these
+    # to the real per-MTok prices in .env or reported costs will be wrong.
+    PRO_COST_IN_PER_MTOK: float = 0.098
+    PRO_COST_OUT_PER_MTOK: float = 0.196
 
     # ── Single-LLM baseline (separate provider/model from the agent) ──────
     SINGLE_LLM_MODEL: str = "deepseek/deepseek-v4-flash"
@@ -48,9 +56,6 @@ class Settings(BaseSettings):
 
     DATASET_PATH: str = "data/lot_sizing_variants.json"
     REAL_DATASET_PATH: str = "data/real_lot_sizing_problems.json"
-    # Index of raw CLSPL .PRN instances (see scripts/build_clsp_manifest.py).
-    # Points at instance directories rather than carrying problem statements.
-    CLSP_MANIFEST_PATH: str = "data/clsp_manifest.json"
 
     model_config = {"env_file": ".env", "env_file_encoding": "utf-8"}
 

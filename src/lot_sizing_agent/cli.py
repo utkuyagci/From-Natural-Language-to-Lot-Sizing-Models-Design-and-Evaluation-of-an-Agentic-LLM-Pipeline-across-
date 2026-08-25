@@ -164,19 +164,15 @@ def benchmark(
     problems: str = typer.Option(
         "synthetic",
         "--problems", "-p",
-        help="Which dataset: 'synthetic', 'real', 'clsp' (raw CLSPL .PRN instances), 'all'.",
+        help="Which dataset: 'synthetic', 'real', 'all'.",
     ),
     dataset: Optional[str] = typer.Option(None, "--dataset", "-d", help="Override dataset path directly."),
     verbose: bool = typer.Option(True, "--verbose/--quiet"),
 ):
-    """Run the full benchmark over the lot sizing dataset (agent only).
-
-    'clsp' reads data/clsp_manifest.json — build it first with
-    scripts/build_clsp_manifest.py.
-    """
+    """Run the full benchmark over the lot sizing dataset (agent only)."""
     from .evaluation.benchmark import run_benchmark
 
-    valid = ("synthetic", "real", "clsp", "all")
+    valid = ("synthetic", "real", "all")
     if problems not in valid:
         typer.echo(f"Error: --problems must be one of: {', '.join(valid)} (got '{problems}')", err=True)
         raise typer.Exit(1)
@@ -198,8 +194,7 @@ def compare(
     problems: str = typer.Option(
         "synthetic",
         "--problems", "-p",
-        help="Which dataset: 'synthetic' (36 generated), 'real' (7 literature), "
-             "'clsp' (raw CLSPL .PRN instances), 'all' (synthetic+real).",
+        help="Which dataset to use: 'synthetic' (36 generated), 'real' (7 literature), 'all' (both).",
     ),
     dataset: Optional[str] = typer.Option(None, "--dataset", "-d", help="Override dataset path directly."),
     output: Optional[str] = typer.Option(None, "--output", "-o", help="Full results JSON path (auto-generated if omitted)."),
@@ -211,15 +206,11 @@ def compare(
       lot-sizing-agent compare                      # all 36 synthetic problems
       lot-sizing-agent compare --problems real      # 7 real literature problems
       lot-sizing-agent compare --problems all       # 43 problems combined
-      lot-sizing-agent compare --problems clsp      # raw CLSPL .PRN instances
       lot-sizing-agent compare --limit 5            # first 5 synthetic problems
-
-    'clsp' reads data/clsp_manifest.json — build it first with
-    scripts/build_clsp_manifest.py.
     """
     from .evaluation.benchmark import run_comparison
 
-    valid = ("synthetic", "real", "clsp", "all")
+    valid = ("synthetic", "real", "all")
     if problems not in valid:
         typer.echo(f"Error: --problems must be one of: {', '.join(valid)} (got '{problems}')", err=True)
         raise typer.Exit(1)

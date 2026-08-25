@@ -7,6 +7,8 @@ from pyomo.environ import (
     Binary, NonNegativeReals, minimize, value, SolverFactory,
 )
 
+from ..config import settings
+
 
 def solve_uls(
     demands: list[float],
@@ -44,8 +46,8 @@ def solve_uls(
     model.end_inv = Constraint(expr=model.I[T - 1] == 0)
 
     solver = SolverFactory("appsi_highs")
-    solver.options["time_limit"] = 60
-    solver.options["mip_rel_gap"] = 1e-6
+    solver.options["time_limit"] = settings.SOLVER_TIMEOUT_S
+    solver.options["mip_rel_gap"] = settings.MIP_REL_GAP
     results = solver.solve(model, tee=False)
 
     status = str(results.solver.termination_condition)

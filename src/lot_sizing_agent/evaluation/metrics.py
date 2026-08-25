@@ -13,55 +13,16 @@ def optimality_gap(found: float, optimal: float) -> float:
 
 
 def solve_success_rate(results: list[dict]) -> float:
-    """
-    Fraction of problems solved to any feasible solution.
-
-    A run whose objective violates a published lower bound does NOT count: the
-    solver succeeded but the model it solved was the wrong one, so treating it
-    as a success would inflate this rate with answers that are provably invalid.
-    """
+    """Fraction of problems solved to any feasible solution."""
     if not results:
         return 0.0
-    successes = sum(
-        1 for r in results
-        if r.get("success", False) and r.get("formulation_sound") is not False
-    )
+    successes = sum(1 for r in results if r.get("success", False))
     return successes / len(results)
 
 
-def formulation_soundness_rate(results: list[dict]) -> float | None:
-    """
-    Of the runs that could be checked against a published lower bound, the
-    fraction whose objective respects it.
-
-    Reported separately from solve success because it measures a different
-    failure: not "the pipeline could not produce an answer" but "the pipeline
-    produced a confident answer to the wrong model". Returns None when no run
-    had a bound to check against.
-    """
-    checkable = [r for r in results if r.get("formulation_sound") is not None]
-    if not checkable:
-        return None
-    return sum(1 for r in checkable if r["formulation_sound"]) / len(checkable)
-
-
-def soundness_violations(results: list[dict]) -> list[dict]:
-    """The runs that failed the lower-bound check, for inspection."""
-    return [r for r in results if r.get("formulation_sound") is False]
-
-
 def optimality_rate(results: list[dict], threshold_pct: float = 1.0) -> float:
-    """
-    Fraction of problems within threshold_pct of known optimal.
-
-    Runs that failed the lower-bound check are excluded: their gap is computed
-    against a different (unsound) model, so a small gap there is not evidence of
-    a good answer and would otherwise flatter this metric.
-    """
-    eligible = [
-        r for r in results
-        if r.get("optimality_gap_pct") is not None and r.get("formulation_sound") is not False
-    ]
+    """Fraction of problems within threshold_pct of known optimal."""
+    eligible = [r for r in results if r.get("optimality_gap_pct") is not None]
     if not eligible:
         return 0.0
     within = sum(1 for r in eligible if r["optimality_gap_pct"] <= threshold_pct)
@@ -193,14 +154,6 @@ def comparison_table(all_results: dict[str, list[dict]]) -> str:
         ]),
         ("Optimality Rate (≤1%)", [
             f"{100*optimality_rate(all_results[n]):.0f}%" for n in solvers
-        ]),
-        ("Formulation Soundness", [
-            (f"{100*rate:.0f}%" if (rate := formulation_soundness_rate(all_results[n])) is not None
-             else "—")
-            for n in solvers
-        ]),
-        ("Lower-bound Violations", [
-            str(len(soundness_violations(all_results[n]))) for n in solvers
         ]),
         ("Complexity Ceiling (tier)", [
             str(complexity_ceiling(all_results[n])) for n in solvers

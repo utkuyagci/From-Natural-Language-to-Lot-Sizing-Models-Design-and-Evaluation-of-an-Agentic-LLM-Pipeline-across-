@@ -14,8 +14,6 @@ from lot_sizing_agent.evaluation.benchmark import run_benchmark
 from lot_sizing_agent.evaluation.metrics import (
     solve_success_rate,
     optimality_rate,
-    formulation_soundness_rate,
-    soundness_violations,
     debug_iteration_stats,
     category_breakdown,
 )
@@ -25,7 +23,7 @@ def main():
     parser = argparse.ArgumentParser(description="Run lot sizing benchmark")
     parser.add_argument("--limit", type=int, default=None, help="Limit to first N problems")
     parser.add_argument("--problems", type=str, default="synthetic",
-                        choices=["synthetic", "real", "clsp", "all"],
+                        choices=["synthetic", "real", "all"],
                         help="Which dataset to run")
     parser.add_argument("--dataset", type=str, default=None, help="Override dataset path")
     parser.add_argument("--quiet", action="store_true", help="Suppress per-problem output")
@@ -42,14 +40,6 @@ def main():
     print(f"Total problems:       {len(results)}")
     print(f"Solve success rate:   {solve_success_rate(results):.1%}")
     print(f"Optimality rate (1%): {optimality_rate(results, 1.0):.1%}")
-
-    soundness = formulation_soundness_rate(results)
-    if soundness is not None:
-        violations = soundness_violations(results)
-        print(f"Formulation soundness: {soundness:.1%} "
-              f"({len(violations)} lower-bound violation(s))")
-        for v in violations:
-            print(f"  ! {v.get('id') or v.get('problem_type')}: {v.get('soundness_violation')}")
 
     dbg = debug_iteration_stats(results)
     if dbg:

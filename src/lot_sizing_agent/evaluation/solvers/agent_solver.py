@@ -19,6 +19,10 @@ _MODEL_COSTS: dict[str, tuple[float, float]] = {
         settings.SINGLE_LLM_COST_IN_PER_MTOK,
         settings.SINGLE_LLM_COST_OUT_PER_MTOK,
     ),
+    "deepseek/deepseek-v4-pro": (
+        settings.PRO_COST_IN_PER_MTOK,
+        settings.PRO_COST_OUT_PER_MTOK,
+    ),
     # Legacy Claude models kept for reference
     "claude-haiku-4-5-20251001": (0.80, 4.0),
     "claude-sonnet-4-6": (3.0, 15.0),
@@ -33,7 +37,6 @@ _FALLBACK_COST = (
 _NODE_MODELS = {
     "orchestrator": lambda: settings.ORCHESTRATOR_MODEL,
     "formulator": lambda: settings.FORMULATOR_MODEL,
-    "instance_interpreter": lambda: settings.FORMULATOR_MODEL,
     "codegen": lambda: settings.CODEGEN_MODEL,
     "debugger": lambda: settings.DEBUGGER_MODEL,
 }
@@ -64,11 +67,8 @@ class AgentSolver(BaseSolver):
         self._graph = build_graph()
 
     def solve(self, item: dict) -> BenchmarkResult:
-        from ..benchmark import describe_item, resolve_instance_payload
-
-        question = item.get("en_question") or describe_item(item)
+        question = item["en_question"]
         known_optimal: Optional[float] = item.get("en_answer")
-        instance_payload = resolve_instance_payload(item)
 
         callbacks = []
         handler = get_langfuse_handler()
@@ -80,11 +80,7 @@ class AgentSolver(BaseSolver):
             run_config["callbacks"] = callbacks
 
         initial_state = make_initial_state(
-            user_input=question,
-            known_optimal=known_optimal,
-            formulation=item.get("formulation"),
-            instance_payload=instance_payload,
-            lower_bound=item.get("lower_bound"),
+            user_input=question, known_optimal=known_optimal
         )
 
         wall_start = time.time()
@@ -100,17 +96,8 @@ class AgentSolver(BaseSolver):
         token_usage: dict[str, int] = final_state.get("token_usage") or {}
         debug_count: int = final_state.get("debug_count", 0)
 
-        # Guaranteed LLM calls before any debugging, by entry path:
-        #   pre-built formulation -> codegen only
-        #   raw instance payload  -> instance_interpreter + codegen
-        #   prose                 -> orchestrator + formulator + codegen
-        if item.get("formulation"):
-            base_calls = 1
-        elif instance_payload:
-            base_calls = 2
-        else:
-            base_calls = 3
-        n_llm_calls = base_calls + debug_count
+        # 3 guaranteed LLM calls (orchestrator + formulator + codegen) + debug loops
+        n_llm_calls = 3 + debug_count
 
         in_tok, out_tok, cost = _estimate_cost(token_usage)
 
@@ -127,9 +114,6 @@ class AgentSolver(BaseSolver):
             success=execution_result.get("success", False),
             objective_value=objective_value,
             optimality_gap_pct=gap,
-            lower_bound=item.get("lower_bound"),
-            formulation_sound=final_state.get("formulation_sound"),
-            soundness_violation=final_state.get("soundness_violation"),
             solve_time_s=execution_result.get("solve_time_s", 0.0),
             total_time_s=round(total_time_s, 3),
             input_tokens=in_tok,

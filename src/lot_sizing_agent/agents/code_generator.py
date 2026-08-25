@@ -48,12 +48,25 @@ Coding rules:
 9. If the solver returns infeasible or unbounded, still print STATUS then exit.
 
 10. Set solver options:
-    solver.options['time_limit'] = 60
-    solver.options['mip_rel_gap'] = 1e-6
+    solver.options['time_limit'] = {mip_time_limit}
+    solver.options['mip_rel_gap'] = {mip_rel_gap}
 
 11. Wrap the solve in try/except to catch unexpected errors and print STATUS: error.
 
 Return ONLY the Python code. No markdown fences. No prose."""
+
+
+def _build_system_prompt() -> str:
+    """
+    Fill the solver budgets from settings. Plain replacement rather than
+    str.format because the prompt contains literal braces (f-string examples,
+    Pyomo lambdas) that format() would try to interpret.
+    """
+    return (
+        SYSTEM_PROMPT
+        .replace("{mip_time_limit}", str(settings.SOLVER_TIMEOUT_S))
+        .replace("{mip_rel_gap}", str(settings.MIP_REL_GAP))
+    )
 
 
 def code_generator_node(state: AgentState, config: RunnableConfig) -> dict:
@@ -64,7 +77,7 @@ def code_generator_node(state: AgentState, config: RunnableConfig) -> dict:
         return {"error": "No formulation available for code generation"}
 
     messages = [
-        SystemMessage(content=SYSTEM_PROMPT),
+        SystemMessage(content=_build_system_prompt()),
         HumanMessage(
             content=(
                 f"Generate Python solver code for this lot sizing formulation:\n\n"

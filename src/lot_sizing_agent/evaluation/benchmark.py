@@ -34,13 +34,10 @@ def _load_problems(problems: str, dataset_path: Optional[str]) -> list[dict]:
     Load problems based on filter:
       'synthetic' → lot_sizing_variants.json
       'real'      → real_lot_sizing_problems.json
-      'clsp'      → CLSPL manifest (raw .PRN instances, no prose)
       'all'       → synthetic + real concatenated
     """
     if problems == "real":
         return load_dataset(dataset_path or settings.REAL_DATASET_PATH)
-    if problems == "clsp":
-        return load_dataset(dataset_path or settings.CLSP_MANIFEST_PATH)
     if problems == "all":
         synthetic = load_dataset(dataset_path or settings.DATASET_PATH)
         real = load_dataset(settings.REAL_DATASET_PATH)
@@ -49,33 +46,11 @@ def _load_problems(problems: str, dataset_path: Optional[str]) -> list[dict]:
     return load_dataset(dataset_path or settings.DATASET_PATH)
 
 
-def resolve_instance_payload(item: dict) -> Optional[dict]:
-    """
-    Manifest items carry a pointer to a raw instance directory rather than a
-    problem statement. Load the actual arrays here, at run time, so the
-    benchmark file stays an index and the source data is never rewritten.
-    """
-    if not item.get("instance_path"):
-        return None
-    from ..adapters.clsp_loader import load_clspl_instance
-    return load_clspl_instance(item["instance_id"], item["source"])
-
-
-def describe_item(item: dict) -> str:
-    """Human-readable one-liner for logging, for prose and manifest items alike."""
-    if item.get("instance_path"):
-        return (
-            f"{item['id']} ({item['n_items']} items x {item['n_periods']} periods, "
-            f"{item['n_machines']} machine)"
-        )
-    return item.get("en_question", "")[:250].replace("\n", " ")
-
-
 # ── Agent-only benchmark ───────────────────────────────────────────────────────
 
 def _run_one(graph, item: dict) -> dict:
     """Run the pipeline on a single dataset item (prose or raw instance)."""
-    question = item.get("en_question") or describe_item(item)
+    question = item["en_question"]
     known_optimal = item.get("en_answer")
     problem_type = item.get("problem_type", "unknown")
 
@@ -91,9 +66,6 @@ def _run_one(graph, item: dict) -> dict:
     initial_state = make_initial_state(
         user_input=question,
         known_optimal=known_optimal,
-        formulation=item.get("formulation"),
-        instance_payload=resolve_instance_payload(item),
-        lower_bound=item.get("lower_bound"),
     )
 
     try:
@@ -105,18 +77,14 @@ def _run_one(graph, item: dict) -> dict:
 
     execution_result = final_state.get("execution_result") or {}
     return {
-        "id": item.get("id"),
         "problem_type": problem_type,
         "category": item.get("category", "unknown"),
         "known_optimal": known_optimal,
-        "lower_bound": item.get("lower_bound"),
         "success": execution_result.get("success", False),
         "objective_value": execution_result.get("objective_value"),
         "solver_status": execution_result.get("solver_status", "error"),
         "solve_time_s": execution_result.get("solve_time_s", 0.0),
         "optimality_gap_pct": final_state.get("optimality_gap_pct"),
-        "formulation_sound": final_state.get("formulation_sound"),
-        "soundness_violation": final_state.get("soundness_violation"),
         "debug_count": final_state.get("debug_count", 0),
         "token_usage": final_state.get("token_usage", {}),
         "error": final_state.get("error"),
@@ -144,24 +112,16 @@ def run_benchmark(
 
     for i, item in enumerate(dataset):
         if verbose:
-            label = item.get("id") or item.get("problem_type", "?")
-            print(f"\n[{i+1}/{len(dataset)}] {label} "
+            print(f"\n[{i+1}/{len(dataset)}] {item.get('problem_type', '?')} "
                   f"— known_optimal={item.get('en_answer')}")
 
         result = runner(graph, item)
         results.append(result)
 
         if verbose:
-            if result.get("formulation_sound") is False:
-                status = "UNSOUND"
-            elif result["success"]:
-                status = "OK"
-            else:
-                status = "FAIL"
+            status = "OK" if result["success"] else "FAIL"
             gap = f"{result['optimality_gap_pct']:.4f}%" if result["optimality_gap_pct"] is not None else "N/A"
             print(f"  {status} | obj={result['objective_value']} | gap={gap} | debug={result['debug_count']}")
-            if result.get("soundness_violation"):
-                print(f"    ! {result['soundness_violation']}")
 
     if verbose:
         print("\n" + "=" * 80)
@@ -202,13 +162,10 @@ def _save_problem_result(
     filename = run_dir / f"problem_{index:03d}_{slug}.json"
     payload = {
         "problem_index": index,
-        "id": item.get("id"),
         "problem_type": item.get("problem_type"),
         "category": item.get("category"),
         "known_optimal": item.get("en_answer"),
-        "lower_bound": item.get("lower_bound"),
-        "instance_path": item.get("instance_path"),
-        "question_preview": describe_item(item)[:300],
+        "question_preview": item.get("en_question", "")[:300],
         "results": {
             solver: dict(result)
             for solver, result in results_by_solver.items()
@@ -244,8 +201,8 @@ def run_comparison(
 
     n = len(dataset)
     for i, item in enumerate(dataset):
-        question_preview = describe_item(item)
-        source = item.get("citation") or item.get("source", "")
+        question_preview = item.get("en_question", "")[:250].replace("\n", " ")
+        source = item.get("source", "")
 
         if verbose:
             print(f"\n{'─'*70}", flush=True)
@@ -254,8 +211,6 @@ def run_comparison(
             if source:
                 print(f"  Source   : {source[:80]}", flush=True)
             print(f"  Optimal  : {item.get('en_answer')}", flush=True)
-            if item.get("lower_bound") is not None:
-                print(f"  Lower bd : {item['lower_bound']}", flush=True)
             print(f"  Question : {question_preview}...", flush=True)
             print(flush=True)
 
@@ -267,12 +222,7 @@ def run_comparison(
             problem_results[solver.name] = result
 
             if verbose:
-                if result.get("formulation_sound") is False:
-                    status = "UNSOUND"
-                elif result["success"]:
-                    status = "OK "
-                else:
-                    status = "FAIL"
+                status = "OK " if result["success"] else "FAIL"
                 gap = (
                     f"{result['optimality_gap_pct']:.4f}%"
                     if result["optimality_gap_pct"] is not None
