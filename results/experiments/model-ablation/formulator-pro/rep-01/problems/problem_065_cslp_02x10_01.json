@@ -1,0 +1,40 @@
+{
+  "problem_index": 65,
+  "instance_id": "cslp/02x10_01",
+  "problem_type": "CSLP (Continuous Setup Lot Sizing Problem)",
+  "category": "small-bucket",
+  "complexity_tier": 5,
+  "extensions": [
+    "setup-carryover",
+    "startup-costs"
+  ],
+  "known_optimal": 875.0,
+  "question_preview": "A single machine makes 2 products over 10 shifts (Shift 1 to Shift 10). In any one shift the machine may be set up for at most one product, so two products can never be made in the same shift. Unlike a fully inflexible line, the machine does not have to run for the whole shift: it may produce any qu",
+  "results": {
+    "agent": {
+      "instance_id": "cslp/02x10_01",
+      "problem_type": "CSLP (Continuous Setup Lot Sizing Problem)",
+      "category": "small-bucket",
+      "complexity_tier": 5,
+      "extensions": [
+        "setup-carryover",
+        "startup-costs"
+      ],
+      "known_optimal": 875.0,
+      "success": true,
+      "objective_value": 875.0,
+      "solver_status": "optimal",
+      "solve_time_s": 0.323,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 1,
+      "token_usage": {
+        "orchestrator": 1042,
+        "formulator": 31041,
+        "codegen": 3792,
+        "debugger": 2740
+      },
+      "error": null
+    }
+  },
+  "_note": "Backfilled 2026-09-20 from results.json + dataset during reorg; the original run did not write per-problem files."
+}

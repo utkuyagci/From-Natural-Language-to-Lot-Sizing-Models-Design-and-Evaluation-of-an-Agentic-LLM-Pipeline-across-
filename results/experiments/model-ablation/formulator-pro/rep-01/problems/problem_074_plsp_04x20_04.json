@@ -1,0 +1,42 @@
+{
+  "problem_index": 74,
+  "instance_id": "plsp/04x20_04",
+  "problem_type": "PLSP (Proportional Lot Sizing and Scheduling Problem)",
+  "category": "small-bucket",
+  "complexity_tier": 5,
+  "extensions": [
+    "setup-carryover",
+    "startup-costs",
+    "setup-times"
+  ],
+  "known_optimal": 1805.1,
+  "question_preview": "A single machine makes 4 products over 20 shifts (Shift 1 to Shift 20). At every moment the machine stands configured for exactly one product, and the configuration it is left in at the end of a shift is what it starts the next shift with. Because a changeover can be performed part-way through a shi",
+  "results": {
+    "agent": {
+      "instance_id": "plsp/04x20_04",
+      "problem_type": "PLSP (Proportional Lot Sizing and Scheduling Problem)",
+      "category": "small-bucket",
+      "complexity_tier": 5,
+      "extensions": [
+        "setup-carryover",
+        "startup-costs",
+        "setup-times"
+      ],
+      "known_optimal": 1805.1,
+      "success": true,
+      "objective_value": 1805.1,
+      "solver_status": "optimal",
+      "solve_time_s": 0.885,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 1,
+      "token_usage": {
+        "orchestrator": 1031,
+        "formulator": 7483,
+        "codegen": 3521,
+        "debugger": 8077
+      },
+      "error": null
+    }
+  },
+  "_note": "Backfilled 2026-09-20 from results.json + dataset during reorg; the original run did not write per-problem files."
+}

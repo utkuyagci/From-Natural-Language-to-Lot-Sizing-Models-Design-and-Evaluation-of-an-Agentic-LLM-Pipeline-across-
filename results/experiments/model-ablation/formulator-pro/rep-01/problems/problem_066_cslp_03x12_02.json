@@ -1,0 +1,38 @@
+{
+  "problem_index": 66,
+  "instance_id": "cslp/03x12_02",
+  "problem_type": "CSLP (Continuous Setup Lot Sizing Problem)",
+  "category": "small-bucket",
+  "complexity_tier": 5,
+  "extensions": [
+    "setup-carryover",
+    "startup-costs"
+  ],
+  "known_optimal": 1398.5,
+  "question_preview": "A single machine makes 3 products over 12 shifts (Shift 1 to Shift 12). In any one shift the machine may be set up for at most one product, so two products can never be made in the same shift. Unlike a fully inflexible line, the machine does not have to run for the whole shift: it may produce any qu",
+  "results": {
+    "agent": {
+      "instance_id": "cslp/03x12_02",
+      "problem_type": "CSLP (Continuous Setup Lot Sizing Problem)",
+      "category": "small-bucket",
+      "complexity_tier": 5,
+      "extensions": [
+        "setup-carryover",
+        "startup-costs"
+      ],
+      "known_optimal": 1398.5,
+      "success": false,
+      "objective_value": null,
+      "solver_status": "error",
+      "solve_time_s": 0.293,
+      "optimality_gap_pct": null,
+      "debug_count": 3,
+      "token_usage": {
+        "orchestrator": 1289,
+        "debugger": 3844
+      },
+      "error": "No formulation available for code generation"
+    }
+  },
+  "_note": "Backfilled 2026-09-20 from results.json + dataset during reorg; the original run did not write per-problem files."
+}

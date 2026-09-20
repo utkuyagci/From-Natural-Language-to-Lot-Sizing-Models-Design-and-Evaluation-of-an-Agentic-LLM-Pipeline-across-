@@ -1,0 +1,42 @@
+{
+  "problem_index": 35,
+  "instance_id": "clsp-batch/05x12_06",
+  "problem_type": "CLSP-BATCH (Capacitated Lot Sizing with integer batches and minimum lot sizes)",
+  "category": "multi-item",
+  "complexity_tier": 3,
+  "extensions": [
+    "batching",
+    "minimum-lot-size",
+    "boundary-inventory"
+  ],
+  "known_optimal": 15091.4,
+  "question_preview": "A workshop makes 5 products over 12 weeks (Week 1 to Week 12) on one shared line. The line cannot produce arbitrary quantities. Each product is made in standard containers, and only whole containers can be produced: a container of Products 1 through 5 holds 25, 20, 10, 20, 12 units respectively. Mor",
+  "results": {
+    "agent": {
+      "instance_id": "clsp-batch/05x12_06",
+      "problem_type": "CLSP-BATCH (Capacitated Lot Sizing with integer batches and minimum lot sizes)",
+      "category": "multi-item",
+      "complexity_tier": 3,
+      "extensions": [
+        "batching",
+        "minimum-lot-size",
+        "boundary-inventory"
+      ],
+      "known_optimal": 15091.4,
+      "success": true,
+      "objective_value": 15091.4,
+      "solver_status": "optimal",
+      "solve_time_s": 1.855,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 2,
+      "token_usage": {
+        "orchestrator": 967,
+        "formulator": 6370,
+        "codegen": 2318,
+        "debugger": 5264
+      },
+      "error": null
+    }
+  },
+  "_note": "Backfilled 2026-09-20 from results.json + dataset during reorg; the original run did not write per-problem files."
+}

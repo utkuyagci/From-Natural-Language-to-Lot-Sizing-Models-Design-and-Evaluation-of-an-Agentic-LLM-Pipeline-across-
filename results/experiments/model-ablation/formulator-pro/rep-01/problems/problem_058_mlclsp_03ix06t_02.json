@@ -1,0 +1,37 @@
+{
+  "problem_index": 58,
+  "instance_id": "mlclsp/03ix06t_02",
+  "problem_type": "MLCLSP (Multi-Level Capacitated Lot Sizing)",
+  "category": "multi-level",
+  "complexity_tier": 4,
+  "extensions": [
+    "bill-of-materials"
+  ],
+  "known_optimal": 2405.815931,
+  "question_preview": "You plan production across a 3-level bill-of-materials (BOM) over 6 periods (Period 0 to Period 5) where all items share a single capacitated resource in every period. The items form a serial structure: Item 0 is the finished product with external demand and each item is built from the next item dow",
+  "results": {
+    "agent": {
+      "instance_id": "mlclsp/03ix06t_02",
+      "problem_type": "MLCLSP (Multi-Level Capacitated Lot Sizing)",
+      "category": "multi-level",
+      "complexity_tier": 4,
+      "extensions": [
+        "bill-of-materials"
+      ],
+      "known_optimal": 2405.815931,
+      "success": true,
+      "objective_value": 2405.815943,
+      "solver_status": "optimal",
+      "solve_time_s": 0.362,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 922,
+        "formulator": 5379,
+        "codegen": 3131
+      },
+      "error": null
+    }
+  },
+  "_note": "Backfilled 2026-09-20 from results.json + dataset during reorg; the original run did not write per-problem files."
+}

@@ -1,0 +1,38 @@
+{
+  "problem_index": 56,
+  "instance_id": "multi-echelon/04ix06t_02",
+  "problem_type": "Multi-Echelon Lot Sizing (serial supply chain)",
+  "category": "multi-level",
+  "complexity_tier": 4,
+  "extensions": [
+    "multi-echelon"
+  ],
+  "known_optimal": 3570.22,
+  "question_preview": "Plan ordering and inventory across a serial supply chain of 4 echelons over 6 periods (Period 0 to Period 5). Echelon 0 is the most upstream stocking point (supplier) and echelon 3 is the downstream point facing external customer demand; each echelon replenishes the next one downstream. Minimise the",
+  "results": {
+    "agent": {
+      "instance_id": "multi-echelon/04ix06t_02",
+      "problem_type": "Multi-Echelon Lot Sizing (serial supply chain)",
+      "category": "multi-level",
+      "complexity_tier": 4,
+      "extensions": [
+        "multi-echelon"
+      ],
+      "known_optimal": 3570.22,
+      "success": true,
+      "objective_value": 3570.22,
+      "solver_status": "optimal",
+      "solve_time_s": 0.202,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 1,
+      "token_usage": {
+        "orchestrator": 771,
+        "formulator": 7255,
+        "codegen": 2248,
+        "debugger": 2854
+      },
+      "error": null
+    }
+  },
+  "_note": "Backfilled 2026-09-20 from results.json + dataset during reorg; the original run did not write per-problem files."
+}

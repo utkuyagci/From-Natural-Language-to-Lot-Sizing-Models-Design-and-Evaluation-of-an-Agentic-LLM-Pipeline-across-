@@ -1,0 +1,20 @@
+{
+  "experiment": "model-ablation",
+  "config": "formulator-codegen-pro",
+  "replicate": 1,
+  "dataset": {
+    "path": "data/lot_sizing_benchmark.json",
+    "sha256_16": "d94cf57e9fd30b07",
+    "n_problems": 90
+  },
+  "models": {
+    "orchestrator": "deepseek/deepseek-v4-flash",
+    "formulator": "deepseek/deepseek-v4-pro",
+    "codegen": "deepseek/deepseek-v4-pro",
+    "debugger": "deepseek/deepseek-v4-flash"
+  },
+  "prompt_variant": "v1-baseline",
+  "pipeline_variant": "full",
+  "run_timestamp": "2026-09-16T22:14:59.890346",
+  "provenance": "RETROFITTED during results/ reorganisation on 2026-09-20. Models inferred from filename and run output; git commit at run time not recorded. Runs predate the verdict taxonomy."
+}

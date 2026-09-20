@@ -79,8 +79,10 @@ def _make_run_dir(output_path: Optional[str], problems: str) -> tuple[Path, Path
     if output_path:
         full_path = Path(output_path)
     else:
-        results_dir = Path("results")
-        results_dir.mkdir(exist_ok=True)
+        # Ad-hoc runs land under results/scratch/; experiments/ is written by
+        # scripts/run_experiment.py, which owns the <config>/rep-NN layout.
+        results_dir = Path("results") / "scratch"
+        results_dir.mkdir(parents=True, exist_ok=True)
         full_path = results_dir / f"{problems}_run_{ts}.json"
 
     run_dir = full_path.parent / full_path.stem
@@ -170,6 +172,11 @@ def run_benchmark(
 
         result = runner(graph, item)
         results.append(result)
+
+        # Save per-problem immediately, same layout as run_comparison, so an
+        # interrupted run keeps everything finished up to that point.
+        if save and run_dir is not None:
+            _save_problem_result(run_dir, i + 1, item, {"agent": result})
 
         if verbose:
             status = "OK" if result["success"] else "FAIL"

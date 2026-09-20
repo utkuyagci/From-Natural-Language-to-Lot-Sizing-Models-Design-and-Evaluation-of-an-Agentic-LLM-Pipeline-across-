@@ -1,0 +1,39 @@
+{
+  "problem_index": 26,
+  "instance_id": "lsp-ib/03x08_03",
+  "problem_type": "CLSP-IB (Capacitated Lot Sizing with non-zero boundary inventory)",
+  "category": "multi-item",
+  "complexity_tier": 3,
+  "extensions": [
+    "boundary-inventory",
+    "setup-times"
+  ],
+  "known_optimal": 4860.5,
+  "question_preview": "A plant produces 3 products on one shared line over 8 months (Month 1 to Month 8). All demand must be met in the month it occurs; late delivery is not allowed.\n\nThe plant does not start the horizon empty. Opening stock already held when Month 1 begins, for Products 1 to 3 respectively: 89, 27, 57. T",
+  "results": {
+    "agent": {
+      "instance_id": "lsp-ib/03x08_03",
+      "problem_type": "CLSP-IB (Capacitated Lot Sizing with non-zero boundary inventory)",
+      "category": "multi-item",
+      "complexity_tier": 3,
+      "extensions": [
+        "boundary-inventory",
+        "setup-times"
+      ],
+      "known_optimal": 4860.5,
+      "success": true,
+      "objective_value": 4860.5,
+      "solver_status": "optimal",
+      "solve_time_s": 0.331,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 989,
+        "formulator": 5590,
+        "codegen": 2557
+      },
+      "error": null
+    }
+  },
+  "_note": "Backfilled 2026-09-20 from results.json + dataset during reorg; the original run did not write per-problem files."
+}

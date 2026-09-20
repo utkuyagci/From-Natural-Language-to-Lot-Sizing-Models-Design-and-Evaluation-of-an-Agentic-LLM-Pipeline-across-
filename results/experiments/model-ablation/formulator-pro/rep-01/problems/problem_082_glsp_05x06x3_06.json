@@ -1,0 +1,41 @@
+{
+  "problem_index": 82,
+  "instance_id": "glsp/05x06x3_06",
+  "problem_type": "GLSP (General Lot Sizing and Scheduling Problem)",
+  "category": "small-bucket",
+  "complexity_tier": 5,
+  "extensions": [
+    "setup-carryover",
+    "sequence-dependent-setups",
+    "minimum-lot-size"
+  ],
+  "known_optimal": 779.9,
+  "question_preview": "A single machine makes 5 products over 6 weeks (Week 1 to Week 6). Each week is divided into 3 production slots, giving 18 slots in sequence over the horizon; slots 1 to 3 belong to Week 1, the next 3 to Week 2, and so on. In each slot the machine is set up for exactly one product and can make only ",
+  "results": {
+    "agent": {
+      "instance_id": "glsp/05x06x3_06",
+      "problem_type": "GLSP (General Lot Sizing and Scheduling Problem)",
+      "category": "small-bucket",
+      "complexity_tier": 5,
+      "extensions": [
+        "setup-carryover",
+        "sequence-dependent-setups",
+        "minimum-lot-size"
+      ],
+      "known_optimal": 779.9,
+      "success": true,
+      "objective_value": 779.9,
+      "solver_status": "optimal",
+      "solve_time_s": 16.773,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 1502,
+        "formulator": 44981,
+        "codegen": 6724
+      },
+      "error": null
+    }
+  },
+  "_note": "Backfilled 2026-09-20 from results.json + dataset during reorg; the original run did not write per-problem files."
+}

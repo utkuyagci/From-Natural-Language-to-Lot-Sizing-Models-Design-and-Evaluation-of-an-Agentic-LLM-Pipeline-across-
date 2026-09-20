@@ -1,0 +1,40 @@
+{
+  "problem_index": 41,
+  "instance_id": "clspm/06x10x4m_06",
+  "problem_type": "CLSPM (Capacitated Lot Sizing with parallel machines)",
+  "category": "multi-item",
+  "complexity_tier": 3,
+  "extensions": [
+    "parallel-machines",
+    "setup-times"
+  ],
+  "known_optimal": 7463.6,
+  "question_preview": "A plant runs 4 machines side by side and makes 6 products on them over 10 weeks (Week 1 to Week 10). Any product can be made on any machine, and a product's weekly requirement may be split across several machines. Each machine works independently and has its own weekly time budget: 150, 150, 152, 14",
+  "results": {
+    "agent": {
+      "instance_id": "clspm/06x10x4m_06",
+      "problem_type": "CLSPM (Capacitated Lot Sizing with parallel machines)",
+      "category": "multi-item",
+      "complexity_tier": 3,
+      "extensions": [
+        "parallel-machines",
+        "setup-times"
+      ],
+      "known_optimal": 7463.6,
+      "success": true,
+      "objective_value": 7463.6,
+      "solver_status": "optimal",
+      "solve_time_s": 4.344,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 2,
+      "token_usage": {
+        "orchestrator": 1270,
+        "formulator": 9114,
+        "codegen": 3187,
+        "debugger": 8025
+      },
+      "error": null
+    }
+  },
+  "_note": "Backfilled 2026-09-20 from results.json + dataset during reorg; the original run did not write per-problem files."
+}

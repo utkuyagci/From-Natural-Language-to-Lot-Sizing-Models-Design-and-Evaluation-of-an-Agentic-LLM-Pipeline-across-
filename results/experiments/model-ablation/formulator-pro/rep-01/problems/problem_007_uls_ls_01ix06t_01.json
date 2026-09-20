@@ -1,0 +1,37 @@
+{
+  "problem_index": 7,
+  "instance_id": "uls-ls/01ix06t_01",
+  "problem_type": "ULS-LS (Uncapacitated Lot Sizing with Lost Sales)",
+  "category": "single-item-uncapacitated",
+  "complexity_tier": 1,
+  "extensions": [
+    "lost-sales"
+  ],
+  "known_optimal": 1930.96,
+  "question_preview": "Plan production of a single product over 6 periods (Period 0 to Period 5) with unlimited capacity, where any demand that is not met in its own period is permanently lost (no backlogging) at a lost-sales penalty per unit. Minimise the sum of fixed setup costs, variable production costs, inventory hol",
+  "results": {
+    "agent": {
+      "instance_id": "uls-ls/01ix06t_01",
+      "problem_type": "ULS-LS (Uncapacitated Lot Sizing with Lost Sales)",
+      "category": "single-item-uncapacitated",
+      "complexity_tier": 1,
+      "extensions": [
+        "lost-sales"
+      ],
+      "known_optimal": 1930.96,
+      "success": true,
+      "objective_value": 1930.96,
+      "solver_status": "optimal",
+      "solve_time_s": 0.341,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 936,
+        "formulator": 4302,
+        "codegen": 3752
+      },
+      "error": null
+    }
+  },
+  "_note": "Backfilled 2026-09-20 from results.json + dataset during reorg; the original run did not write per-problem files."
+}

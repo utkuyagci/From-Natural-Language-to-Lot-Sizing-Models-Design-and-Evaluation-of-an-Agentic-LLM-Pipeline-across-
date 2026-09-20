@@ -1,0 +1,38 @@
+{
+  "problem_index": 49,
+  "instance_id": "mlls-lt/assembly-4_T6_01",
+  "problem_type": "MLLS-LT (Multi-Level Lot Sizing, assembly structure, with lead times)",
+  "category": "multi-level",
+  "complexity_tier": 4,
+  "extensions": [
+    "bill-of-materials",
+    "lead-times"
+  ],
+  "known_optimal": 1437.2,
+  "question_preview": "A factory assembles a finished product, Item 1, from a hierarchy of 4 manufactured items over 6 months (Month 1 to Month 6). Only Item 1 is sold to customers; every other item exists solely because items above it in the hierarchy consume it.\n\nThe assembly relationships are:\nOne unit of Item 1 requir",
+  "results": {
+    "agent": {
+      "instance_id": "mlls-lt/assembly-4_T6_01",
+      "problem_type": "MLLS-LT (Multi-Level Lot Sizing, assembly structure, with lead times)",
+      "category": "multi-level",
+      "complexity_tier": 4,
+      "extensions": [
+        "bill-of-materials",
+        "lead-times"
+      ],
+      "known_optimal": 1437.2,
+      "success": false,
+      "objective_value": null,
+      "solver_status": "error",
+      "solve_time_s": 0.273,
+      "optimality_gap_pct": null,
+      "debug_count": 3,
+      "token_usage": {
+        "orchestrator": 845,
+        "debugger": 6474
+      },
+      "error": "No formulation available for code generation"
+    }
+  },
+  "_note": "Backfilled 2026-09-20 from results.json + dataset during reorg; the original run did not write per-problem files."
+}

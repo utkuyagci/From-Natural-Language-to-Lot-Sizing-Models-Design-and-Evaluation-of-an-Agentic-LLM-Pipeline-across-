@@ -1,0 +1,38 @@
+{
+  "problem_index": 10,
+  "instance_id": "lsp-ib/01x12_02",
+  "problem_type": "ULS-IB (Uncapacitated Lot Sizing with non-zero boundary inventory)",
+  "category": "single-item-uncapacitated",
+  "complexity_tier": 1,
+  "extensions": [
+    "boundary-inventory"
+  ],
+  "known_optimal": 3723.2,
+  "question_preview": "A wholesaler plans replenishment of a single product over 12 months (Month 1 to Month 12). Demand must be served in the month it falls; nothing may be delivered late.\n\nThe wholesaler does not start empty. 29 units are already in the warehouse when Month 1 begins, and they are available to serve Mont",
+  "results": {
+    "agent": {
+      "instance_id": "lsp-ib/01x12_02",
+      "problem_type": "ULS-IB (Uncapacitated Lot Sizing with non-zero boundary inventory)",
+      "category": "single-item-uncapacitated",
+      "complexity_tier": 1,
+      "extensions": [
+        "boundary-inventory"
+      ],
+      "known_optimal": 3723.2,
+      "success": true,
+      "objective_value": 3723.2,
+      "solver_status": "optimal",
+      "solve_time_s": 0.313,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 1,
+      "token_usage": {
+        "orchestrator": 851,
+        "formulator": 21257,
+        "codegen": 2065,
+        "debugger": 1970
+      },
+      "error": null
+    }
+  },
+  "_note": "Backfilled 2026-09-20 from results.json + dataset during reorg; the original run did not write per-problem files."
+}

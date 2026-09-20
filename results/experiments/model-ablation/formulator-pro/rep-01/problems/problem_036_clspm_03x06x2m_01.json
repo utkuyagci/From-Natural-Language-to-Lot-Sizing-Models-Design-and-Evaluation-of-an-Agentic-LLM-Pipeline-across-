@@ -1,0 +1,40 @@
+{
+  "problem_index": 36,
+  "instance_id": "clspm/03x06x2m_01",
+  "problem_type": "CLSPM (Capacitated Lot Sizing with parallel machines)",
+  "category": "multi-item",
+  "complexity_tier": 3,
+  "extensions": [
+    "parallel-machines",
+    "setup-times"
+  ],
+  "known_optimal": 2678.9,
+  "question_preview": "A plant runs 2 machines side by side and makes 3 products on them over 6 weeks (Week 1 to Week 6). Any product can be made on any machine, and a product's weekly requirement may be split across several machines. Each machine works independently and has its own weekly time budget: 117, 110 time units",
+  "results": {
+    "agent": {
+      "instance_id": "clspm/03x06x2m_01",
+      "problem_type": "CLSPM (Capacitated Lot Sizing with parallel machines)",
+      "category": "multi-item",
+      "complexity_tier": 3,
+      "extensions": [
+        "parallel-machines",
+        "setup-times"
+      ],
+      "known_optimal": 2678.9,
+      "success": true,
+      "objective_value": 2678.9,
+      "solver_status": "optimal",
+      "solve_time_s": 0.346,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 2,
+      "token_usage": {
+        "orchestrator": 1478,
+        "formulator": 7002,
+        "codegen": 2269,
+        "debugger": 4953
+      },
+      "error": null
+    }
+  },
+  "_note": "Backfilled 2026-09-20 from results.json + dataset during reorg; the original run did not write per-problem files."
+}

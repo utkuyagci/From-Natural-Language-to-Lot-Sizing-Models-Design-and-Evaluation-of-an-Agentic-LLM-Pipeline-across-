@@ -1,0 +1,37 @@
+{
+  "problem_index": 13,
+  "instance_id": "remanufacturing/01ix07t_01",
+  "problem_type": "Lot Sizing with Remanufacturing (returns/recovery)",
+  "category": "single-item-uncapacitated",
+  "complexity_tier": 1,
+  "extensions": [
+    "remanufacturing"
+  ],
+  "known_optimal": 2657.32,
+  "question_preview": "Plan a hybrid manufacturing/remanufacturing system for a single product over 7 periods (Period 0 to Period 6). Demand in each period can be met by manufacturing brand-new units or by remanufacturing returned used units (cores). Returned cores arrive every period, are stored in a returns inventory un",
+  "results": {
+    "agent": {
+      "instance_id": "remanufacturing/01ix07t_01",
+      "problem_type": "Lot Sizing with Remanufacturing (returns/recovery)",
+      "category": "single-item-uncapacitated",
+      "complexity_tier": 1,
+      "extensions": [
+        "remanufacturing"
+      ],
+      "known_optimal": 2657.32,
+      "success": true,
+      "objective_value": 2657.32,
+      "solver_status": "optimal",
+      "solve_time_s": 0.344,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 1050,
+        "formulator": 6083,
+        "codegen": 2465
+      },
+      "error": null
+    }
+  },
+  "_note": "Backfilled 2026-09-20 from results.json + dataset during reorg; the original run did not write per-problem files."
+}

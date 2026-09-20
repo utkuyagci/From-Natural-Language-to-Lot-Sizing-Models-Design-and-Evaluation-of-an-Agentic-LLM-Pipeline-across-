@@ -1,0 +1,39 @@
+{
+  "problem_index": 42,
+  "instance_id": "sdst/03ix04t_01",
+  "problem_type": "SDST (Sequence-Dependent Setup Times/Costs)",
+  "category": "multi-item",
+  "complexity_tier": 3,
+  "extensions": [
+    "sequence-dependent-setups",
+    "backlogging"
+  ],
+  "known_optimal": 2131.01,
+  "question_preview": "A single machine produces 3 items (Item 0 to Item 2) over 4 periods (Period 0 to Period 3) and can produce exactly one item per period. The cost of changing the machine over from one item to another is sequence-dependent: switching from item i to a different item j between consecutive periods incurs",
+  "results": {
+    "agent": {
+      "instance_id": "sdst/03ix04t_01",
+      "problem_type": "SDST (Sequence-Dependent Setup Times/Costs)",
+      "category": "multi-item",
+      "complexity_tier": 3,
+      "extensions": [
+        "sequence-dependent-setups",
+        "backlogging"
+      ],
+      "known_optimal": 2131.01,
+      "success": true,
+      "objective_value": 2131.01,
+      "solver_status": "optimal",
+      "solve_time_s": 0.349,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 823,
+        "formulator": 8354,
+        "codegen": 3805
+      },
+      "error": null
+    }
+  },
+  "_note": "Backfilled 2026-09-20 from results.json + dataset during reorg; the original run did not write per-problem files."
+}

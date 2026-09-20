@@ -1,0 +1,37 @@
+{
+  "problem_index": 23,
+  "instance_id": "green/04ix04t_02",
+  "problem_type": "Green Lot Sizing (carbon emission cap)",
+  "category": "multi-item",
+  "complexity_tier": 3,
+  "extensions": [
+    "emission-cap"
+  ],
+  "known_optimal": 4110.75,
+  "question_preview": "Plan production of 4 items (Item 0 to Item 3) over 4 periods (Period 0 to Period 3) with no per-period machine capacity limit but subject to an overall carbon emission cap for the whole horizon. Each setup and each unit produced releases carbon, and total emissions across all items and periods must ",
+  "results": {
+    "agent": {
+      "instance_id": "green/04ix04t_02",
+      "problem_type": "Green Lot Sizing (carbon emission cap)",
+      "category": "multi-item",
+      "complexity_tier": 3,
+      "extensions": [
+        "emission-cap"
+      ],
+      "known_optimal": 4110.75,
+      "success": true,
+      "objective_value": 4110.75,
+      "solver_status": "optimal",
+      "solve_time_s": 0.336,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 931,
+        "formulator": 5250,
+        "codegen": 2832
+      },
+      "error": null
+    }
+  },
+  "_note": "Backfilled 2026-09-20 from results.json + dataset during reorg; the original run did not write per-problem files."
+}

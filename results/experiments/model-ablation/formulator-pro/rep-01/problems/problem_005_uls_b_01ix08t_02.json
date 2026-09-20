@@ -1,0 +1,37 @@
+{
+  "problem_index": 5,
+  "instance_id": "uls-b/01ix08t_02",
+  "problem_type": "ULS-B (Uncapacitated Lot Sizing with Backlogging)",
+  "category": "single-item-uncapacitated",
+  "complexity_tier": 1,
+  "extensions": [
+    "backlogging"
+  ],
+  "known_optimal": 2203.55,
+  "question_preview": "You plan production of a single product over 8 periods (Period 0 to Period 7) with no production capacity limit, but unmet demand may be backlogged (postponed) to a later period at a penalty rather than being lost. Minimise the total of fixed setup costs, variable production costs, inventory holding",
+  "results": {
+    "agent": {
+      "instance_id": "uls-b/01ix08t_02",
+      "problem_type": "ULS-B (Uncapacitated Lot Sizing with Backlogging)",
+      "category": "single-item-uncapacitated",
+      "complexity_tier": 1,
+      "extensions": [
+        "backlogging"
+      ],
+      "known_optimal": 2203.55,
+      "success": true,
+      "objective_value": 2203.55,
+      "solver_status": "optimal",
+      "solve_time_s": 0.283,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 990,
+        "formulator": 6441,
+        "codegen": 2130
+      },
+      "error": null
+    }
+  },
+  "_note": "Backfilled 2026-09-20 from results.json + dataset during reorg; the original run did not write per-problem files."
+}

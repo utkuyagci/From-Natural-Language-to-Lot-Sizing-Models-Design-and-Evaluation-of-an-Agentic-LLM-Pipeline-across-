@@ -1,0 +1,41 @@
+{
+  "problem_index": 29,
+  "instance_id": "lsp-ib/05x12_ss_06",
+  "problem_type": "CLSP-IB-SS (Capacitated Lot Sizing with non-zero boundary inventory and safety stock)",
+  "category": "multi-item",
+  "complexity_tier": 3,
+  "extensions": [
+    "boundary-inventory",
+    "safety-stock",
+    "setup-times"
+  ],
+  "known_optimal": 18226.4,
+  "question_preview": "A plant produces 5 products on one shared line over 12 months (Month 1 to Month 12). All demand must be met in the month it occurs; late delivery is not allowed.\n\nThe plant does not start the horizon empty. Opening stock already held when Month 1 begins, for Products 1 to 5 respectively: 48, 50, 66,",
+  "results": {
+    "agent": {
+      "instance_id": "lsp-ib/05x12_ss_06",
+      "problem_type": "CLSP-IB-SS (Capacitated Lot Sizing with non-zero boundary inventory and safety stock)",
+      "category": "multi-item",
+      "complexity_tier": 3,
+      "extensions": [
+        "boundary-inventory",
+        "safety-stock",
+        "setup-times"
+      ],
+      "known_optimal": 18226.4,
+      "success": true,
+      "objective_value": 18226.4,
+      "solver_status": "optimal",
+      "solve_time_s": 0.496,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 1020,
+        "formulator": 7537,
+        "codegen": 3117
+      },
+      "error": null
+    }
+  },
+  "_note": "Backfilled 2026-09-20 from results.json + dataset during reorg; the original run did not write per-problem files."
+}

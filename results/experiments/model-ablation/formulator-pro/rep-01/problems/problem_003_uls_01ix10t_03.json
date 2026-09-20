@@ -1,0 +1,33 @@
+{
+  "problem_index": 3,
+  "instance_id": "uls/01ix10t_03",
+  "problem_type": "ULS (Uncapacitated Lot Sizing / Wagner-Whitin)",
+  "category": "single-item-uncapacitated",
+  "complexity_tier": 1,
+  "extensions": [],
+  "known_optimal": 2746.97,
+  "question_preview": "You manage production of a single product over a planning horizon of 10 periods (Period 0 through Period 9) with no capacity limit on production. The objective is to minimise the total cost made up of fixed setup costs, variable production costs and inventory holding costs while meeting a known, det",
+  "results": {
+    "agent": {
+      "instance_id": "uls/01ix10t_03",
+      "problem_type": "ULS (Uncapacitated Lot Sizing / Wagner-Whitin)",
+      "category": "single-item-uncapacitated",
+      "complexity_tier": 1,
+      "extensions": [],
+      "known_optimal": 2746.97,
+      "success": true,
+      "objective_value": 2746.97,
+      "solver_status": "optimal",
+      "solve_time_s": 0.298,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 859,
+        "formulator": 3605,
+        "codegen": 1756
+      },
+      "error": null
+    }
+  },
+  "_note": "Backfilled 2026-09-20 from results.json + dataset during reorg; the original run did not write per-problem files."
+}

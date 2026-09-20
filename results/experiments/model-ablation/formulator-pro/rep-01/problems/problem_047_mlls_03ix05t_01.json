@@ -1,0 +1,37 @@
+{
+  "problem_index": 47,
+  "instance_id": "mlls/03ix05t_01",
+  "problem_type": "MLLS (Multi-Level Lot Sizing, uncapacitated)",
+  "category": "multi-level",
+  "complexity_tier": 4,
+  "extensions": [
+    "bill-of-materials"
+  ],
+  "known_optimal": 5473.36,
+  "question_preview": "You plan production across a 3-level bill-of-materials (BOM) over 5 periods (Period 0 to Period 4) with no capacity limit. The items form a serial product structure: Item 0 is the finished product with external customer demand, and each item is assembled from the next item downstream. The BOM requir",
+  "results": {
+    "agent": {
+      "instance_id": "mlls/03ix05t_01",
+      "problem_type": "MLLS (Multi-Level Lot Sizing, uncapacitated)",
+      "category": "multi-level",
+      "complexity_tier": 4,
+      "extensions": [
+        "bill-of-materials"
+      ],
+      "known_optimal": 5473.36,
+      "success": true,
+      "objective_value": 5473.36,
+      "solver_status": "optimal",
+      "solve_time_s": 0.335,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 882,
+        "formulator": 6601,
+        "codegen": 3114
+      },
+      "error": null
+    }
+  },
+  "_note": "Backfilled 2026-09-20 from results.json + dataset during reorg; the original run did not write per-problem files."
+}

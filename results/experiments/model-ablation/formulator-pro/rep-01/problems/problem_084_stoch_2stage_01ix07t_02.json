@@ -1,0 +1,37 @@
+{
+  "problem_index": 84,
+  "instance_id": "stoch-2stage/01ix07t_02",
+  "problem_type": "Stochastic Lot Sizing (two-stage scenario)",
+  "category": "stochastic",
+  "complexity_tier": 6,
+  "extensions": [
+    "stochastic-demand"
+  ],
+  "known_optimal": 1620.8275,
+  "question_preview": "Plan production of a single product over 7 periods (Period 0 to Period 6) when demand is uncertain and described by 4 equally likely scenarios. The setup decisions must be made here-and-now (before demand is observed and identical across scenarios), while the production quantities, inventory and bac",
+  "results": {
+    "agent": {
+      "instance_id": "stoch-2stage/01ix07t_02",
+      "problem_type": "Stochastic Lot Sizing (two-stage scenario)",
+      "category": "stochastic",
+      "complexity_tier": 6,
+      "extensions": [
+        "stochastic-demand"
+      ],
+      "known_optimal": 1620.8275,
+      "success": true,
+      "objective_value": 1620.8275,
+      "solver_status": "optimal",
+      "solve_time_s": 0.303,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 1029,
+        "formulator": 5999,
+        "codegen": 2748
+      },
+      "error": null
+    }
+  },
+  "_note": "Backfilled 2026-09-20 from results.json + dataset during reorg; the original run did not write per-problem files."
+}

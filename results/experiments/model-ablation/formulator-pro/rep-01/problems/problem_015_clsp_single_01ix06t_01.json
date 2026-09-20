@@ -1,0 +1,33 @@
+{
+  "problem_index": 15,
+  "instance_id": "clsp-single/01ix06t_01",
+  "problem_type": "CLSP (Capacitated Lot Sizing, single item)",
+  "category": "single-item-capacitated",
+  "complexity_tier": 2,
+  "extensions": [],
+  "known_optimal": 2148.23,
+  "question_preview": "Plan production of a single product over 6 periods (Period 0 to Period 5) subject to a finite production capacity in each period, which may force you to build stock ahead of demand. Minimise total fixed setup costs, variable production costs and inventory holding costs while meeting all demand on ti",
+  "results": {
+    "agent": {
+      "instance_id": "clsp-single/01ix06t_01",
+      "problem_type": "CLSP (Capacitated Lot Sizing, single item)",
+      "category": "single-item-capacitated",
+      "complexity_tier": 2,
+      "extensions": [],
+      "known_optimal": 2148.23,
+      "success": true,
+      "objective_value": 2148.23,
+      "solver_status": "optimal",
+      "solve_time_s": 0.344,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 1015,
+        "formulator": 2731,
+        "codegen": 2015
+      },
+      "error": null
+    }
+  },
+  "_note": "Backfilled 2026-09-20 from results.json + dataset during reorg; the original run did not write per-problem files."
+}

@@ -1,0 +1,37 @@
+{
+  "problem_index": 44,
+  "instance_id": "elsp/04i_01",
+  "problem_type": "ELSP (Economic Lot Scheduling Problem, common-cycle)",
+  "category": "multi-item",
+  "complexity_tier": 3,
+  "extensions": [
+    "cyclic-schedule"
+  ],
+  "known_optimal": 209.961856,
+  "question_preview": "A single machine must produce 4 different items (Item 0 to Item 3) to meet constant, continuous and deterministic demand. The machine can make only one item at a time, backlogging is not allowed, and you must find a cyclic production schedule that minimises the long-run average cost per unit time (s",
+  "results": {
+    "agent": {
+      "instance_id": "elsp/04i_01",
+      "problem_type": "ELSP (Economic Lot Scheduling Problem, common-cycle)",
+      "category": "multi-item",
+      "complexity_tier": 3,
+      "extensions": [
+        "cyclic-schedule"
+      ],
+      "known_optimal": 209.961856,
+      "success": true,
+      "objective_value": 209.961913,
+      "solver_status": "optimal",
+      "solve_time_s": 0.42,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 873,
+        "formulator": 4068,
+        "codegen": 1783
+      },
+      "error": null
+    }
+  },
+  "_note": "Backfilled 2026-09-20 from results.json + dataset during reorg; the original run did not write per-problem files."
+}

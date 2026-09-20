@@ -1,0 +1,39 @@
+{
+  "problem_index": 67,
+  "instance_id": "cslp/03x18_03",
+  "problem_type": "CSLP (Continuous Setup Lot Sizing Problem)",
+  "category": "small-bucket",
+  "complexity_tier": 5,
+  "extensions": [
+    "setup-carryover",
+    "startup-costs"
+  ],
+  "known_optimal": 2085.6,
+  "question_preview": "A single machine makes 3 products over 18 shifts (Shift 1 to Shift 18). In any one shift the machine may be set up for at most one product, so two products can never be made in the same shift. Unlike a fully inflexible line, the machine does not have to run for the whole shift: it may produce any qu",
+  "results": {
+    "agent": {
+      "instance_id": "cslp/03x18_03",
+      "problem_type": "CSLP (Continuous Setup Lot Sizing Problem)",
+      "category": "small-bucket",
+      "complexity_tier": 5,
+      "extensions": [
+        "setup-carryover",
+        "startup-costs"
+      ],
+      "known_optimal": 2085.6,
+      "success": true,
+      "objective_value": 2085.6,
+      "solver_status": "optimal",
+      "solve_time_s": 0.326,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 860,
+        "formulator": 11506,
+        "codegen": 3421
+      },
+      "error": null
+    }
+  },
+  "_note": "Backfilled 2026-09-20 from results.json + dataset during reorg; the original run did not write per-problem files."
+}

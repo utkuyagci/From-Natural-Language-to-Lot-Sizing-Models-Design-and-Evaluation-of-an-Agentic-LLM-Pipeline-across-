@@ -1,0 +1,39 @@
+{
+  "problem_index": 64,
+  "instance_id": "dlsp/05x30_06",
+  "problem_type": "DLSP (Discrete Lot Sizing and Scheduling Problem)",
+  "category": "small-bucket",
+  "complexity_tier": 5,
+  "extensions": [
+    "setup-carryover",
+    "startup-costs"
+  ],
+  "known_optimal": 5410.0,
+  "question_preview": "A single machine makes 5 products over 30 shifts (Shift 1 to Shift 30). The machine is inflexible: in any one shift it either stands idle or it runs exactly one product, and when it runs a product it runs it for the whole shift, turning out exactly 100 units. Partial shifts are not possible, and two",
+  "results": {
+    "agent": {
+      "instance_id": "dlsp/05x30_06",
+      "problem_type": "DLSP (Discrete Lot Sizing and Scheduling Problem)",
+      "category": "small-bucket",
+      "complexity_tier": 5,
+      "extensions": [
+        "setup-carryover",
+        "startup-costs"
+      ],
+      "known_optimal": 5410.0,
+      "success": true,
+      "objective_value": 5410.0,
+      "solver_status": "optimal",
+      "solve_time_s": 0.342,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 2160,
+        "formulator": 21042,
+        "codegen": 3668
+      },
+      "error": null
+    }
+  },
+  "_note": "Backfilled 2026-09-20 from results.json + dataset during reorg; the original run did not write per-problem files."
+}
