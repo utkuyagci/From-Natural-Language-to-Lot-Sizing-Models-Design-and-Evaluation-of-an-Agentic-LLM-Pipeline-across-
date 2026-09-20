@@ -1,0 +1,58 @@
+{
+  "problem_index": 9,
+  "instance_id": "lsp-ib/01x08_01",
+  "problem_type": "ULS-IB (Uncapacitated Lot Sizing with non-zero boundary inventory)",
+  "category": "single-item-uncapacitated",
+  "complexity_tier": 1,
+  "extensions": [
+    "boundary-inventory"
+  ],
+  "known_optimal": 2584.299999,
+  "question_preview": "A wholesaler plans replenishment of a single product over 8 months (Month 1 to Month 8). Demand must be served in the month it falls; nothing may be delivered late.\n\nThe wholesaler does not start empty. 67 units are already in the warehouse when Month 1 begins, and they are available to serve Month ",
+  "results": {
+    "agent": {
+      "solver": "agent",
+      "instance_id": "lsp-ib/01x08_01",
+      "problem_type": "ULS-IB (Uncapacitated Lot Sizing with non-zero boundary inventory)",
+      "category": "single-item-uncapacitated",
+      "complexity_tier": 1,
+      "extensions": [
+        "boundary-inventory"
+      ],
+      "known_optimal": 2584.299999,
+      "success": true,
+      "objective_value": 2584.3,
+      "optimality_gap_pct": 0.0,
+      "solve_time_s": 0.311,
+      "total_time_s": 44.309,
+      "input_tokens": 4450,
+      "output_tokens": 1486,
+      "n_llm_calls": 3,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.000727,
+      "error": null
+    },
+    "llm": {
+      "solver": "llm",
+      "instance_id": "lsp-ib/01x08_01",
+      "problem_type": "ULS-IB (Uncapacitated Lot Sizing with non-zero boundary inventory)",
+      "category": "single-item-uncapacitated",
+      "complexity_tier": 1,
+      "extensions": [
+        "boundary-inventory"
+      ],
+      "known_optimal": 2584.299999,
+      "success": true,
+      "objective_value": 2584.3,
+      "optimality_gap_pct": 0.0,
+      "solve_time_s": 0.311,
+      "total_time_s": 19.297,
+      "input_tokens": 712,
+      "output_tokens": 575,
+      "n_llm_calls": 1,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.000182,
+      "error": null
+    }
+  }
+}

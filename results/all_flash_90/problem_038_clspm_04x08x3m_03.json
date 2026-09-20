@@ -1,0 +1,61 @@
+{
+  "problem_index": 38,
+  "instance_id": "clspm/04x08x3m_03",
+  "problem_type": "CLSPM (Capacitated Lot Sizing with parallel machines)",
+  "category": "multi-item",
+  "complexity_tier": 3,
+  "extensions": [
+    "parallel-machines",
+    "setup-times"
+  ],
+  "known_optimal": 4309.78,
+  "question_preview": "A plant runs 3 machines side by side and makes 4 products on them over 8 weeks (Week 1 to Week 8). Any product can be made on any machine, and a product's weekly requirement may be split across several machines. Each machine works independently and has its own weekly time budget: 144, 138, 135 time ",
+  "results": {
+    "agent": {
+      "solver": "agent",
+      "instance_id": "clspm/04x08x3m_03",
+      "problem_type": "CLSPM (Capacitated Lot Sizing with parallel machines)",
+      "category": "multi-item",
+      "complexity_tier": 3,
+      "extensions": [
+        "parallel-machines",
+        "setup-times"
+      ],
+      "known_optimal": 4309.78,
+      "success": false,
+      "objective_value": null,
+      "optimality_gap_pct": null,
+      "solve_time_s": 0.292,
+      "total_time_s": 103.41,
+      "input_tokens": 4600,
+      "output_tokens": 1534,
+      "n_llm_calls": 6,
+      "debug_count": 3,
+      "estimated_cost_usd": 0.000751,
+      "error": "No formulation available for code generation"
+    },
+    "llm": {
+      "solver": "llm",
+      "instance_id": "clspm/04x08x3m_03",
+      "problem_type": "CLSPM (Capacitated Lot Sizing with parallel machines)",
+      "category": "multi-item",
+      "complexity_tier": 3,
+      "extensions": [
+        "parallel-machines",
+        "setup-times"
+      ],
+      "known_optimal": 4309.78,
+      "success": true,
+      "objective_value": 4309.78,
+      "optimality_gap_pct": 0.0,
+      "solve_time_s": 0.681,
+      "total_time_s": 127.143,
+      "input_tokens": 1085,
+      "output_tokens": 1254,
+      "n_llm_calls": 1,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.000352,
+      "error": null
+    }
+  }
+}

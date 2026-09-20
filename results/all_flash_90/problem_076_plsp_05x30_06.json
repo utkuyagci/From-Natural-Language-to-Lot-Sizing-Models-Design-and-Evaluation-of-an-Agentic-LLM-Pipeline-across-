@@ -1,0 +1,64 @@
+{
+  "problem_index": 76,
+  "instance_id": "plsp/05x30_06",
+  "problem_type": "PLSP (Proportional Lot Sizing and Scheduling Problem)",
+  "category": "small-bucket",
+  "complexity_tier": 5,
+  "extensions": [
+    "setup-carryover",
+    "startup-costs",
+    "setup-times"
+  ],
+  "known_optimal": 2571.9,
+  "question_preview": "A single machine makes 5 products over 30 shifts (Shift 1 to Shift 30). At every moment the machine stands configured for exactly one product, and the configuration it is left in at the end of a shift is what it starts the next shift with. Because a changeover can be performed part-way through a shi",
+  "results": {
+    "agent": {
+      "solver": "agent",
+      "instance_id": "plsp/05x30_06",
+      "problem_type": "PLSP (Proportional Lot Sizing and Scheduling Problem)",
+      "category": "small-bucket",
+      "complexity_tier": 5,
+      "extensions": [
+        "setup-carryover",
+        "startup-costs",
+        "setup-times"
+      ],
+      "known_optimal": 2571.9,
+      "success": true,
+      "objective_value": 4029.7,
+      "optimality_gap_pct": 56.6818,
+      "solve_time_s": 0.472,
+      "total_time_s": 81.402,
+      "input_tokens": 7845,
+      "output_tokens": 2617,
+      "n_llm_calls": 3,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.001282,
+      "error": null
+    },
+    "llm": {
+      "solver": "llm",
+      "instance_id": "plsp/05x30_06",
+      "problem_type": "PLSP (Proportional Lot Sizing and Scheduling Problem)",
+      "category": "small-bucket",
+      "complexity_tier": 5,
+      "extensions": [
+        "setup-carryover",
+        "startup-costs",
+        "setup-times"
+      ],
+      "known_optimal": 2571.9,
+      "success": false,
+      "objective_value": null,
+      "optimality_gap_pct": null,
+      "solve_time_s": 0.257,
+      "total_time_s": 87.537,
+      "input_tokens": 1301,
+      "output_tokens": 1970,
+      "n_llm_calls": 1,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.000514,
+      "error": "error"
+    }
+  }
+}

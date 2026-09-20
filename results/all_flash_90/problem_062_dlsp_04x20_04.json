@@ -1,0 +1,61 @@
+{
+  "problem_index": 62,
+  "instance_id": "dlsp/04x20_04",
+  "problem_type": "DLSP (Discrete Lot Sizing and Scheduling Problem)",
+  "category": "small-bucket",
+  "complexity_tier": 5,
+  "extensions": [
+    "setup-carryover",
+    "startup-costs"
+  ],
+  "known_optimal": 3600.0,
+  "question_preview": "A single machine makes 4 products over 20 shifts (Shift 1 to Shift 20). The machine is inflexible: in any one shift it either stands idle or it runs exactly one product, and when it runs a product it runs it for the whole shift, turning out exactly 100 units. Partial shifts are not possible, and two",
+  "results": {
+    "agent": {
+      "solver": "agent",
+      "instance_id": "dlsp/04x20_04",
+      "problem_type": "DLSP (Discrete Lot Sizing and Scheduling Problem)",
+      "category": "small-bucket",
+      "complexity_tier": 5,
+      "extensions": [
+        "setup-carryover",
+        "startup-costs"
+      ],
+      "known_optimal": 3600.0,
+      "success": true,
+      "objective_value": 2300.0,
+      "optimality_gap_pct": 36.1111,
+      "solve_time_s": 0.314,
+      "total_time_s": 122.096,
+      "input_tokens": 7040,
+      "output_tokens": 2349,
+      "n_llm_calls": 3,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.00115,
+      "error": null
+    },
+    "llm": {
+      "solver": "llm",
+      "instance_id": "dlsp/04x20_04",
+      "problem_type": "DLSP (Discrete Lot Sizing and Scheduling Problem)",
+      "category": "small-bucket",
+      "complexity_tier": 5,
+      "extensions": [
+        "setup-carryover",
+        "startup-costs"
+      ],
+      "known_optimal": 3600.0,
+      "success": true,
+      "objective_value": 4040.0,
+      "optimality_gap_pct": 12.2222,
+      "solve_time_s": 0.31,
+      "total_time_s": 13.53,
+      "input_tokens": 1063,
+      "output_tokens": 1597,
+      "n_llm_calls": 1,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.000417,
+      "error": null
+    }
+  }
+}

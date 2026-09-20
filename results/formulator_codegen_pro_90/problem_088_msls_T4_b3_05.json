@@ -1,0 +1,61 @@
+{
+  "problem_index": 88,
+  "instance_id": "msls/T4_b3_05",
+  "problem_type": "MSLS (Multi-Stage Stochastic Lot Sizing, scenario tree)",
+  "category": "stochastic",
+  "complexity_tier": 6,
+  "extensions": [
+    "stochastic-demand",
+    "backlogging"
+  ],
+  "known_optimal": 1524.562978,
+  "question_preview": "A company plans production of a single product over 4 months under uncertain demand. Demand is not known in advance but unfolds month by month: at the start of each month the demand for that month becomes known, and the decisions taken in that month may depend on everything observed so far but on no",
+  "results": {
+    "agent": {
+      "solver": "agent",
+      "instance_id": "msls/T4_b3_05",
+      "problem_type": "MSLS (Multi-Stage Stochastic Lot Sizing, scenario tree)",
+      "category": "stochastic",
+      "complexity_tier": 6,
+      "extensions": [
+        "stochastic-demand",
+        "backlogging"
+      ],
+      "known_optimal": 1524.562978,
+      "success": true,
+      "objective_value": 1524.562554,
+      "optimality_gap_pct": 0.0,
+      "solve_time_s": 0.395,
+      "total_time_s": 118.14,
+      "input_tokens": 16242,
+      "output_tokens": 5415,
+      "n_llm_calls": 3,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.002653,
+      "error": null
+    },
+    "llm": {
+      "solver": "llm",
+      "instance_id": "msls/T4_b3_05",
+      "problem_type": "MSLS (Multi-Stage Stochastic Lot Sizing, scenario tree)",
+      "category": "stochastic",
+      "complexity_tier": 6,
+      "extensions": [
+        "stochastic-demand",
+        "backlogging"
+      ],
+      "known_optimal": 1524.562978,
+      "success": true,
+      "objective_value": 1524.562955,
+      "optimality_gap_pct": 0.0,
+      "solve_time_s": 0.41,
+      "total_time_s": 398.14,
+      "input_tokens": 1730,
+      "output_tokens": 51322,
+      "n_llm_calls": 1,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.010229,
+      "error": null
+    }
+  }
+}

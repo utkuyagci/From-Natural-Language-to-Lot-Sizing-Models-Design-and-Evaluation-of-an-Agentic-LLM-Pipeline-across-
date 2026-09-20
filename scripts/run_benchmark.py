@@ -16,6 +16,7 @@ from lot_sizing_agent.evaluation.metrics import (
     optimality_rate,
     debug_iteration_stats,
     category_breakdown,
+    extension_breakdown,
 )
 
 
@@ -26,6 +27,12 @@ def main():
                         choices=["synthetic", "real", "all"],
                         help="Which dataset to run")
     parser.add_argument("--dataset", type=str, default=None, help="Override dataset path")
+    parser.add_argument("--category", action="append", default=None,
+                        help="Restrict to a category (repeatable)")
+    parser.add_argument("--tier", action="append", type=int, default=None,
+                        help="Restrict to a complexity tier 1-6 (repeatable)")
+    parser.add_argument("--output", type=str, default=None,
+                        help="Results JSON path (auto-generated under results/ if omitted)")
     parser.add_argument("--quiet", action="store_true", help="Suppress per-problem output")
     args = parser.parse_args()
 
@@ -34,6 +41,9 @@ def main():
         problems=args.problems,
         dataset_path=args.dataset,
         verbose=not args.quiet,
+        categories=args.category,
+        tiers=args.tier,
+        output_path=args.output,
     )
 
     print("\n=== Aggregate Metrics ===")
@@ -46,10 +56,14 @@ def main():
         print(f"Mean debug iterations: {dbg['mean']:.2f}")
         print(f"Zero-debug rate:       {dbg['zero_debug_rate']:.1%}")
 
-    print("\n=== Category Breakdown ===")
-    for cat, stats in category_breakdown(results).items():
-        gap = f"{stats['mean_gap_pct']:.4f}%" if stats["mean_gap_pct"] is not None else "N/A"
-        print(f"  {cat:<20} n={stats['n']} success={stats['success_rate']:.0%} gap={gap}")
+    def _print_breakdown(title: str, breakdown: dict) -> None:
+        print(f"\n=== {title} ===")
+        for key, stats in breakdown.items():
+            gap = f"{stats['mean_gap_pct']:.4f}%" if stats["mean_gap_pct"] is not None else "N/A"
+            print(f"  {key:<28} n={stats['n']:<3} success={stats['success_rate']:.0%} gap={gap}")
+
+    _print_breakdown("Category Breakdown (complexity axis)", category_breakdown(results))
+    _print_breakdown("Extension Breakdown (feature axis)", extension_breakdown(results))
 
 
 if __name__ == "__main__":

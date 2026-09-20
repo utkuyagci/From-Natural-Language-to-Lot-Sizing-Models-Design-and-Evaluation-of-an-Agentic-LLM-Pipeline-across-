@@ -1,0 +1,64 @@
+{
+  "problem_index": 77,
+  "instance_id": "glsp/02x04x2_01",
+  "problem_type": "GLSP (General Lot Sizing and Scheduling Problem)",
+  "category": "small-bucket",
+  "complexity_tier": 5,
+  "extensions": [
+    "setup-carryover",
+    "sequence-dependent-setups",
+    "minimum-lot-size"
+  ],
+  "known_optimal": 185.0,
+  "question_preview": "A single machine makes 2 products over 4 weeks (Week 1 to Week 4). Each week is divided into 2 production slots, giving 8 slots in sequence over the horizon; slots 1 and 2 belong to Week 1, the next 2 to Week 2, and so on. In each slot the machine is set up for exactly one product and can make only ",
+  "results": {
+    "agent": {
+      "solver": "agent",
+      "instance_id": "glsp/02x04x2_01",
+      "problem_type": "GLSP (General Lot Sizing and Scheduling Problem)",
+      "category": "small-bucket",
+      "complexity_tier": 5,
+      "extensions": [
+        "setup-carryover",
+        "sequence-dependent-setups",
+        "minimum-lot-size"
+      ],
+      "known_optimal": 185.0,
+      "success": true,
+      "objective_value": 185.0,
+      "optimality_gap_pct": 0.0,
+      "solve_time_s": 0.362,
+      "total_time_s": 174.705,
+      "input_tokens": 25307,
+      "output_tokens": 8437,
+      "n_llm_calls": 3,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.004134,
+      "error": null
+    },
+    "llm": {
+      "solver": "llm",
+      "instance_id": "glsp/02x04x2_01",
+      "problem_type": "GLSP (General Lot Sizing and Scheduling Problem)",
+      "category": "small-bucket",
+      "complexity_tier": 5,
+      "extensions": [
+        "setup-carryover",
+        "sequence-dependent-setups",
+        "minimum-lot-size"
+      ],
+      "known_optimal": 185.0,
+      "success": true,
+      "objective_value": 245.0,
+      "optimality_gap_pct": 32.4324,
+      "solve_time_s": 0.343,
+      "total_time_s": 99.381,
+      "input_tokens": 877,
+      "output_tokens": 2139,
+      "n_llm_calls": 1,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.000505,
+      "error": null
+    }
+  }
+}

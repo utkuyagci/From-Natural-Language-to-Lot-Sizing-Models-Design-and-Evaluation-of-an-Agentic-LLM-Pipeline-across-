@@ -145,8 +145,11 @@ class LLMSolver(BaseSolver):
             total_time_s = time.time() - wall_start
             return BenchmarkResult(
                 solver=self.name,
+                instance_id=item.get("instance_id", "unknown"),
                 problem_type=item.get("problem_type", "unknown"),
                 category=item.get("category", "unknown"),
+                complexity_tier=item.get("complexity_tier", 0),
+                extensions=item.get("extensions", []),
                 known_optimal=known_optimal,
                 success=False,
                 objective_value=None,
@@ -174,8 +177,11 @@ class LLMSolver(BaseSolver):
 
         return BenchmarkResult(
             solver=self.name,
+            instance_id=item.get("instance_id", "unknown"),
             problem_type=item.get("problem_type", "unknown"),
             category=item.get("category", "unknown"),
+            complexity_tier=item.get("complexity_tier", 0),
+            extensions=item.get("extensions", []),
             known_optimal=known_optimal,
             success=success,
             objective_value=objective_value,

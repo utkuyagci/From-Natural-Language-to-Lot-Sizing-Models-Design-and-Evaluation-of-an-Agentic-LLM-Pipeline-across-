@@ -1,0 +1,58 @@
+{
+  "problem_index": 18,
+  "instance_id": "clsp-st/01ix06t_01",
+  "problem_type": "CLSP-ST (Capacitated Lot Sizing with Startup Costs)",
+  "category": "single-item-capacitated",
+  "complexity_tier": 2,
+  "extensions": [
+    "startup-costs"
+  ],
+  "known_optimal": 2781.91,
+  "question_preview": "Plan production of a single product on one machine over 6 periods (Period 0 to Period 5) with limited per-period capacity, distinguishing between keeping the machine running and starting it from cold. A setup cost is charged whenever the machine is on in a period, and an additional startup cost is c",
+  "results": {
+    "agent": {
+      "solver": "agent",
+      "instance_id": "clsp-st/01ix06t_01",
+      "problem_type": "CLSP-ST (Capacitated Lot Sizing with Startup Costs)",
+      "category": "single-item-capacitated",
+      "complexity_tier": 2,
+      "extensions": [
+        "startup-costs"
+      ],
+      "known_optimal": 2781.91,
+      "success": false,
+      "objective_value": null,
+      "optimality_gap_pct": null,
+      "solve_time_s": 0.291,
+      "total_time_s": 1462.835,
+      "input_tokens": 3593,
+      "output_tokens": 1198,
+      "n_llm_calls": 6,
+      "debug_count": 3,
+      "estimated_cost_usd": 0.000587,
+      "error": "No formulation available for code generation"
+    },
+    "llm": {
+      "solver": "llm",
+      "instance_id": "clsp-st/01ix06t_01",
+      "problem_type": "CLSP-ST (Capacitated Lot Sizing with Startup Costs)",
+      "category": "single-item-capacitated",
+      "complexity_tier": 2,
+      "extensions": [
+        "startup-costs"
+      ],
+      "known_optimal": 2781.91,
+      "success": true,
+      "objective_value": 2781.91,
+      "optimality_gap_pct": 0.0,
+      "solve_time_s": 0.299,
+      "total_time_s": 16.169,
+      "input_tokens": 835,
+      "output_tokens": 2074,
+      "n_llm_calls": 1,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.000488,
+      "error": null
+    }
+  }
+}

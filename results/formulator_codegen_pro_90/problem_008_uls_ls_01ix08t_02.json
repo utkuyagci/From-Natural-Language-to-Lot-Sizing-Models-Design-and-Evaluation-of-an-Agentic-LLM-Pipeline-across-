@@ -1,0 +1,58 @@
+{
+  "problem_index": 8,
+  "instance_id": "uls-ls/01ix08t_02",
+  "problem_type": "ULS-LS (Uncapacitated Lot Sizing with Lost Sales)",
+  "category": "single-item-uncapacitated",
+  "complexity_tier": 1,
+  "extensions": [
+    "lost-sales"
+  ],
+  "known_optimal": 2245.39,
+  "question_preview": "Plan production of a single product over 8 periods (Period 0 to Period 7) with unlimited capacity, where any demand that is not met in its own period is permanently lost (no backlogging) at a lost-sales penalty per unit. Minimise the sum of fixed setup costs, variable production costs, inventory hol",
+  "results": {
+    "agent": {
+      "solver": "agent",
+      "instance_id": "uls-ls/01ix08t_02",
+      "problem_type": "ULS-LS (Uncapacitated Lot Sizing with Lost Sales)",
+      "category": "single-item-uncapacitated",
+      "complexity_tier": 1,
+      "extensions": [
+        "lost-sales"
+      ],
+      "known_optimal": 2245.39,
+      "success": true,
+      "objective_value": 2245.39,
+      "optimality_gap_pct": 0.0,
+      "solve_time_s": 0.259,
+      "total_time_s": 61.784,
+      "input_tokens": 5632,
+      "output_tokens": 1879,
+      "n_llm_calls": 3,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.00092,
+      "error": null
+    },
+    "llm": {
+      "solver": "llm",
+      "instance_id": "uls-ls/01ix08t_02",
+      "problem_type": "ULS-LS (Uncapacitated Lot Sizing with Lost Sales)",
+      "category": "single-item-uncapacitated",
+      "complexity_tier": 1,
+      "extensions": [
+        "lost-sales"
+      ],
+      "known_optimal": 2245.39,
+      "success": true,
+      "objective_value": 2245.39,
+      "optimality_gap_pct": 0.0,
+      "solve_time_s": 0.195,
+      "total_time_s": 18.63,
+      "input_tokens": 854,
+      "output_tokens": 2223,
+      "n_llm_calls": 1,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.000519,
+      "error": null
+    }
+  }
+}

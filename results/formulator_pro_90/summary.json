@@ -1,0 +1,146 @@
+{
+  "run_timestamp": "2026-09-18T19:01:50.161691",
+  "dataset": "synthetic",
+  "n_problems": 90,
+  "models": {
+    "orchestrator": "deepseek/deepseek-v4-flash",
+    "formulator": "deepseek/deepseek-v4-pro",
+    "codegen": "deepseek/deepseek-v4-flash",
+    "debugger": "deepseek/deepseek-v4-flash"
+  },
+  "pass_rate": "83/90",
+  "by_category": {
+    "single-item-uncapacitated": {
+      "n": 14,
+      "success_rate": 1.0,
+      "mean_gap_pct": 0.9788714285714286
+    },
+    "single-item-capacitated": {
+      "n": 5,
+      "success_rate": 1.0,
+      "mean_gap_pct": 0.0
+    },
+    "multi-item": {
+      "n": 27,
+      "success_rate": 0.9629629629629629,
+      "mean_gap_pct": 2574866.6473384616
+    },
+    "multi-level": {
+      "n": 12,
+      "success_rate": 0.75,
+      "mean_gap_pct": 11.449988888888889
+    },
+    "small-bucket": {
+      "n": 24,
+      "success_rate": 0.875,
+      "mean_gap_pct": 1.642038095238095
+    },
+    "stochastic": {
+      "n": 8,
+      "success_rate": 1.0,
+      "mean_gap_pct": 0.0
+    }
+  },
+  "by_extension": {
+    "backlogging": {
+      "n": 11,
+      "success_rate": 1.0,
+      "mean_gap_pct": 0.0
+    },
+    "lost-sales": {
+      "n": 2,
+      "success_rate": 1.0,
+      "mean_gap_pct": 0.0
+    },
+    "boundary-inventory": {
+      "n": 12,
+      "success_rate": 1.0,
+      "mean_gap_pct": 0.0
+    },
+    "shelf-life": {
+      "n": 2,
+      "success_rate": 1.0,
+      "mean_gap_pct": 6.8521
+    },
+    "remanufacturing": {
+      "n": 2,
+      "success_rate": 1.0,
+      "mean_gap_pct": 0.0
+    },
+    "startup-costs": {
+      "n": 20,
+      "success_rate": 0.95,
+      "mean_gap_pct": 1.8148842105263157
+    },
+    "joint-replenishment": {
+      "n": 2,
+      "success_rate": 1.0,
+      "mean_gap_pct": 0.0
+    },
+    "emission-cap": {
+      "n": 2,
+      "success_rate": 1.0,
+      "mean_gap_pct": 0.0
+    },
+    "setup-times": {
+      "n": 18,
+      "success_rate": 1.0,
+      "mean_gap_pct": 1.915711111111111
+    },
+    "safety-stock": {
+      "n": 2,
+      "success_rate": 1.0,
+      "mean_gap_pct": 0.0
+    },
+    "batching": {
+      "n": 6,
+      "success_rate": 1.0,
+      "mean_gap_pct": 0.0
+    },
+    "minimum-lot-size": {
+      "n": 12,
+      "success_rate": 0.8333333333333334,
+      "mean_gap_pct": 0.0
+    },
+    "parallel-machines": {
+      "n": 6,
+      "success_rate": 1.0,
+      "mean_gap_pct": 0.0
+    },
+    "sequence-dependent-setups": {
+      "n": 8,
+      "success_rate": 0.75,
+      "mean_gap_pct": 0.0
+    },
+    "cyclic-schedule": {
+      "n": 3,
+      "success_rate": 0.6666666666666666,
+      "mean_gap_pct": 33473266.4154
+    },
+    "bill-of-materials": {
+      "n": 10,
+      "success_rate": 0.7,
+      "mean_gap_pct": 14.721414285714287
+    },
+    "lead-times": {
+      "n": 6,
+      "success_rate": 0.5,
+      "mean_gap_pct": 33.2468
+    },
+    "multi-echelon": {
+      "n": 2,
+      "success_rate": 1.0,
+      "mean_gap_pct": 0.0
+    },
+    "setup-carryover": {
+      "n": 24,
+      "success_rate": 0.875,
+      "mean_gap_pct": 1.642038095238095
+    },
+    "stochastic-demand": {
+      "n": 8,
+      "success_rate": 1.0,
+      "mean_gap_pct": 0.0
+    }
+  }
+}

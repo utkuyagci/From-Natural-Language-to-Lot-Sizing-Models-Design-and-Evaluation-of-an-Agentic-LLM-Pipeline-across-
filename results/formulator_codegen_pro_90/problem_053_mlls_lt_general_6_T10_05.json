@@ -1,0 +1,61 @@
+{
+  "problem_index": 53,
+  "instance_id": "mlls-lt/general-6_T10_05",
+  "problem_type": "MLLS-LT (Multi-Level Lot Sizing, general structure, with lead times)",
+  "category": "multi-level",
+  "complexity_tier": 4,
+  "extensions": [
+    "bill-of-materials",
+    "lead-times"
+  ],
+  "known_optimal": 2420.6,
+  "question_preview": "A factory assembles a finished product, Item 1, from a hierarchy of 6 manufactured items over 10 months (Month 1 to Month 10). Only Item 1 is sold to customers; every other item exists solely because items above it in the hierarchy consume it.\n\nThe assembly relationships are:\nOne unit of Item 1 requ",
+  "results": {
+    "agent": {
+      "solver": "agent",
+      "instance_id": "mlls-lt/general-6_T10_05",
+      "problem_type": "MLLS-LT (Multi-Level Lot Sizing, general structure, with lead times)",
+      "category": "multi-level",
+      "complexity_tier": 4,
+      "extensions": [
+        "bill-of-materials",
+        "lead-times"
+      ],
+      "known_optimal": 2420.6,
+      "success": true,
+      "objective_value": 2420.6,
+      "optimality_gap_pct": 0.0,
+      "solve_time_s": 0.372,
+      "total_time_s": 669.459,
+      "input_tokens": 29741,
+      "output_tokens": 9916,
+      "n_llm_calls": 6,
+      "debug_count": 3,
+      "estimated_cost_usd": 0.004858,
+      "error": null
+    },
+    "llm": {
+      "solver": "llm",
+      "instance_id": "mlls-lt/general-6_T10_05",
+      "problem_type": "MLLS-LT (Multi-Level Lot Sizing, general structure, with lead times)",
+      "category": "multi-level",
+      "complexity_tier": 4,
+      "extensions": [
+        "bill-of-materials",
+        "lead-times"
+      ],
+      "known_optimal": 2420.6,
+      "success": false,
+      "objective_value": null,
+      "optimality_gap_pct": null,
+      "solve_time_s": 0.25,
+      "total_time_s": 247.957,
+      "input_tokens": 1048,
+      "output_tokens": 45763,
+      "n_llm_calls": 1,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.009072,
+      "error": "error"
+    }
+  }
+}

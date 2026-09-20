@@ -1,0 +1,64 @@
+{
+  "problem_index": 79,
+  "instance_id": "glsp/03x05x3_03",
+  "problem_type": "GLSP (General Lot Sizing and Scheduling Problem)",
+  "category": "small-bucket",
+  "complexity_tier": 5,
+  "extensions": [
+    "setup-carryover",
+    "sequence-dependent-setups",
+    "minimum-lot-size"
+  ],
+  "known_optimal": 427.6,
+  "question_preview": "A single machine makes 3 products over 5 weeks (Week 1 to Week 5). Each week is divided into 3 production slots, giving 15 slots in sequence over the horizon; slots 1 to 3 belong to Week 1, the next 3 to Week 2, and so on. In each slot the machine is set up for exactly one product and can make only ",
+  "results": {
+    "agent": {
+      "solver": "agent",
+      "instance_id": "glsp/03x05x3_03",
+      "problem_type": "GLSP (General Lot Sizing and Scheduling Problem)",
+      "category": "small-bucket",
+      "complexity_tier": 5,
+      "extensions": [
+        "setup-carryover",
+        "sequence-dependent-setups",
+        "minimum-lot-size"
+      ],
+      "known_optimal": 427.6,
+      "success": true,
+      "objective_value": 427.6,
+      "optimality_gap_pct": 0.0,
+      "solve_time_s": 1.03,
+      "total_time_s": 151.618,
+      "input_tokens": 10856,
+      "output_tokens": 3620,
+      "n_llm_calls": 3,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.001773,
+      "error": null
+    },
+    "llm": {
+      "solver": "llm",
+      "instance_id": "glsp/03x05x3_03",
+      "problem_type": "GLSP (General Lot Sizing and Scheduling Problem)",
+      "category": "small-bucket",
+      "complexity_tier": 5,
+      "extensions": [
+        "setup-carryover",
+        "sequence-dependent-setups",
+        "minimum-lot-size"
+      ],
+      "known_optimal": 427.6,
+      "success": false,
+      "objective_value": null,
+      "optimality_gap_pct": null,
+      "solve_time_s": 0.209,
+      "total_time_s": 69.422,
+      "input_tokens": 927,
+      "output_tokens": 1503,
+      "n_llm_calls": 1,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.000385,
+      "error": "error"
+    }
+  }
+}

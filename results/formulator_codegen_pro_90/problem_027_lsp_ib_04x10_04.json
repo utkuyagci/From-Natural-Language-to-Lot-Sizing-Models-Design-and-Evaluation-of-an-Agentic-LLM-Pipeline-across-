@@ -1,0 +1,61 @@
+{
+  "problem_index": 27,
+  "instance_id": "lsp-ib/04x10_04",
+  "problem_type": "CLSP-IB (Capacitated Lot Sizing with non-zero boundary inventory)",
+  "category": "multi-item",
+  "complexity_tier": 3,
+  "extensions": [
+    "boundary-inventory",
+    "setup-times"
+  ],
+  "known_optimal": 9929.9,
+  "question_preview": "A plant produces 4 products on one shared line over 10 months (Month 1 to Month 10). All demand must be met in the month it occurs; late delivery is not allowed.\n\nThe plant does not start the horizon empty. Opening stock already held when Month 1 begins, for Products 1 to 4 respectively: 29, 41, 88,",
+  "results": {
+    "agent": {
+      "solver": "agent",
+      "instance_id": "lsp-ib/04x10_04",
+      "problem_type": "CLSP-IB (Capacitated Lot Sizing with non-zero boundary inventory)",
+      "category": "multi-item",
+      "complexity_tier": 3,
+      "extensions": [
+        "boundary-inventory",
+        "setup-times"
+      ],
+      "known_optimal": 9929.9,
+      "success": true,
+      "objective_value": 9929.9,
+      "optimality_gap_pct": 0.0,
+      "solve_time_s": 0.377,
+      "total_time_s": 222.384,
+      "input_tokens": 10784,
+      "output_tokens": 3596,
+      "n_llm_calls": 3,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.001762,
+      "error": null
+    },
+    "llm": {
+      "solver": "llm",
+      "instance_id": "lsp-ib/04x10_04",
+      "problem_type": "CLSP-IB (Capacitated Lot Sizing with non-zero boundary inventory)",
+      "category": "multi-item",
+      "complexity_tier": 3,
+      "extensions": [
+        "boundary-inventory",
+        "setup-times"
+      ],
+      "known_optimal": 9929.9,
+      "success": true,
+      "objective_value": 9929.9,
+      "optimality_gap_pct": 0.0,
+      "solve_time_s": 0.341,
+      "total_time_s": 32.543,
+      "input_tokens": 935,
+      "output_tokens": 1491,
+      "n_llm_calls": 1,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.000384,
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "problem_index": 51,
+  "instance_id": "mlls-lt/general-4_T8_03",
+  "problem_type": "MLLS-LT (Multi-Level Lot Sizing, general structure, with lead times)",
+  "category": "multi-level",
+  "complexity_tier": 4,
+  "extensions": [
+    "bill-of-materials",
+    "lead-times"
+  ],
+  "known_optimal": 2429.4,
+  "question_preview": "A factory assembles a finished product, Item 1, from a hierarchy of 4 manufactured items over 8 months (Month 1 to Month 8). Only Item 1 is sold to customers; every other item exists solely because items above it in the hierarchy consume it.\n\nThe assembly relationships are:\nOne unit of Item 1 requir",
+  "results": {
+    "agent": {
+      "solver": "agent",
+      "instance_id": "mlls-lt/general-4_T8_03",
+      "problem_type": "MLLS-LT (Multi-Level Lot Sizing, general structure, with lead times)",
+      "category": "multi-level",
+      "complexity_tier": 4,
+      "extensions": [
+        "bill-of-materials",
+        "lead-times"
+      ],
+      "known_optimal": 2429.4,
+      "success": true,
+      "objective_value": 2429.4,
+      "optimality_gap_pct": 0.0,
+      "solve_time_s": 0.328,
+      "total_time_s": 73.918,
+      "input_tokens": 10276,
+      "output_tokens": 3428,
+      "n_llm_calls": 3,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.001679,
+      "error": null
+    },
+    "llm": {
+      "solver": "llm",
+      "instance_id": "mlls-lt/general-4_T8_03",
+      "problem_type": "MLLS-LT (Multi-Level Lot Sizing, general structure, with lead times)",
+      "category": "multi-level",
+      "complexity_tier": 4,
+      "extensions": [
+        "bill-of-materials",
+        "lead-times"
+      ],
+      "known_optimal": 2429.4,
+      "success": false,
+      "objective_value": null,
+      "optimality_gap_pct": null,
+      "solve_time_s": 0.235,
+      "total_time_s": 55.151,
+      "input_tokens": 911,
+      "output_tokens": 1207,
+      "n_llm_calls": 1,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.000326,
+      "error": "error"
+    }
+  }
+}

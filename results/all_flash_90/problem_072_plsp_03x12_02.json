@@ -1,0 +1,64 @@
+{
+  "problem_index": 72,
+  "instance_id": "plsp/03x12_02",
+  "problem_type": "PLSP (Proportional Lot Sizing and Scheduling Problem)",
+  "category": "small-bucket",
+  "complexity_tier": 5,
+  "extensions": [
+    "setup-carryover",
+    "startup-costs",
+    "setup-times"
+  ],
+  "known_optimal": 930.5,
+  "question_preview": "A single machine makes 3 products over 12 shifts (Shift 1 to Shift 12). At every moment the machine stands configured for exactly one product, and the configuration it is left in at the end of a shift is what it starts the next shift with. Because a changeover can be performed part-way through a shi",
+  "results": {
+    "agent": {
+      "solver": "agent",
+      "instance_id": "plsp/03x12_02",
+      "problem_type": "PLSP (Proportional Lot Sizing and Scheduling Problem)",
+      "category": "small-bucket",
+      "complexity_tier": 5,
+      "extensions": [
+        "setup-carryover",
+        "startup-costs",
+        "setup-times"
+      ],
+      "known_optimal": 930.5,
+      "success": true,
+      "objective_value": 1038.8,
+      "optimality_gap_pct": 11.6389,
+      "solve_time_s": 0.318,
+      "total_time_s": 58.329,
+      "input_tokens": 7815,
+      "output_tokens": 2606,
+      "n_llm_calls": 3,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.001277,
+      "error": null
+    },
+    "llm": {
+      "solver": "llm",
+      "instance_id": "plsp/03x12_02",
+      "problem_type": "PLSP (Proportional Lot Sizing and Scheduling Problem)",
+      "category": "small-bucket",
+      "complexity_tier": 5,
+      "extensions": [
+        "setup-carryover",
+        "startup-costs",
+        "setup-times"
+      ],
+      "known_optimal": 930.5,
+      "success": true,
+      "objective_value": 2530.5,
+      "optimality_gap_pct": 171.9506,
+      "solve_time_s": 0.346,
+      "total_time_s": 55.073,
+      "input_tokens": 931,
+      "output_tokens": 1964,
+      "n_llm_calls": 1,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.000476,
+      "error": null
+    }
+  }
+}

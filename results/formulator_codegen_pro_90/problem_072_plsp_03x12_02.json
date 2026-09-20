@@ -1,0 +1,64 @@
+{
+  "problem_index": 72,
+  "instance_id": "plsp/03x12_02",
+  "problem_type": "PLSP (Proportional Lot Sizing and Scheduling Problem)",
+  "category": "small-bucket",
+  "complexity_tier": 5,
+  "extensions": [
+    "setup-carryover",
+    "startup-costs",
+    "setup-times"
+  ],
+  "known_optimal": 930.5,
+  "question_preview": "A single machine makes 3 products over 12 shifts (Shift 1 to Shift 12). At every moment the machine stands configured for exactly one product, and the configuration it is left in at the end of a shift is what it starts the next shift with. Because a changeover can be performed part-way through a shi",
+  "results": {
+    "agent": {
+      "solver": "agent",
+      "instance_id": "plsp/03x12_02",
+      "problem_type": "PLSP (Proportional Lot Sizing and Scheduling Problem)",
+      "category": "small-bucket",
+      "complexity_tier": 5,
+      "extensions": [
+        "setup-carryover",
+        "startup-costs",
+        "setup-times"
+      ],
+      "known_optimal": 930.5,
+      "success": false,
+      "objective_value": null,
+      "optimality_gap_pct": null,
+      "solve_time_s": 0.045,
+      "total_time_s": 2076.946,
+      "input_tokens": 10475,
+      "output_tokens": 3494,
+      "n_llm_calls": 6,
+      "debug_count": 3,
+      "estimated_cost_usd": 0.001711,
+      "error": null
+    },
+    "llm": {
+      "solver": "llm",
+      "instance_id": "plsp/03x12_02",
+      "problem_type": "PLSP (Proportional Lot Sizing and Scheduling Problem)",
+      "category": "small-bucket",
+      "complexity_tier": 5,
+      "extensions": [
+        "setup-carryover",
+        "startup-costs",
+        "setup-times"
+      ],
+      "known_optimal": 930.5,
+      "success": true,
+      "objective_value": 688.2,
+      "optimality_gap_pct": 26.0398,
+      "solve_time_s": 0.343,
+      "total_time_s": 47.314,
+      "input_tokens": 931,
+      "output_tokens": 1049,
+      "n_llm_calls": 1,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.000297,
+      "error": null
+    }
+  }
+}

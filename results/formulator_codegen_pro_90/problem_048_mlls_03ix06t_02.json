@@ -1,0 +1,58 @@
+{
+  "problem_index": 48,
+  "instance_id": "mlls/03ix06t_02",
+  "problem_type": "MLLS (Multi-Level Lot Sizing, uncapacitated)",
+  "category": "multi-level",
+  "complexity_tier": 4,
+  "extensions": [
+    "bill-of-materials"
+  ],
+  "known_optimal": 6547.86,
+  "question_preview": "You plan production across a 3-level bill-of-materials (BOM) over 6 periods (Period 0 to Period 5) with no capacity limit. The items form a serial product structure: Item 0 is the finished product with external customer demand, and each item is assembled from the next item downstream. The BOM requir",
+  "results": {
+    "agent": {
+      "solver": "agent",
+      "instance_id": "mlls/03ix06t_02",
+      "problem_type": "MLLS (Multi-Level Lot Sizing, uncapacitated)",
+      "category": "multi-level",
+      "complexity_tier": 4,
+      "extensions": [
+        "bill-of-materials"
+      ],
+      "known_optimal": 6547.86,
+      "success": true,
+      "objective_value": 6547.86,
+      "optimality_gap_pct": 0.0,
+      "solve_time_s": 0.358,
+      "total_time_s": 92.427,
+      "input_tokens": 7896,
+      "output_tokens": 2634,
+      "n_llm_calls": 3,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.00129,
+      "error": null
+    },
+    "llm": {
+      "solver": "llm",
+      "instance_id": "mlls/03ix06t_02",
+      "problem_type": "MLLS (Multi-Level Lot Sizing, uncapacitated)",
+      "category": "multi-level",
+      "complexity_tier": 4,
+      "extensions": [
+        "bill-of-materials"
+      ],
+      "known_optimal": 6547.86,
+      "success": true,
+      "objective_value": 6547.86,
+      "optimality_gap_pct": 0.0,
+      "solve_time_s": 0.318,
+      "total_time_s": 32.624,
+      "input_tokens": 805,
+      "output_tokens": 1004,
+      "n_llm_calls": 1,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.000276,
+      "error": null
+    }
+  }
+}

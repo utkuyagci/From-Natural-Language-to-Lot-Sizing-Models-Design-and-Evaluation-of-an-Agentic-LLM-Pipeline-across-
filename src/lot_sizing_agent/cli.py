@@ -4,7 +4,7 @@ Lot Sizing Agent CLI.
 Commands:
   solve  "problem description"   — solve a single problem (handles clarification interactively)
   chat                           — interactive REPL mode
-  benchmark                      — run the full 30-problem benchmark
+  benchmark                      — run the full 90-problem benchmark
 
 Usage:
   # After installing: lot-sizing-agent solve "..."
@@ -167,9 +167,24 @@ def benchmark(
         help="Which dataset: 'synthetic', 'real', 'all'.",
     ),
     dataset: Optional[str] = typer.Option(None, "--dataset", "-d", help="Override dataset path directly."),
+    category: Optional[list[str]] = typer.Option(
+        None, "--category", "-c",
+        help="Restrict to a category, repeatable: single-item-uncapacitated, "
+             "single-item-capacitated, multi-item, multi-level, small-bucket, stochastic.",
+    ),
+    tier: Optional[list[int]] = typer.Option(
+        None, "--tier", "-t", help="Restrict to a complexity tier (1-6), repeatable.",
+    ),
+    output: Optional[str] = typer.Option(None, "--output", "-o", help="Results JSON path (auto-generated under results/ if omitted)."),
     verbose: bool = typer.Option(True, "--verbose/--quiet"),
 ):
-    """Run the full benchmark over the lot sizing dataset (agent only)."""
+    """Run the full benchmark over the lot sizing dataset (agent only).
+
+    Examples:
+      lot-sizing-agent benchmark                          # all 90, agent only
+      lot-sizing-agent benchmark -o results/my_run.json   # named output
+      lot-sizing-agent benchmark --tier 1 --limit 3       # quick smoke test
+    """
     from .evaluation.benchmark import run_benchmark
 
     valid = ("synthetic", "real", "all")
@@ -180,7 +195,8 @@ def benchmark(
     typer.echo(f"=== Running Lot Sizing Benchmark  [{problems}] ===\n")
     try:
         results = run_benchmark(
-            limit=limit, problems=problems, dataset_path=dataset, verbose=verbose
+            limit=limit, problems=problems, dataset_path=dataset, verbose=verbose,
+            categories=category, tiers=tier, output_path=output,
         )
         typer.echo(f"\nCompleted {len(results)} problems.")
     except KeyboardInterrupt:
@@ -194,19 +210,29 @@ def compare(
     problems: str = typer.Option(
         "synthetic",
         "--problems", "-p",
-        help="Which dataset to use: 'synthetic' (36 generated), 'real' (7 literature), 'all' (both).",
+        help="Which dataset to use: 'synthetic' (90 generated), 'real' (7 literature), 'all' (both).",
     ),
     dataset: Optional[str] = typer.Option(None, "--dataset", "-d", help="Override dataset path directly."),
     output: Optional[str] = typer.Option(None, "--output", "-o", help="Full results JSON path (auto-generated if omitted)."),
+    category: Optional[list[str]] = typer.Option(
+        None, "--category", "-c",
+        help="Restrict to a category, repeatable: single-item-uncapacitated, "
+             "single-item-capacitated, multi-item, multi-level, small-bucket, stochastic.",
+    ),
+    tier: Optional[list[int]] = typer.Option(
+        None, "--tier", "-t", help="Restrict to a complexity tier (1-6), repeatable.",
+    ),
     verbose: bool = typer.Option(True, "--verbose/--quiet"),
 ):
     """Compare agent pipeline vs. single LLM on the benchmark dataset.
 
     Examples:
-      lot-sizing-agent compare                      # all 36 synthetic problems
-      lot-sizing-agent compare --problems real      # 7 real literature problems
-      lot-sizing-agent compare --problems all       # 43 problems combined
-      lot-sizing-agent compare --limit 5            # first 5 synthetic problems
+      lot-sizing-agent compare                        # all 90 synthetic problems
+      lot-sizing-agent compare --problems real        # 7 real literature problems
+      lot-sizing-agent compare --problems all         # 97 problems combined
+      lot-sizing-agent compare --limit 5              # first 5 (easiest) problems
+      lot-sizing-agent compare --category multi-level # one category only
+      lot-sizing-agent compare --tier 1 --tier 2      # the two single-item tiers
     """
     from .evaluation.benchmark import run_comparison
 
@@ -223,6 +249,8 @@ def compare(
             problems=problems,
             output_path=output,
             verbose=verbose,
+            categories=category,
+            tiers=tier,
         )
     except KeyboardInterrupt:
         typer.echo("\nComparison interrupted.")

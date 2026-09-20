@@ -1,0 +1,64 @@
+{
+  "problem_index": 29,
+  "instance_id": "lsp-ib/05x12_ss_06",
+  "problem_type": "CLSP-IB-SS (Capacitated Lot Sizing with non-zero boundary inventory and safety stock)",
+  "category": "multi-item",
+  "complexity_tier": 3,
+  "extensions": [
+    "boundary-inventory",
+    "safety-stock",
+    "setup-times"
+  ],
+  "known_optimal": 18226.4,
+  "question_preview": "A plant produces 5 products on one shared line over 12 months (Month 1 to Month 12). All demand must be met in the month it occurs; late delivery is not allowed.\n\nThe plant does not start the horizon empty. Opening stock already held when Month 1 begins, for Products 1 to 5 respectively: 48, 50, 66,",
+  "results": {
+    "agent": {
+      "solver": "agent",
+      "instance_id": "lsp-ib/05x12_ss_06",
+      "problem_type": "CLSP-IB-SS (Capacitated Lot Sizing with non-zero boundary inventory and safety stock)",
+      "category": "multi-item",
+      "complexity_tier": 3,
+      "extensions": [
+        "boundary-inventory",
+        "safety-stock",
+        "setup-times"
+      ],
+      "known_optimal": 18226.4,
+      "success": true,
+      "objective_value": 18226.4,
+      "optimality_gap_pct": 0.0,
+      "solve_time_s": 0.472,
+      "total_time_s": 127.12,
+      "input_tokens": 10479,
+      "output_tokens": 3496,
+      "n_llm_calls": 4,
+      "debug_count": 1,
+      "estimated_cost_usd": 0.001712,
+      "error": null
+    },
+    "llm": {
+      "solver": "llm",
+      "instance_id": "lsp-ib/05x12_ss_06",
+      "problem_type": "CLSP-IB-SS (Capacitated Lot Sizing with non-zero boundary inventory and safety stock)",
+      "category": "multi-item",
+      "complexity_tier": 3,
+      "extensions": [
+        "boundary-inventory",
+        "safety-stock",
+        "setup-times"
+      ],
+      "known_optimal": 18226.4,
+      "success": true,
+      "objective_value": 18226.4,
+      "optimality_gap_pct": 0.0,
+      "solve_time_s": 0.475,
+      "total_time_s": 50.281,
+      "input_tokens": 1066,
+      "output_tokens": 1038,
+      "n_llm_calls": 1,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.000308,
+      "error": null
+    }
+  }
+}

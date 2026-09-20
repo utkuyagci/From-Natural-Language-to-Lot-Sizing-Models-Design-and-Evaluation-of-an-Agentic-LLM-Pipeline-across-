@@ -1,0 +1,52 @@
+{
+  "problem_index": 15,
+  "instance_id": "clsp-single/01ix06t_01",
+  "problem_type": "CLSP (Capacitated Lot Sizing, single item)",
+  "category": "single-item-capacitated",
+  "complexity_tier": 2,
+  "extensions": [],
+  "known_optimal": 2148.23,
+  "question_preview": "Plan production of a single product over 6 periods (Period 0 to Period 5) subject to a finite production capacity in each period, which may force you to build stock ahead of demand. Minimise total fixed setup costs, variable production costs and inventory holding costs while meeting all demand on ti",
+  "results": {
+    "agent": {
+      "solver": "agent",
+      "instance_id": "clsp-single/01ix06t_01",
+      "problem_type": "CLSP (Capacitated Lot Sizing, single item)",
+      "category": "single-item-capacitated",
+      "complexity_tier": 2,
+      "extensions": [],
+      "known_optimal": 2148.23,
+      "success": true,
+      "objective_value": 2148.23,
+      "optimality_gap_pct": 0.0,
+      "solve_time_s": 0.335,
+      "total_time_s": 77.77,
+      "input_tokens": 6278,
+      "output_tokens": 2095,
+      "n_llm_calls": 3,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.001026,
+      "error": null
+    },
+    "llm": {
+      "solver": "llm",
+      "instance_id": "clsp-single/01ix06t_01",
+      "problem_type": "CLSP (Capacitated Lot Sizing, single item)",
+      "category": "single-item-capacitated",
+      "complexity_tier": 2,
+      "extensions": [],
+      "known_optimal": 2148.23,
+      "success": true,
+      "objective_value": 2148.23,
+      "optimality_gap_pct": 0.0,
+      "solve_time_s": 0.309,
+      "total_time_s": 23.474,
+      "input_tokens": 768,
+      "output_tokens": 777,
+      "n_llm_calls": 1,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.000228,
+      "error": null
+    }
+  }
+}

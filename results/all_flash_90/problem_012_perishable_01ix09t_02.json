@@ -1,0 +1,58 @@
+{
+  "problem_index": 12,
+  "instance_id": "perishable/01ix09t_02",
+  "problem_type": "Perishable Lot Sizing (fixed shelf life)",
+  "category": "single-item-uncapacitated",
+  "complexity_tier": 1,
+  "extensions": [
+    "shelf-life"
+  ],
+  "known_optimal": 2511.5,
+  "question_preview": "Plan production of a single perishable product over 9 periods (Period 0 to Period 8). Any unit produced has a fixed shelf life of 3 periods: a unit made in period s can only be used to satisfy demand in periods s through s+2 and perishes afterwards. Minimise the total of fixed setup costs, unit prod",
+  "results": {
+    "agent": {
+      "solver": "agent",
+      "instance_id": "perishable/01ix09t_02",
+      "problem_type": "Perishable Lot Sizing (fixed shelf life)",
+      "category": "single-item-uncapacitated",
+      "complexity_tier": 1,
+      "extensions": [
+        "shelf-life"
+      ],
+      "known_optimal": 2511.5,
+      "success": true,
+      "objective_value": 2855.68,
+      "optimality_gap_pct": 13.7042,
+      "solve_time_s": 0.342,
+      "total_time_s": 92.402,
+      "input_tokens": 7334,
+      "output_tokens": 2446,
+      "n_llm_calls": 3,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.001198,
+      "error": null
+    },
+    "llm": {
+      "solver": "llm",
+      "instance_id": "perishable/01ix09t_02",
+      "problem_type": "Perishable Lot Sizing (fixed shelf life)",
+      "category": "single-item-uncapacitated",
+      "complexity_tier": 1,
+      "extensions": [
+        "shelf-life"
+      ],
+      "known_optimal": 2511.5,
+      "success": true,
+      "objective_value": 2855.68,
+      "optimality_gap_pct": 13.7042,
+      "solve_time_s": 0.339,
+      "total_time_s": 48.964,
+      "input_tokens": 856,
+      "output_tokens": 4505,
+      "n_llm_calls": 1,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.000967,
+      "error": null
+    }
+  }
+}

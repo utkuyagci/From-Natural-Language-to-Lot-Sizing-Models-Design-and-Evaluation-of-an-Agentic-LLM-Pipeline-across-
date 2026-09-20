@@ -1,0 +1,61 @@
+{
+  "problem_index": 42,
+  "instance_id": "sdst/03ix04t_01",
+  "problem_type": "SDST (Sequence-Dependent Setup Times/Costs)",
+  "category": "multi-item",
+  "complexity_tier": 3,
+  "extensions": [
+    "sequence-dependent-setups",
+    "backlogging"
+  ],
+  "known_optimal": 2131.01,
+  "question_preview": "A single machine produces 3 items (Item 0 to Item 2) over 4 periods (Period 0 to Period 3) and can produce exactly one item per period. The cost of changing the machine over from one item to another is sequence-dependent: switching from item i to a different item j between consecutive periods incurs",
+  "results": {
+    "agent": {
+      "solver": "agent",
+      "instance_id": "sdst/03ix04t_01",
+      "problem_type": "SDST (Sequence-Dependent Setup Times/Costs)",
+      "category": "multi-item",
+      "complexity_tier": 3,
+      "extensions": [
+        "sequence-dependent-setups",
+        "backlogging"
+      ],
+      "known_optimal": 2131.01,
+      "success": true,
+      "objective_value": 2131.01,
+      "optimality_gap_pct": 0.0,
+      "solve_time_s": 0.342,
+      "total_time_s": 147.159,
+      "input_tokens": 13417,
+      "output_tokens": 4474,
+      "n_llm_calls": 4,
+      "debug_count": 1,
+      "estimated_cost_usd": 0.002192,
+      "error": null
+    },
+    "llm": {
+      "solver": "llm",
+      "instance_id": "sdst/03ix04t_01",
+      "problem_type": "SDST (Sequence-Dependent Setup Times/Costs)",
+      "category": "multi-item",
+      "complexity_tier": 3,
+      "extensions": [
+        "sequence-dependent-setups",
+        "backlogging"
+      ],
+      "known_optimal": 2131.01,
+      "success": false,
+      "objective_value": null,
+      "optimality_gap_pct": null,
+      "solve_time_s": 0.308,
+      "total_time_s": 24.74,
+      "input_tokens": 869,
+      "output_tokens": 2999,
+      "n_llm_calls": 1,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.000673,
+      "error": "error"
+    }
+  }
+}

@@ -1,0 +1,2205 @@
+{
+  "run_timestamp": "2026-09-18T19:01:50.161691",
+  "dataset": "synthetic",
+  "n_problems": 90,
+  "models": {
+    "orchestrator": "deepseek/deepseek-v4-flash",
+    "formulator": "deepseek/deepseek-v4-pro",
+    "codegen": "deepseek/deepseek-v4-flash",
+    "debugger": "deepseek/deepseek-v4-flash"
+  },
+  "pass_rate": "83/90",
+  "by_category": {
+    "single-item-uncapacitated": {
+      "n": 14,
+      "success_rate": 1.0,
+      "mean_gap_pct": 0.9788714285714286
+    },
+    "single-item-capacitated": {
+      "n": 5,
+      "success_rate": 1.0,
+      "mean_gap_pct": 0.0
+    },
+    "multi-item": {
+      "n": 27,
+      "success_rate": 0.9629629629629629,
+      "mean_gap_pct": 2574866.6473384616
+    },
+    "multi-level": {
+      "n": 12,
+      "success_rate": 0.75,
+      "mean_gap_pct": 11.449988888888889
+    },
+    "small-bucket": {
+      "n": 24,
+      "success_rate": 0.875,
+      "mean_gap_pct": 1.642038095238095
+    },
+    "stochastic": {
+      "n": 8,
+      "success_rate": 1.0,
+      "mean_gap_pct": 0.0
+    }
+  },
+  "by_extension": {
+    "backlogging": {
+      "n": 11,
+      "success_rate": 1.0,
+      "mean_gap_pct": 0.0
+    },
+    "lost-sales": {
+      "n": 2,
+      "success_rate": 1.0,
+      "mean_gap_pct": 0.0
+    },
+    "boundary-inventory": {
+      "n": 12,
+      "success_rate": 1.0,
+      "mean_gap_pct": 0.0
+    },
+    "shelf-life": {
+      "n": 2,
+      "success_rate": 1.0,
+      "mean_gap_pct": 6.8521
+    },
+    "remanufacturing": {
+      "n": 2,
+      "success_rate": 1.0,
+      "mean_gap_pct": 0.0
+    },
+    "startup-costs": {
+      "n": 20,
+      "success_rate": 0.95,
+      "mean_gap_pct": 1.8148842105263157
+    },
+    "joint-replenishment": {
+      "n": 2,
+      "success_rate": 1.0,
+      "mean_gap_pct": 0.0
+    },
+    "emission-cap": {
+      "n": 2,
+      "success_rate": 1.0,
+      "mean_gap_pct": 0.0
+    },
+    "setup-times": {
+      "n": 18,
+      "success_rate": 1.0,
+      "mean_gap_pct": 1.915711111111111
+    },
+    "safety-stock": {
+      "n": 2,
+      "success_rate": 1.0,
+      "mean_gap_pct": 0.0
+    },
+    "batching": {
+      "n": 6,
+      "success_rate": 1.0,
+      "mean_gap_pct": 0.0
+    },
+    "minimum-lot-size": {
+      "n": 12,
+      "success_rate": 0.8333333333333334,
+      "mean_gap_pct": 0.0
+    },
+    "parallel-machines": {
+      "n": 6,
+      "success_rate": 1.0,
+      "mean_gap_pct": 0.0
+    },
+    "sequence-dependent-setups": {
+      "n": 8,
+      "success_rate": 0.75,
+      "mean_gap_pct": 0.0
+    },
+    "cyclic-schedule": {
+      "n": 3,
+      "success_rate": 0.6666666666666666,
+      "mean_gap_pct": 33473266.4154
+    },
+    "bill-of-materials": {
+      "n": 10,
+      "success_rate": 0.7,
+      "mean_gap_pct": 14.721414285714287
+    },
+    "lead-times": {
+      "n": 6,
+      "success_rate": 0.5,
+      "mean_gap_pct": 33.2468
+    },
+    "multi-echelon": {
+      "n": 2,
+      "success_rate": 1.0,
+      "mean_gap_pct": 0.0
+    },
+    "setup-carryover": {
+      "n": 24,
+      "success_rate": 0.875,
+      "mean_gap_pct": 1.642038095238095
+    },
+    "stochastic-demand": {
+      "n": 8,
+      "success_rate": 1.0,
+      "mean_gap_pct": 0.0
+    }
+  },
+  "results": [
+    {
+      "instance_id": "uls/01ix06t_01",
+      "problem_type": "ULS (Uncapacitated Lot Sizing / Wagner-Whitin)",
+      "category": "single-item-uncapacitated",
+      "complexity_tier": 1,
+      "extensions": [],
+      "known_optimal": 1754.49,
+      "success": true,
+      "objective_value": 1754.49,
+      "solver_status": "optimal",
+      "solve_time_s": 0.293,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 795,
+        "formulator": 2780,
+        "codegen": 2129
+      },
+      "error": null
+    },
+    {
+      "instance_id": "uls/01ix08t_02",
+      "problem_type": "ULS (Uncapacitated Lot Sizing / Wagner-Whitin)",
+      "category": "single-item-uncapacitated",
+      "complexity_tier": 1,
+      "extensions": [],
+      "known_optimal": 2351.2,
+      "success": true,
+      "objective_value": 2351.2,
+      "solver_status": "optimal",
+      "solve_time_s": 0.288,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 827,
+        "formulator": 2870,
+        "codegen": 1877
+      },
+      "error": null
+    },
+    {
+      "instance_id": "uls/01ix10t_03",
+      "problem_type": "ULS (Uncapacitated Lot Sizing / Wagner-Whitin)",
+      "category": "single-item-uncapacitated",
+      "complexity_tier": 1,
+      "extensions": [],
+      "known_optimal": 2746.97,
+      "success": true,
+      "objective_value": 2746.97,
+      "solver_status": "optimal",
+      "solve_time_s": 0.298,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 859,
+        "formulator": 3605,
+        "codegen": 1756
+      },
+      "error": null
+    },
+    {
+      "instance_id": "uls-b/01ix06t_01",
+      "problem_type": "ULS-B (Uncapacitated Lot Sizing with Backlogging)",
+      "category": "single-item-uncapacitated",
+      "complexity_tier": 1,
+      "extensions": [
+        "backlogging"
+      ],
+      "known_optimal": 2000.84,
+      "success": true,
+      "objective_value": 2000.84,
+      "solver_status": "optimal",
+      "solve_time_s": 0.329,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 789,
+        "formulator": 4111,
+        "codegen": 2343
+      },
+      "error": null
+    },
+    {
+      "instance_id": "uls-b/01ix08t_02",
+      "problem_type": "ULS-B (Uncapacitated Lot Sizing with Backlogging)",
+      "category": "single-item-uncapacitated",
+      "complexity_tier": 1,
+      "extensions": [
+        "backlogging"
+      ],
+      "known_optimal": 2203.55,
+      "success": true,
+      "objective_value": 2203.55,
+      "solver_status": "optimal",
+      "solve_time_s": 0.283,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 990,
+        "formulator": 6441,
+        "codegen": 2130
+      },
+      "error": null
+    },
+    {
+      "instance_id": "uls-b/01ix10t_03",
+      "problem_type": "ULS-B (Uncapacitated Lot Sizing with Backlogging)",
+      "category": "single-item-uncapacitated",
+      "complexity_tier": 1,
+      "extensions": [
+        "backlogging"
+      ],
+      "known_optimal": 3412.06,
+      "success": true,
+      "objective_value": 3412.06,
+      "solver_status": "optimal",
+      "solve_time_s": 0.308,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 873,
+        "formulator": 4536,
+        "codegen": 2573
+      },
+      "error": null
+    },
+    {
+      "instance_id": "uls-ls/01ix06t_01",
+      "problem_type": "ULS-LS (Uncapacitated Lot Sizing with Lost Sales)",
+      "category": "single-item-uncapacitated",
+      "complexity_tier": 1,
+      "extensions": [
+        "lost-sales"
+      ],
+      "known_optimal": 1930.96,
+      "success": true,
+      "objective_value": 1930.96,
+      "solver_status": "optimal",
+      "solve_time_s": 0.341,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 936,
+        "formulator": 4302,
+        "codegen": 3752
+      },
+      "error": null
+    },
+    {
+      "instance_id": "uls-ls/01ix08t_02",
+      "problem_type": "ULS-LS (Uncapacitated Lot Sizing with Lost Sales)",
+      "category": "single-item-uncapacitated",
+      "complexity_tier": 1,
+      "extensions": [
+        "lost-sales"
+      ],
+      "known_optimal": 2245.39,
+      "success": true,
+      "objective_value": 2245.39,
+      "solver_status": "optimal",
+      "solve_time_s": 0.339,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 917,
+        "formulator": 4827,
+        "codegen": 1866
+      },
+      "error": null
+    },
+    {
+      "instance_id": "lsp-ib/01x08_01",
+      "problem_type": "ULS-IB (Uncapacitated Lot Sizing with non-zero boundary inventory)",
+      "category": "single-item-uncapacitated",
+      "complexity_tier": 1,
+      "extensions": [
+        "boundary-inventory"
+      ],
+      "known_optimal": 2584.299999,
+      "success": true,
+      "objective_value": 2584.3,
+      "solver_status": "optimal",
+      "solve_time_s": 0.333,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 666,
+        "formulator": 10797,
+        "codegen": 1502
+      },
+      "error": null
+    },
+    {
+      "instance_id": "lsp-ib/01x12_02",
+      "problem_type": "ULS-IB (Uncapacitated Lot Sizing with non-zero boundary inventory)",
+      "category": "single-item-uncapacitated",
+      "complexity_tier": 1,
+      "extensions": [
+        "boundary-inventory"
+      ],
+      "known_optimal": 3723.2,
+      "success": true,
+      "objective_value": 3723.2,
+      "solver_status": "optimal",
+      "solve_time_s": 0.313,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 1,
+      "token_usage": {
+        "orchestrator": 851,
+        "formulator": 21257,
+        "codegen": 2065,
+        "debugger": 1970
+      },
+      "error": null
+    },
+    {
+      "instance_id": "perishable/01ix08t_01",
+      "problem_type": "Perishable Lot Sizing (fixed shelf life)",
+      "category": "single-item-uncapacitated",
+      "complexity_tier": 1,
+      "extensions": [
+        "shelf-life"
+      ],
+      "known_optimal": 2052.79,
+      "success": true,
+      "objective_value": 2052.79,
+      "solver_status": "optimal",
+      "solve_time_s": 0.341,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 795,
+        "formulator": 7665,
+        "codegen": 1835
+      },
+      "error": null
+    },
+    {
+      "instance_id": "perishable/01ix09t_02",
+      "problem_type": "Perishable Lot Sizing (fixed shelf life)",
+      "category": "single-item-uncapacitated",
+      "complexity_tier": 1,
+      "extensions": [
+        "shelf-life"
+      ],
+      "known_optimal": 2511.5,
+      "success": true,
+      "objective_value": 2855.68,
+      "solver_status": "optimal",
+      "solve_time_s": 0.331,
+      "optimality_gap_pct": 13.7042,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 811,
+        "formulator": 7157,
+        "codegen": 2280
+      },
+      "error": null
+    },
+    {
+      "instance_id": "remanufacturing/01ix07t_01",
+      "problem_type": "Lot Sizing with Remanufacturing (returns/recovery)",
+      "category": "single-item-uncapacitated",
+      "complexity_tier": 1,
+      "extensions": [
+        "remanufacturing"
+      ],
+      "known_optimal": 2657.32,
+      "success": true,
+      "objective_value": 2657.32,
+      "solver_status": "optimal",
+      "solve_time_s": 0.344,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 1050,
+        "formulator": 6083,
+        "codegen": 2465
+      },
+      "error": null
+    },
+    {
+      "instance_id": "remanufacturing/01ix09t_02",
+      "problem_type": "Lot Sizing with Remanufacturing (returns/recovery)",
+      "category": "single-item-uncapacitated",
+      "complexity_tier": 1,
+      "extensions": [
+        "remanufacturing"
+      ],
+      "known_optimal": 3394.74,
+      "success": true,
+      "objective_value": 3394.74,
+      "solver_status": "optimal",
+      "solve_time_s": 0.401,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 823,
+        "formulator": 5490,
+        "codegen": 2870
+      },
+      "error": null
+    },
+    {
+      "instance_id": "clsp-single/01ix06t_01",
+      "problem_type": "CLSP (Capacitated Lot Sizing, single item)",
+      "category": "single-item-capacitated",
+      "complexity_tier": 2,
+      "extensions": [],
+      "known_optimal": 2148.23,
+      "success": true,
+      "objective_value": 2148.23,
+      "solver_status": "optimal",
+      "solve_time_s": 0.344,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 1015,
+        "formulator": 2731,
+        "codegen": 2015
+      },
+      "error": null
+    },
+    {
+      "instance_id": "clsp-single/01ix08t_02",
+      "problem_type": "CLSP (Capacitated Lot Sizing, single item)",
+      "category": "single-item-capacitated",
+      "complexity_tier": 2,
+      "extensions": [],
+      "known_optimal": 2841.62,
+      "success": true,
+      "objective_value": 2841.62,
+      "solver_status": "optimal",
+      "solve_time_s": 0.339,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 930,
+        "formulator": 4556,
+        "codegen": 1732
+      },
+      "error": null
+    },
+    {
+      "instance_id": "clsp-single/01ix10t_03",
+      "problem_type": "CLSP (Capacitated Lot Sizing, single item)",
+      "category": "single-item-capacitated",
+      "complexity_tier": 2,
+      "extensions": [],
+      "known_optimal": 3934.58,
+      "success": true,
+      "objective_value": 3934.58,
+      "solver_status": "optimal",
+      "solve_time_s": 0.3,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 798,
+        "formulator": 3475,
+        "codegen": 1796
+      },
+      "error": null
+    },
+    {
+      "instance_id": "clsp-st/01ix06t_01",
+      "problem_type": "CLSP-ST (Capacitated Lot Sizing with Startup Costs)",
+      "category": "single-item-capacitated",
+      "complexity_tier": 2,
+      "extensions": [
+        "startup-costs"
+      ],
+      "known_optimal": 2781.91,
+      "success": true,
+      "objective_value": 2781.91,
+      "solver_status": "optimal",
+      "solve_time_s": 0.334,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 1,
+      "token_usage": {
+        "orchestrator": 790,
+        "formulator": 2964,
+        "codegen": 2814,
+        "debugger": 1795
+      },
+      "error": null
+    },
+    {
+      "instance_id": "clsp-st/01ix08t_02",
+      "problem_type": "CLSP-ST (Capacitated Lot Sizing with Startup Costs)",
+      "category": "single-item-capacitated",
+      "complexity_tier": 2,
+      "extensions": [
+        "startup-costs"
+      ],
+      "known_optimal": 3268.29,
+      "success": true,
+      "objective_value": 3268.29,
+      "solver_status": "optimal",
+      "solve_time_s": 0.341,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 950,
+        "formulator": 7302,
+        "codegen": 2253
+      },
+      "error": null
+    },
+    {
+      "instance_id": "jrp/03ix05t_01",
+      "problem_type": "JRP (Joint Replenishment Problem)",
+      "category": "multi-item",
+      "complexity_tier": 3,
+      "extensions": [
+        "joint-replenishment"
+      ],
+      "known_optimal": 1496.05,
+      "success": true,
+      "objective_value": 1496.05,
+      "solver_status": "optimal",
+      "solve_time_s": 0.337,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 894,
+        "formulator": 6842,
+        "codegen": 2567
+      },
+      "error": null
+    },
+    {
+      "instance_id": "jrp/04ix05t_02",
+      "problem_type": "JRP (Joint Replenishment Problem)",
+      "category": "multi-item",
+      "complexity_tier": 3,
+      "extensions": [
+        "joint-replenishment"
+      ],
+      "known_optimal": 1873.4,
+      "success": true,
+      "objective_value": 1873.4,
+      "solver_status": "optimal",
+      "solve_time_s": 0.343,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 888,
+        "formulator": 4806,
+        "codegen": 2005
+      },
+      "error": null
+    },
+    {
+      "instance_id": "green/03ix04t_01",
+      "problem_type": "Green Lot Sizing (carbon emission cap)",
+      "category": "multi-item",
+      "complexity_tier": 3,
+      "extensions": [
+        "emission-cap"
+      ],
+      "known_optimal": 2426.11,
+      "success": true,
+      "objective_value": 2426.11,
+      "solver_status": "optimal",
+      "solve_time_s": 0.35,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 764,
+        "formulator": 5916,
+        "codegen": 2051
+      },
+      "error": null
+    },
+    {
+      "instance_id": "green/04ix04t_02",
+      "problem_type": "Green Lot Sizing (carbon emission cap)",
+      "category": "multi-item",
+      "complexity_tier": 3,
+      "extensions": [
+        "emission-cap"
+      ],
+      "known_optimal": 4110.75,
+      "success": true,
+      "objective_value": 4110.75,
+      "solver_status": "optimal",
+      "solve_time_s": 0.336,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 931,
+        "formulator": 5250,
+        "codegen": 2832
+      },
+      "error": null
+    },
+    {
+      "instance_id": "clsp-multi/03ix04t_01",
+      "problem_type": "CLSP (Capacitated Lot Sizing, multi-item)",
+      "category": "multi-item",
+      "complexity_tier": 3,
+      "extensions": [
+        "setup-times"
+      ],
+      "known_optimal": 3174.92,
+      "success": true,
+      "objective_value": 3174.92,
+      "solver_status": "optimal",
+      "solve_time_s": 0.333,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 766,
+        "formulator": 6095,
+        "codegen": 1822
+      },
+      "error": null
+    },
+    {
+      "instance_id": "clsp-multi/04ix04t_02",
+      "problem_type": "CLSP (Capacitated Lot Sizing, multi-item)",
+      "category": "multi-item",
+      "complexity_tier": 3,
+      "extensions": [
+        "setup-times"
+      ],
+      "known_optimal": 4092.06,
+      "success": true,
+      "objective_value": 4092.06,
+      "solver_status": "optimal",
+      "solve_time_s": 0.32,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 1,
+      "token_usage": {
+        "orchestrator": 1033,
+        "formulator": 4710,
+        "codegen": 2388,
+        "debugger": 2277
+      },
+      "error": null
+    },
+    {
+      "instance_id": "lsp-ib/03x08_03",
+      "problem_type": "CLSP-IB (Capacitated Lot Sizing with non-zero boundary inventory)",
+      "category": "multi-item",
+      "complexity_tier": 3,
+      "extensions": [
+        "boundary-inventory",
+        "setup-times"
+      ],
+      "known_optimal": 4860.5,
+      "success": true,
+      "objective_value": 4860.5,
+      "solver_status": "optimal",
+      "solve_time_s": 0.331,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 989,
+        "formulator": 5590,
+        "codegen": 2557
+      },
+      "error": null
+    },
+    {
+      "instance_id": "lsp-ib/04x10_04",
+      "problem_type": "CLSP-IB (Capacitated Lot Sizing with non-zero boundary inventory)",
+      "category": "multi-item",
+      "complexity_tier": 3,
+      "extensions": [
+        "boundary-inventory",
+        "setup-times"
+      ],
+      "known_optimal": 9929.9,
+      "success": true,
+      "objective_value": 9929.9,
+      "solver_status": "optimal",
+      "solve_time_s": 0.366,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 1170,
+        "formulator": 5265,
+        "codegen": 2710
+      },
+      "error": null
+    },
+    {
+      "instance_id": "lsp-ib/04x10_ss_05",
+      "problem_type": "CLSP-IB-SS (Capacitated Lot Sizing with non-zero boundary inventory and safety stock)",
+      "category": "multi-item",
+      "complexity_tier": 3,
+      "extensions": [
+        "boundary-inventory",
+        "safety-stock",
+        "setup-times"
+      ],
+      "known_optimal": 10779.8,
+      "success": true,
+      "objective_value": 10779.8,
+      "solver_status": "optimal",
+      "solve_time_s": 0.361,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 1090,
+        "formulator": 7558,
+        "codegen": 2258
+      },
+      "error": null
+    },
+    {
+      "instance_id": "lsp-ib/05x12_ss_06",
+      "problem_type": "CLSP-IB-SS (Capacitated Lot Sizing with non-zero boundary inventory and safety stock)",
+      "category": "multi-item",
+      "complexity_tier": 3,
+      "extensions": [
+        "boundary-inventory",
+        "safety-stock",
+        "setup-times"
+      ],
+      "known_optimal": 18226.4,
+      "success": true,
+      "objective_value": 18226.4,
+      "solver_status": "optimal",
+      "solve_time_s": 0.496,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 1020,
+        "formulator": 7537,
+        "codegen": 3117
+      },
+      "error": null
+    },
+    {
+      "instance_id": "clsp-batch/02x06_01",
+      "problem_type": "CLSP-BATCH (Capacitated Lot Sizing with integer batches and minimum lot sizes)",
+      "category": "multi-item",
+      "complexity_tier": 3,
+      "extensions": [
+        "batching",
+        "minimum-lot-size",
+        "boundary-inventory"
+      ],
+      "known_optimal": 2800.6,
+      "success": true,
+      "objective_value": 2800.6,
+      "solver_status": "optimal",
+      "solve_time_s": 0.331,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 769,
+        "formulator": 5555,
+        "codegen": 2652
+      },
+      "error": null
+    },
+    {
+      "instance_id": "clsp-batch/03x08_02",
+      "problem_type": "CLSP-BATCH (Capacitated Lot Sizing with integer batches and minimum lot sizes)",
+      "category": "multi-item",
+      "complexity_tier": 3,
+      "extensions": [
+        "batching",
+        "minimum-lot-size",
+        "boundary-inventory"
+      ],
+      "known_optimal": 6019.9,
+      "success": true,
+      "objective_value": 6019.9,
+      "solver_status": "optimal",
+      "solve_time_s": 0.401,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 982,
+        "formulator": 6546,
+        "codegen": 3224
+      },
+      "error": null
+    },
+    {
+      "instance_id": "clsp-batch/03x10_03",
+      "problem_type": "CLSP-BATCH (Capacitated Lot Sizing with integer batches and minimum lot sizes)",
+      "category": "multi-item",
+      "complexity_tier": 3,
+      "extensions": [
+        "batching",
+        "minimum-lot-size",
+        "boundary-inventory"
+      ],
+      "known_optimal": 5141.6,
+      "success": true,
+      "objective_value": 5141.6,
+      "solver_status": "optimal",
+      "solve_time_s": 0.574,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 842,
+        "formulator": 3097,
+        "codegen": 2899
+      },
+      "error": null
+    },
+    {
+      "instance_id": "clsp-batch/04x10_04",
+      "problem_type": "CLSP-BATCH (Capacitated Lot Sizing with integer batches and minimum lot sizes)",
+      "category": "multi-item",
+      "complexity_tier": 3,
+      "extensions": [
+        "batching",
+        "minimum-lot-size",
+        "boundary-inventory"
+      ],
+      "known_optimal": 10291.1,
+      "success": true,
+      "objective_value": 10291.1,
+      "solver_status": "optimal",
+      "solve_time_s": 0.769,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 1038,
+        "formulator": 3336,
+        "codegen": 3540
+      },
+      "error": null
+    },
+    {
+      "instance_id": "clsp-batch/04x12_05",
+      "problem_type": "CLSP-BATCH (Capacitated Lot Sizing with integer batches and minimum lot sizes)",
+      "category": "multi-item",
+      "complexity_tier": 3,
+      "extensions": [
+        "batching",
+        "minimum-lot-size",
+        "boundary-inventory"
+      ],
+      "known_optimal": 11646.4,
+      "success": true,
+      "objective_value": 11646.4,
+      "solver_status": "optimal",
+      "solve_time_s": 0.931,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 2,
+      "token_usage": {
+        "orchestrator": 911,
+        "formulator": 6669,
+        "codegen": 2771,
+        "debugger": 6725
+      },
+      "error": null
+    },
+    {
+      "instance_id": "clsp-batch/05x12_06",
+      "problem_type": "CLSP-BATCH (Capacitated Lot Sizing with integer batches and minimum lot sizes)",
+      "category": "multi-item",
+      "complexity_tier": 3,
+      "extensions": [
+        "batching",
+        "minimum-lot-size",
+        "boundary-inventory"
+      ],
+      "known_optimal": 15091.4,
+      "success": true,
+      "objective_value": 15091.4,
+      "solver_status": "optimal",
+      "solve_time_s": 1.855,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 2,
+      "token_usage": {
+        "orchestrator": 967,
+        "formulator": 6370,
+        "codegen": 2318,
+        "debugger": 5264
+      },
+      "error": null
+    },
+    {
+      "instance_id": "clspm/03x06x2m_01",
+      "problem_type": "CLSPM (Capacitated Lot Sizing with parallel machines)",
+      "category": "multi-item",
+      "complexity_tier": 3,
+      "extensions": [
+        "parallel-machines",
+        "setup-times"
+      ],
+      "known_optimal": 2678.9,
+      "success": true,
+      "objective_value": 2678.9,
+      "solver_status": "optimal",
+      "solve_time_s": 0.346,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 2,
+      "token_usage": {
+        "orchestrator": 1478,
+        "formulator": 7002,
+        "codegen": 2269,
+        "debugger": 4953
+      },
+      "error": null
+    },
+    {
+      "instance_id": "clspm/04x06x2m_02",
+      "problem_type": "CLSPM (Capacitated Lot Sizing with parallel machines)",
+      "category": "multi-item",
+      "complexity_tier": 3,
+      "extensions": [
+        "parallel-machines",
+        "setup-times"
+      ],
+      "known_optimal": 3185.4,
+      "success": true,
+      "objective_value": 3185.4,
+      "solver_status": "optimal",
+      "solve_time_s": 0.562,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 1228,
+        "formulator": 3319,
+        "codegen": 2699
+      },
+      "error": null
+    },
+    {
+      "instance_id": "clspm/04x08x3m_03",
+      "problem_type": "CLSPM (Capacitated Lot Sizing with parallel machines)",
+      "category": "multi-item",
+      "complexity_tier": 3,
+      "extensions": [
+        "parallel-machines",
+        "setup-times"
+      ],
+      "known_optimal": 4309.78,
+      "success": true,
+      "objective_value": 4309.78,
+      "solver_status": "optimal",
+      "solve_time_s": 0.688,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 1,
+      "token_usage": {
+        "orchestrator": 1039,
+        "formulator": 6853,
+        "codegen": 2617,
+        "debugger": 14002
+      },
+      "error": null
+    },
+    {
+      "instance_id": "clspm/05x08x3m_04",
+      "problem_type": "CLSPM (Capacitated Lot Sizing with parallel machines)",
+      "category": "multi-item",
+      "complexity_tier": 3,
+      "extensions": [
+        "parallel-machines",
+        "setup-times"
+      ],
+      "known_optimal": 5860.0,
+      "success": true,
+      "objective_value": 5860.0,
+      "solver_status": "optimal",
+      "solve_time_s": 1.47,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 1103,
+        "formulator": 6936,
+        "codegen": 2745
+      },
+      "error": null
+    },
+    {
+      "instance_id": "clspm/05x10x3m_05",
+      "problem_type": "CLSPM (Capacitated Lot Sizing with parallel machines)",
+      "category": "multi-item",
+      "complexity_tier": 3,
+      "extensions": [
+        "parallel-machines",
+        "setup-times"
+      ],
+      "known_optimal": 6813.5,
+      "success": true,
+      "objective_value": 6813.5,
+      "solver_status": "optimal",
+      "solve_time_s": 1.463,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 1462,
+        "formulator": 7634,
+        "codegen": 3543
+      },
+      "error": null
+    },
+    {
+      "instance_id": "clspm/06x10x4m_06",
+      "problem_type": "CLSPM (Capacitated Lot Sizing with parallel machines)",
+      "category": "multi-item",
+      "complexity_tier": 3,
+      "extensions": [
+        "parallel-machines",
+        "setup-times"
+      ],
+      "known_optimal": 7463.6,
+      "success": true,
+      "objective_value": 7463.6,
+      "solver_status": "optimal",
+      "solve_time_s": 4.344,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 2,
+      "token_usage": {
+        "orchestrator": 1270,
+        "formulator": 9114,
+        "codegen": 3187,
+        "debugger": 8025
+      },
+      "error": null
+    },
+    {
+      "instance_id": "sdst/03ix04t_01",
+      "problem_type": "SDST (Sequence-Dependent Setup Times/Costs)",
+      "category": "multi-item",
+      "complexity_tier": 3,
+      "extensions": [
+        "sequence-dependent-setups",
+        "backlogging"
+      ],
+      "known_optimal": 2131.01,
+      "success": true,
+      "objective_value": 2131.01,
+      "solver_status": "optimal",
+      "solve_time_s": 0.349,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 823,
+        "formulator": 8354,
+        "codegen": 3805
+      },
+      "error": null
+    },
+    {
+      "instance_id": "sdst/03ix05t_02",
+      "problem_type": "SDST (Sequence-Dependent Setup Times/Costs)",
+      "category": "multi-item",
+      "complexity_tier": 3,
+      "extensions": [
+        "sequence-dependent-setups",
+        "backlogging"
+      ],
+      "known_optimal": 2835.05,
+      "success": true,
+      "objective_value": 2835.05,
+      "solver_status": "optimal",
+      "solve_time_s": 0.389,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 832,
+        "formulator": 7194,
+        "codegen": 2479
+      },
+      "error": null
+    },
+    {
+      "instance_id": "elsp/04i_01",
+      "problem_type": "ELSP (Economic Lot Scheduling Problem, common-cycle)",
+      "category": "multi-item",
+      "complexity_tier": 3,
+      "extensions": [
+        "cyclic-schedule"
+      ],
+      "known_optimal": 209.961856,
+      "success": true,
+      "objective_value": 209.961913,
+      "solver_status": "optimal",
+      "solve_time_s": 0.42,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 873,
+        "formulator": 4068,
+        "codegen": 1783
+      },
+      "error": null
+    },
+    {
+      "instance_id": "elsp/05i_02",
+      "problem_type": "ELSP (Economic Lot Scheduling Problem, common-cycle)",
+      "category": "multi-item",
+      "complexity_tier": 3,
+      "extensions": [
+        "cyclic-schedule"
+      ],
+      "known_optimal": 259.797851,
+      "success": true,
+      "objective_value": 173925913.411395,
+      "solver_status": "optimal",
+      "solve_time_s": 0.737,
+      "optimality_gap_pct": 66946532.8308,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 970,
+        "formulator": 4031,
+        "codegen": 1391
+      },
+      "error": null
+    },
+    {
+      "instance_id": "elsp/06i_03",
+      "problem_type": "ELSP (Economic Lot Scheduling Problem, common-cycle)",
+      "category": "multi-item",
+      "complexity_tier": 3,
+      "extensions": [
+        "cyclic-schedule"
+      ],
+      "known_optimal": 313.647148,
+      "success": false,
+      "objective_value": null,
+      "solver_status": "error",
+      "solve_time_s": 0.221,
+      "optimality_gap_pct": null,
+      "debug_count": 3,
+      "token_usage": {
+        "orchestrator": 991,
+        "formulator": 4482,
+        "codegen": 2036,
+        "debugger": 13646
+      },
+      "error": null
+    },
+    {
+      "instance_id": "mlls/03ix05t_01",
+      "problem_type": "MLLS (Multi-Level Lot Sizing, uncapacitated)",
+      "category": "multi-level",
+      "complexity_tier": 4,
+      "extensions": [
+        "bill-of-materials"
+      ],
+      "known_optimal": 5473.36,
+      "success": true,
+      "objective_value": 5473.36,
+      "solver_status": "optimal",
+      "solve_time_s": 0.335,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 882,
+        "formulator": 6601,
+        "codegen": 3114
+      },
+      "error": null
+    },
+    {
+      "instance_id": "mlls/03ix06t_02",
+      "problem_type": "MLLS (Multi-Level Lot Sizing, uncapacitated)",
+      "category": "multi-level",
+      "complexity_tier": 4,
+      "extensions": [
+        "bill-of-materials"
+      ],
+      "known_optimal": 6547.86,
+      "success": true,
+      "objective_value": 6764.56,
+      "solver_status": "optimal",
+      "solve_time_s": 0.331,
+      "optimality_gap_pct": 3.3095,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 760,
+        "formulator": 3034,
+        "codegen": 2509
+      },
+      "error": null
+    },
+    {
+      "instance_id": "mlls-lt/assembly-4_T6_01",
+      "problem_type": "MLLS-LT (Multi-Level Lot Sizing, assembly structure, with lead times)",
+      "category": "multi-level",
+      "complexity_tier": 4,
+      "extensions": [
+        "bill-of-materials",
+        "lead-times"
+      ],
+      "known_optimal": 1437.2,
+      "success": false,
+      "objective_value": null,
+      "solver_status": "error",
+      "solve_time_s": 0.273,
+      "optimality_gap_pct": null,
+      "debug_count": 3,
+      "token_usage": {
+        "orchestrator": 845,
+        "debugger": 6474
+      },
+      "error": "No formulation available for code generation"
+    },
+    {
+      "instance_id": "mlls-lt/assembly-5_T8_02",
+      "problem_type": "MLLS-LT (Multi-Level Lot Sizing, assembly structure, with lead times)",
+      "category": "multi-level",
+      "complexity_tier": 4,
+      "extensions": [
+        "bill-of-materials",
+        "lead-times"
+      ],
+      "known_optimal": 2038.4,
+      "success": false,
+      "objective_value": null,
+      "solver_status": "error",
+      "solve_time_s": 0.292,
+      "optimality_gap_pct": null,
+      "debug_count": 3,
+      "token_usage": {
+        "orchestrator": 877,
+        "formulator": 14210,
+        "codegen": 4089,
+        "debugger": 14302
+      },
+      "error": null
+    },
+    {
+      "instance_id": "mlls-lt/general-4_T8_03",
+      "problem_type": "MLLS-LT (Multi-Level Lot Sizing, general structure, with lead times)",
+      "category": "multi-level",
+      "complexity_tier": 4,
+      "extensions": [
+        "bill-of-materials",
+        "lead-times"
+      ],
+      "known_optimal": 2429.4,
+      "success": true,
+      "objective_value": 2429.4,
+      "solver_status": "optimal",
+      "solve_time_s": 0.337,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 998,
+        "formulator": 11177,
+        "codegen": 2938
+      },
+      "error": null
+    },
+    {
+      "instance_id": "mlls-lt/general-5_T10_04",
+      "problem_type": "MLLS-LT (Multi-Level Lot Sizing, general structure, with lead times)",
+      "category": "multi-level",
+      "complexity_tier": 4,
+      "extensions": [
+        "bill-of-materials",
+        "lead-times"
+      ],
+      "known_optimal": 2781.2,
+      "success": true,
+      "objective_value": 4973.8,
+      "solver_status": "optimal",
+      "solve_time_s": 0.423,
+      "optimality_gap_pct": 78.8365,
+      "debug_count": 1,
+      "token_usage": {
+        "orchestrator": 1035,
+        "formulator": 8875,
+        "codegen": 4118,
+        "debugger": 6643
+      },
+      "error": null
+    },
+    {
+      "instance_id": "mlls-lt/general-6_T10_05",
+      "problem_type": "MLLS-LT (Multi-Level Lot Sizing, general structure, with lead times)",
+      "category": "multi-level",
+      "complexity_tier": 4,
+      "extensions": [
+        "bill-of-materials",
+        "lead-times"
+      ],
+      "known_optimal": 2420.6,
+      "success": true,
+      "objective_value": 1914.6,
+      "solver_status": "optimal",
+      "solve_time_s": 0.331,
+      "optimality_gap_pct": 20.9039,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 1049,
+        "formulator": 8681,
+        "codegen": 2733
+      },
+      "error": null
+    },
+    {
+      "instance_id": "mlls-lt/general-7_T12_06",
+      "problem_type": "MLLS-LT (Multi-Level Lot Sizing, general structure, with lead times)",
+      "category": "multi-level",
+      "complexity_tier": 4,
+      "extensions": [
+        "bill-of-materials",
+        "lead-times"
+      ],
+      "known_optimal": 3088.5,
+      "success": false,
+      "objective_value": null,
+      "solver_status": "infeasible",
+      "solve_time_s": 0.204,
+      "optimality_gap_pct": null,
+      "debug_count": 3,
+      "token_usage": {
+        "orchestrator": 1129,
+        "formulator": 50443,
+        "codegen": 3010,
+        "debugger": 9105
+      },
+      "error": null
+    },
+    {
+      "instance_id": "multi-echelon/03ix06t_01",
+      "problem_type": "Multi-Echelon Lot Sizing (serial supply chain)",
+      "category": "multi-level",
+      "complexity_tier": 4,
+      "extensions": [
+        "multi-echelon"
+      ],
+      "known_optimal": 3470.53,
+      "success": true,
+      "objective_value": 3470.53,
+      "solver_status": "optimal",
+      "solve_time_s": 0.2,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 1257,
+        "formulator": 6385,
+        "codegen": 2151
+      },
+      "error": null
+    },
+    {
+      "instance_id": "multi-echelon/04ix06t_02",
+      "problem_type": "Multi-Echelon Lot Sizing (serial supply chain)",
+      "category": "multi-level",
+      "complexity_tier": 4,
+      "extensions": [
+        "multi-echelon"
+      ],
+      "known_optimal": 3570.22,
+      "success": true,
+      "objective_value": 3570.22,
+      "solver_status": "optimal",
+      "solve_time_s": 0.202,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 1,
+      "token_usage": {
+        "orchestrator": 771,
+        "formulator": 7255,
+        "codegen": 2248,
+        "debugger": 2854
+      },
+      "error": null
+    },
+    {
+      "instance_id": "mlclsp/03ix05t_01",
+      "problem_type": "MLCLSP (Multi-Level Capacitated Lot Sizing)",
+      "category": "multi-level",
+      "complexity_tier": 4,
+      "extensions": [
+        "bill-of-materials"
+      ],
+      "known_optimal": 2764.276301,
+      "success": true,
+      "objective_value": 2764.276295,
+      "solver_status": "optimal",
+      "solve_time_s": 0.219,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 807,
+        "formulator": 7190,
+        "codegen": 3746
+      },
+      "error": null
+    },
+    {
+      "instance_id": "mlclsp/03ix06t_02",
+      "problem_type": "MLCLSP (Multi-Level Capacitated Lot Sizing)",
+      "category": "multi-level",
+      "complexity_tier": 4,
+      "extensions": [
+        "bill-of-materials"
+      ],
+      "known_optimal": 2405.815931,
+      "success": true,
+      "objective_value": 2405.815943,
+      "solver_status": "optimal",
+      "solve_time_s": 0.362,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 922,
+        "formulator": 5379,
+        "codegen": 3131
+      },
+      "error": null
+    },
+    {
+      "instance_id": "dlsp/02x10_01",
+      "problem_type": "DLSP (Discrete Lot Sizing and Scheduling Problem)",
+      "category": "small-bucket",
+      "complexity_tier": 5,
+      "extensions": [
+        "setup-carryover",
+        "startup-costs"
+      ],
+      "known_optimal": 900.0,
+      "success": true,
+      "objective_value": 900.0,
+      "solver_status": "optimal",
+      "solve_time_s": 0.326,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 1980,
+        "formulator": 10029,
+        "codegen": 3077
+      },
+      "error": null
+    },
+    {
+      "instance_id": "dlsp/03x12_02",
+      "problem_type": "DLSP (Discrete Lot Sizing and Scheduling Problem)",
+      "category": "small-bucket",
+      "complexity_tier": 5,
+      "extensions": [
+        "setup-carryover",
+        "startup-costs"
+      ],
+      "known_optimal": 1330.0,
+      "success": true,
+      "objective_value": 1330.0,
+      "solver_status": "optimal",
+      "solve_time_s": 0.326,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 1766,
+        "formulator": 9086,
+        "codegen": 3615
+      },
+      "error": null
+    },
+    {
+      "instance_id": "dlsp/03x18_03",
+      "problem_type": "DLSP (Discrete Lot Sizing and Scheduling Problem)",
+      "category": "small-bucket",
+      "complexity_tier": 5,
+      "extensions": [
+        "setup-carryover",
+        "startup-costs"
+      ],
+      "known_optimal": 2990.0,
+      "success": true,
+      "objective_value": 2990.0,
+      "solver_status": "optimal",
+      "solve_time_s": 0.312,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 1488,
+        "formulator": 14743,
+        "codegen": 3370
+      },
+      "error": null
+    },
+    {
+      "instance_id": "dlsp/04x20_04",
+      "problem_type": "DLSP (Discrete Lot Sizing and Scheduling Problem)",
+      "category": "small-bucket",
+      "complexity_tier": 5,
+      "extensions": [
+        "setup-carryover",
+        "startup-costs"
+      ],
+      "known_optimal": 3600.0,
+      "success": true,
+      "objective_value": 3600.0,
+      "solver_status": "optimal",
+      "solve_time_s": 0.338,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 2196,
+        "formulator": 7591,
+        "codegen": 4310
+      },
+      "error": null
+    },
+    {
+      "instance_id": "dlsp/04x26_05",
+      "problem_type": "DLSP (Discrete Lot Sizing and Scheduling Problem)",
+      "category": "small-bucket",
+      "complexity_tier": 5,
+      "extensions": [
+        "setup-carryover",
+        "startup-costs"
+      ],
+      "known_optimal": 4090.0,
+      "success": true,
+      "objective_value": 4090.0,
+      "solver_status": "optimal",
+      "solve_time_s": 0.244,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 1,
+      "token_usage": {
+        "orchestrator": 1624,
+        "formulator": 7856,
+        "codegen": 3573,
+        "debugger": 2754
+      },
+      "error": null
+    },
+    {
+      "instance_id": "dlsp/05x30_06",
+      "problem_type": "DLSP (Discrete Lot Sizing and Scheduling Problem)",
+      "category": "small-bucket",
+      "complexity_tier": 5,
+      "extensions": [
+        "setup-carryover",
+        "startup-costs"
+      ],
+      "known_optimal": 5410.0,
+      "success": true,
+      "objective_value": 5410.0,
+      "solver_status": "optimal",
+      "solve_time_s": 0.342,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 2160,
+        "formulator": 21042,
+        "codegen": 3668
+      },
+      "error": null
+    },
+    {
+      "instance_id": "cslp/02x10_01",
+      "problem_type": "CSLP (Continuous Setup Lot Sizing Problem)",
+      "category": "small-bucket",
+      "complexity_tier": 5,
+      "extensions": [
+        "setup-carryover",
+        "startup-costs"
+      ],
+      "known_optimal": 875.0,
+      "success": true,
+      "objective_value": 875.0,
+      "solver_status": "optimal",
+      "solve_time_s": 0.323,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 1,
+      "token_usage": {
+        "orchestrator": 1042,
+        "formulator": 31041,
+        "codegen": 3792,
+        "debugger": 2740
+      },
+      "error": null
+    },
+    {
+      "instance_id": "cslp/03x12_02",
+      "problem_type": "CSLP (Continuous Setup Lot Sizing Problem)",
+      "category": "small-bucket",
+      "complexity_tier": 5,
+      "extensions": [
+        "setup-carryover",
+        "startup-costs"
+      ],
+      "known_optimal": 1398.5,
+      "success": false,
+      "objective_value": null,
+      "solver_status": "error",
+      "solve_time_s": 0.293,
+      "optimality_gap_pct": null,
+      "debug_count": 3,
+      "token_usage": {
+        "orchestrator": 1289,
+        "debugger": 3844
+      },
+      "error": "No formulation available for code generation"
+    },
+    {
+      "instance_id": "cslp/03x18_03",
+      "problem_type": "CSLP (Continuous Setup Lot Sizing Problem)",
+      "category": "small-bucket",
+      "complexity_tier": 5,
+      "extensions": [
+        "setup-carryover",
+        "startup-costs"
+      ],
+      "known_optimal": 2085.6,
+      "success": true,
+      "objective_value": 2085.6,
+      "solver_status": "optimal",
+      "solve_time_s": 0.326,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 860,
+        "formulator": 11506,
+        "codegen": 3421
+      },
+      "error": null
+    },
+    {
+      "instance_id": "cslp/04x20_04",
+      "problem_type": "CSLP (Continuous Setup Lot Sizing Problem)",
+      "category": "small-bucket",
+      "complexity_tier": 5,
+      "extensions": [
+        "setup-carryover",
+        "startup-costs"
+      ],
+      "known_optimal": 1919.4,
+      "success": true,
+      "objective_value": 1919.4,
+      "solver_status": "optimal",
+      "solve_time_s": 0.35,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 1557,
+        "formulator": 9328,
+        "codegen": 3482
+      },
+      "error": null
+    },
+    {
+      "instance_id": "cslp/04x26_05",
+      "problem_type": "CSLP (Continuous Setup Lot Sizing Problem)",
+      "category": "small-bucket",
+      "complexity_tier": 5,
+      "extensions": [
+        "setup-carryover",
+        "startup-costs"
+      ],
+      "known_optimal": 3014.3,
+      "success": true,
+      "objective_value": 3014.3,
+      "solver_status": "optimal",
+      "solve_time_s": 0.44,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 1,
+      "token_usage": {
+        "orchestrator": 1469,
+        "formulator": 15260,
+        "codegen": 3963,
+        "debugger": 3489
+      },
+      "error": null
+    },
+    {
+      "instance_id": "cslp/05x30_06",
+      "problem_type": "CSLP (Continuous Setup Lot Sizing Problem)",
+      "category": "small-bucket",
+      "complexity_tier": 5,
+      "extensions": [
+        "setup-carryover",
+        "startup-costs"
+      ],
+      "known_optimal": 3866.2,
+      "success": true,
+      "objective_value": 3866.2,
+      "solver_status": "optimal",
+      "solve_time_s": 1.691,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 1712,
+        "formulator": 8178,
+        "codegen": 3968
+      },
+      "error": null
+    },
+    {
+      "instance_id": "plsp/02x10_01",
+      "problem_type": "PLSP (Proportional Lot Sizing and Scheduling Problem)",
+      "category": "small-bucket",
+      "complexity_tier": 5,
+      "extensions": [
+        "setup-carryover",
+        "startup-costs",
+        "setup-times"
+      ],
+      "known_optimal": 580.0,
+      "success": true,
+      "objective_value": 380.0,
+      "solver_status": "optimal",
+      "solve_time_s": 0.342,
+      "optimality_gap_pct": 34.4828,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 1358,
+        "formulator": 56874,
+        "codegen": 2792
+      },
+      "error": null
+    },
+    {
+      "instance_id": "plsp/03x12_02",
+      "problem_type": "PLSP (Proportional Lot Sizing and Scheduling Problem)",
+      "category": "small-bucket",
+      "complexity_tier": 5,
+      "extensions": [
+        "setup-carryover",
+        "startup-costs",
+        "setup-times"
+      ],
+      "known_optimal": 930.5,
+      "success": true,
+      "objective_value": 930.5,
+      "solver_status": "optimal",
+      "solve_time_s": 0.348,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 2556,
+        "formulator": 14634,
+        "codegen": 2889
+      },
+      "error": null
+    },
+    {
+      "instance_id": "plsp/03x18_03",
+      "problem_type": "PLSP (Proportional Lot Sizing and Scheduling Problem)",
+      "category": "small-bucket",
+      "complexity_tier": 5,
+      "extensions": [
+        "setup-carryover",
+        "startup-costs",
+        "setup-times"
+      ],
+      "known_optimal": 1522.0,
+      "success": true,
+      "objective_value": 1522.0,
+      "solver_status": "optimal",
+      "solve_time_s": 0.929,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 1805,
+        "formulator": 63783,
+        "codegen": 5313
+      },
+      "error": null
+    },
+    {
+      "instance_id": "plsp/04x20_04",
+      "problem_type": "PLSP (Proportional Lot Sizing and Scheduling Problem)",
+      "category": "small-bucket",
+      "complexity_tier": 5,
+      "extensions": [
+        "setup-carryover",
+        "startup-costs",
+        "setup-times"
+      ],
+      "known_optimal": 1805.1,
+      "success": true,
+      "objective_value": 1805.1,
+      "solver_status": "optimal",
+      "solve_time_s": 0.885,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 1,
+      "token_usage": {
+        "orchestrator": 1031,
+        "formulator": 7483,
+        "codegen": 3521,
+        "debugger": 8077
+      },
+      "error": null
+    },
+    {
+      "instance_id": "plsp/04x26_05",
+      "problem_type": "PLSP (Proportional Lot Sizing and Scheduling Problem)",
+      "category": "small-bucket",
+      "complexity_tier": 5,
+      "extensions": [
+        "setup-carryover",
+        "startup-costs",
+        "setup-times"
+      ],
+      "known_optimal": 1883.0,
+      "success": true,
+      "objective_value": 1883.0,
+      "solver_status": "optimal",
+      "solve_time_s": 1.038,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 1105,
+        "formulator": 14802,
+        "codegen": 4562
+      },
+      "error": null
+    },
+    {
+      "instance_id": "plsp/05x30_06",
+      "problem_type": "PLSP (Proportional Lot Sizing and Scheduling Problem)",
+      "category": "small-bucket",
+      "complexity_tier": 5,
+      "extensions": [
+        "setup-carryover",
+        "startup-costs",
+        "setup-times"
+      ],
+      "known_optimal": 2571.9,
+      "success": true,
+      "objective_value": 2571.9,
+      "solver_status": "optimal",
+      "solve_time_s": 3.442,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 1967,
+        "formulator": 10191,
+        "codegen": 4781
+      },
+      "error": null
+    },
+    {
+      "instance_id": "glsp/02x04x2_01",
+      "problem_type": "GLSP (General Lot Sizing and Scheduling Problem)",
+      "category": "small-bucket",
+      "complexity_tier": 5,
+      "extensions": [
+        "setup-carryover",
+        "sequence-dependent-setups",
+        "minimum-lot-size"
+      ],
+      "known_optimal": 185.0,
+      "success": false,
+      "objective_value": null,
+      "solver_status": "error",
+      "solve_time_s": 0.283,
+      "optimality_gap_pct": null,
+      "debug_count": 3,
+      "token_usage": {
+        "orchestrator": 1842,
+        "debugger": 2598
+      },
+      "error": "No formulation available for code generation"
+    },
+    {
+      "instance_id": "glsp/03x04x2_02",
+      "problem_type": "GLSP (General Lot Sizing and Scheduling Problem)",
+      "category": "small-bucket",
+      "complexity_tier": 5,
+      "extensions": [
+        "setup-carryover",
+        "sequence-dependent-setups",
+        "minimum-lot-size"
+      ],
+      "known_optimal": 351.0,
+      "success": true,
+      "objective_value": 351.0,
+      "solver_status": "optimal",
+      "solve_time_s": 0.377,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 870,
+        "formulator": 13349,
+        "codegen": 6017
+      },
+      "error": null
+    },
+    {
+      "instance_id": "glsp/03x05x3_03",
+      "problem_type": "GLSP (General Lot Sizing and Scheduling Problem)",
+      "category": "small-bucket",
+      "complexity_tier": 5,
+      "extensions": [
+        "setup-carryover",
+        "sequence-dependent-setups",
+        "minimum-lot-size"
+      ],
+      "known_optimal": 427.6,
+      "success": true,
+      "objective_value": 427.6,
+      "solver_status": "optimal",
+      "solve_time_s": 0.791,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 881,
+        "formulator": 15065,
+        "codegen": 4149
+      },
+      "error": null
+    },
+    {
+      "instance_id": "glsp/04x05x2_04",
+      "problem_type": "GLSP (General Lot Sizing and Scheduling Problem)",
+      "category": "small-bucket",
+      "complexity_tier": 5,
+      "extensions": [
+        "setup-carryover",
+        "sequence-dependent-setups",
+        "minimum-lot-size"
+      ],
+      "known_optimal": 430.8,
+      "success": true,
+      "objective_value": 430.8,
+      "solver_status": "optimal",
+      "solve_time_s": 0.386,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 2,
+      "token_usage": {
+        "orchestrator": 1762,
+        "formulator": 22130,
+        "codegen": 3293,
+        "debugger": 8882
+      },
+      "error": null
+    },
+    {
+      "instance_id": "glsp/04x06x3_05",
+      "problem_type": "GLSP (General Lot Sizing and Scheduling Problem)",
+      "category": "small-bucket",
+      "complexity_tier": 5,
+      "extensions": [
+        "setup-carryover",
+        "sequence-dependent-setups",
+        "minimum-lot-size"
+      ],
+      "known_optimal": 683.4,
+      "success": false,
+      "objective_value": null,
+      "solver_status": "error",
+      "solve_time_s": 0.201,
+      "optimality_gap_pct": null,
+      "debug_count": 3,
+      "token_usage": {
+        "orchestrator": 942,
+        "debugger": 8908
+      },
+      "error": "No formulation available for code generation"
+    },
+    {
+      "instance_id": "glsp/05x06x3_06",
+      "problem_type": "GLSP (General Lot Sizing and Scheduling Problem)",
+      "category": "small-bucket",
+      "complexity_tier": 5,
+      "extensions": [
+        "setup-carryover",
+        "sequence-dependent-setups",
+        "minimum-lot-size"
+      ],
+      "known_optimal": 779.9,
+      "success": true,
+      "objective_value": 779.9,
+      "solver_status": "optimal",
+      "solve_time_s": 16.773,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 1502,
+        "formulator": 44981,
+        "codegen": 6724
+      },
+      "error": null
+    },
+    {
+      "instance_id": "stoch-2stage/01ix06t_01",
+      "problem_type": "Stochastic Lot Sizing (two-stage scenario)",
+      "category": "stochastic",
+      "complexity_tier": 6,
+      "extensions": [
+        "stochastic-demand"
+      ],
+      "known_optimal": 1785.871889,
+      "success": true,
+      "objective_value": 1785.871889,
+      "solver_status": "optimal",
+      "solve_time_s": 0.302,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 837,
+        "formulator": 5039,
+        "codegen": 2343
+      },
+      "error": null
+    },
+    {
+      "instance_id": "stoch-2stage/01ix07t_02",
+      "problem_type": "Stochastic Lot Sizing (two-stage scenario)",
+      "category": "stochastic",
+      "complexity_tier": 6,
+      "extensions": [
+        "stochastic-demand"
+      ],
+      "known_optimal": 1620.8275,
+      "success": true,
+      "objective_value": 1620.8275,
+      "solver_status": "optimal",
+      "solve_time_s": 0.303,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 1029,
+        "formulator": 5999,
+        "codegen": 2748
+      },
+      "error": null
+    },
+    {
+      "instance_id": "msls/T3_b2_01",
+      "problem_type": "MSLS (Multi-Stage Stochastic Lot Sizing, scenario tree)",
+      "category": "stochastic",
+      "complexity_tier": 6,
+      "extensions": [
+        "stochastic-demand",
+        "backlogging"
+      ],
+      "known_optimal": 1025.02,
+      "success": true,
+      "objective_value": 1025.02,
+      "solver_status": "optimal",
+      "solve_time_s": 0.312,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 1,
+      "token_usage": {
+        "orchestrator": 906,
+        "formulator": 7276,
+        "codegen": 2991,
+        "debugger": 2486
+      },
+      "error": null
+    },
+    {
+      "instance_id": "msls/T3_b3_03",
+      "problem_type": "MSLS (Multi-Stage Stochastic Lot Sizing, scenario tree)",
+      "category": "stochastic",
+      "complexity_tier": 6,
+      "extensions": [
+        "stochastic-demand",
+        "backlogging"
+      ],
+      "known_optimal": 1237.479343,
+      "success": true,
+      "objective_value": 1237.479343,
+      "solver_status": "optimal",
+      "solve_time_s": 0.298,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 1038,
+        "formulator": 9652,
+        "codegen": 2333
+      },
+      "error": null
+    },
+    {
+      "instance_id": "msls/T4_b2_02",
+      "problem_type": "MSLS (Multi-Stage Stochastic Lot Sizing, scenario tree)",
+      "category": "stochastic",
+      "complexity_tier": 6,
+      "extensions": [
+        "stochastic-demand",
+        "backlogging"
+      ],
+      "known_optimal": 1567.465,
+      "success": true,
+      "objective_value": 1567.465,
+      "solver_status": "optimal",
+      "solve_time_s": 0.337,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 1066,
+        "formulator": 20265,
+        "codegen": 2089
+      },
+      "error": null
+    },
+    {
+      "instance_id": "msls/T4_b3_05",
+      "problem_type": "MSLS (Multi-Stage Stochastic Lot Sizing, scenario tree)",
+      "category": "stochastic",
+      "complexity_tier": 6,
+      "extensions": [
+        "stochastic-demand",
+        "backlogging"
+      ],
+      "known_optimal": 1524.562978,
+      "success": true,
+      "objective_value": 1524.562955,
+      "solver_status": "optimal",
+      "solve_time_s": 0.426,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 1850,
+        "formulator": 16335,
+        "codegen": 4434
+      },
+      "error": null
+    },
+    {
+      "instance_id": "msls/T5_b2_04",
+      "problem_type": "MSLS (Multi-Stage Stochastic Lot Sizing, scenario tree)",
+      "category": "stochastic",
+      "complexity_tier": 6,
+      "extensions": [
+        "stochastic-demand",
+        "backlogging"
+      ],
+      "known_optimal": 1510.82,
+      "success": true,
+      "objective_value": 1510.82,
+      "solver_status": "optimal",
+      "solve_time_s": 0.35,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 1386,
+        "formulator": 16182,
+        "codegen": 4270
+      },
+      "error": null
+    },
+    {
+      "instance_id": "msls/T6_b2_06",
+      "problem_type": "MSLS (Multi-Stage Stochastic Lot Sizing, scenario tree)",
+      "category": "stochastic",
+      "complexity_tier": 6,
+      "extensions": [
+        "stochastic-demand",
+        "backlogging"
+      ],
+      "known_optimal": 1798.6175,
+      "success": true,
+      "objective_value": 1798.6175,
+      "solver_status": "optimal",
+      "solve_time_s": 0.758,
+      "optimality_gap_pct": 0.0,
+      "debug_count": 0,
+      "token_usage": {
+        "orchestrator": 2026,
+        "formulator": 13911,
+        "codegen": 3769
+      },
+      "error": null
+    }
+  ]
+}

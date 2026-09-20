@@ -1,0 +1,64 @@
+{
+  "problem_index": 28,
+  "instance_id": "lsp-ib/04x10_ss_05",
+  "problem_type": "CLSP-IB-SS (Capacitated Lot Sizing with non-zero boundary inventory and safety stock)",
+  "category": "multi-item",
+  "complexity_tier": 3,
+  "extensions": [
+    "boundary-inventory",
+    "safety-stock",
+    "setup-times"
+  ],
+  "known_optimal": 10779.8,
+  "question_preview": "A plant produces 4 products on one shared line over 10 months (Month 1 to Month 10). All demand must be met in the month it occurs; late delivery is not allowed.\n\nThe plant does not start the horizon empty. Opening stock already held when Month 1 begins, for Products 1 to 4 respectively: 84, 85, 67,",
+  "results": {
+    "agent": {
+      "solver": "agent",
+      "instance_id": "lsp-ib/04x10_ss_05",
+      "problem_type": "CLSP-IB-SS (Capacitated Lot Sizing with non-zero boundary inventory and safety stock)",
+      "category": "multi-item",
+      "complexity_tier": 3,
+      "extensions": [
+        "boundary-inventory",
+        "safety-stock",
+        "setup-times"
+      ],
+      "known_optimal": 10779.8,
+      "success": true,
+      "objective_value": 10779.8,
+      "optimality_gap_pct": 0.0,
+      "solve_time_s": 0.361,
+      "total_time_s": 94.936,
+      "input_tokens": 8100,
+      "output_tokens": 2701,
+      "n_llm_calls": 3,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.001323,
+      "error": null
+    },
+    "llm": {
+      "solver": "llm",
+      "instance_id": "lsp-ib/04x10_ss_05",
+      "problem_type": "CLSP-IB-SS (Capacitated Lot Sizing with non-zero boundary inventory and safety stock)",
+      "category": "multi-item",
+      "complexity_tier": 3,
+      "extensions": [
+        "boundary-inventory",
+        "safety-stock",
+        "setup-times"
+      ],
+      "known_optimal": 10779.8,
+      "success": true,
+      "objective_value": 10779.8,
+      "optimality_gap_pct": 0.0,
+      "solve_time_s": 0.327,
+      "total_time_s": 43.573,
+      "input_tokens": 982,
+      "output_tokens": 1891,
+      "n_llm_calls": 1,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.000467,
+      "error": null
+    }
+  }
+}

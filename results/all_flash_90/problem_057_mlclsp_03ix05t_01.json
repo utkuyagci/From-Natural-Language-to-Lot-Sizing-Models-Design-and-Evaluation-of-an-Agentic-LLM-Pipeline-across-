@@ -1,0 +1,58 @@
+{
+  "problem_index": 57,
+  "instance_id": "mlclsp/03ix05t_01",
+  "problem_type": "MLCLSP (Multi-Level Capacitated Lot Sizing)",
+  "category": "multi-level",
+  "complexity_tier": 4,
+  "extensions": [
+    "bill-of-materials"
+  ],
+  "known_optimal": 2764.276301,
+  "question_preview": "You plan production across a 3-level bill-of-materials (BOM) over 5 periods (Period 0 to Period 4) where all items share a single capacitated resource in every period. The items form a serial structure: Item 0 is the finished product with external demand and each item is built from the next item dow",
+  "results": {
+    "agent": {
+      "solver": "agent",
+      "instance_id": "mlclsp/03ix05t_01",
+      "problem_type": "MLCLSP (Multi-Level Capacitated Lot Sizing)",
+      "category": "multi-level",
+      "complexity_tier": 4,
+      "extensions": [
+        "bill-of-materials"
+      ],
+      "known_optimal": 2764.276301,
+      "success": true,
+      "objective_value": 2764.276295,
+      "optimality_gap_pct": 0.0,
+      "solve_time_s": 0.313,
+      "total_time_s": 77.006,
+      "input_tokens": 5384,
+      "output_tokens": 1796,
+      "n_llm_calls": 3,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.00088,
+      "error": null
+    },
+    "llm": {
+      "solver": "llm",
+      "instance_id": "mlclsp/03ix05t_01",
+      "problem_type": "MLCLSP (Multi-Level Capacitated Lot Sizing)",
+      "category": "multi-level",
+      "complexity_tier": 4,
+      "extensions": [
+        "bill-of-materials"
+      ],
+      "known_optimal": 2764.276301,
+      "success": true,
+      "objective_value": 2764.276295,
+      "optimality_gap_pct": 0.0,
+      "solve_time_s": 0.318,
+      "total_time_s": 38.941,
+      "input_tokens": 852,
+      "output_tokens": 2915,
+      "n_llm_calls": 1,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.000655,
+      "error": null
+    }
+  }
+}

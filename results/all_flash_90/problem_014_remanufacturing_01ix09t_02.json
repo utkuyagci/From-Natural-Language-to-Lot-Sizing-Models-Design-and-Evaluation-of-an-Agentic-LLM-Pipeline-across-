@@ -1,0 +1,58 @@
+{
+  "problem_index": 14,
+  "instance_id": "remanufacturing/01ix09t_02",
+  "problem_type": "Lot Sizing with Remanufacturing (returns/recovery)",
+  "category": "single-item-uncapacitated",
+  "complexity_tier": 1,
+  "extensions": [
+    "remanufacturing"
+  ],
+  "known_optimal": 3394.74,
+  "question_preview": "Plan a hybrid manufacturing/remanufacturing system for a single product over 9 periods (Period 0 to Period 8). Demand in each period can be met by manufacturing brand-new units or by remanufacturing returned used units (cores). Returned cores arrive every period, are stored in a returns inventory un",
+  "results": {
+    "agent": {
+      "solver": "agent",
+      "instance_id": "remanufacturing/01ix09t_02",
+      "problem_type": "Lot Sizing with Remanufacturing (returns/recovery)",
+      "category": "single-item-uncapacitated",
+      "complexity_tier": 1,
+      "extensions": [
+        "remanufacturing"
+      ],
+      "known_optimal": 3394.74,
+      "success": true,
+      "objective_value": 3394.74,
+      "optimality_gap_pct": 0.0,
+      "solve_time_s": 0.411,
+      "total_time_s": 40.811,
+      "input_tokens": 4782,
+      "output_tokens": 1596,
+      "n_llm_calls": 3,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.000781,
+      "error": null
+    },
+    "llm": {
+      "solver": "llm",
+      "instance_id": "remanufacturing/01ix09t_02",
+      "problem_type": "Lot Sizing with Remanufacturing (returns/recovery)",
+      "category": "single-item-uncapacitated",
+      "complexity_tier": 1,
+      "extensions": [
+        "remanufacturing"
+      ],
+      "known_optimal": 3394.74,
+      "success": true,
+      "objective_value": 3394.74,
+      "optimality_gap_pct": 0.0,
+      "solve_time_s": 0.422,
+      "total_time_s": 82.995,
+      "input_tokens": 947,
+      "output_tokens": 15073,
+      "n_llm_calls": 1,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.003047,
+      "error": null
+    }
+  }
+}

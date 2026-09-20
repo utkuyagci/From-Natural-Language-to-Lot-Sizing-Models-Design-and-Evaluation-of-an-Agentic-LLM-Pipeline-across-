@@ -1,0 +1,64 @@
+{
+  "problem_index": 82,
+  "instance_id": "glsp/05x06x3_06",
+  "problem_type": "GLSP (General Lot Sizing and Scheduling Problem)",
+  "category": "small-bucket",
+  "complexity_tier": 5,
+  "extensions": [
+    "setup-carryover",
+    "sequence-dependent-setups",
+    "minimum-lot-size"
+  ],
+  "known_optimal": 779.9,
+  "question_preview": "A single machine makes 5 products over 6 weeks (Week 1 to Week 6). Each week is divided into 3 production slots, giving 18 slots in sequence over the horizon; slots 1 to 3 belong to Week 1, the next 3 to Week 2, and so on. In each slot the machine is set up for exactly one product and can make only ",
+  "results": {
+    "agent": {
+      "solver": "agent",
+      "instance_id": "glsp/05x06x3_06",
+      "problem_type": "GLSP (General Lot Sizing and Scheduling Problem)",
+      "category": "small-bucket",
+      "complexity_tier": 5,
+      "extensions": [
+        "setup-carryover",
+        "sequence-dependent-setups",
+        "minimum-lot-size"
+      ],
+      "known_optimal": 779.9,
+      "success": true,
+      "objective_value": 779.9,
+      "optimality_gap_pct": 0.0,
+      "solve_time_s": 10.465,
+      "total_time_s": 361.27,
+      "input_tokens": 15363,
+      "output_tokens": 5122,
+      "n_llm_calls": 3,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.002509,
+      "error": null
+    },
+    "llm": {
+      "solver": "llm",
+      "instance_id": "glsp/05x06x3_06",
+      "problem_type": "GLSP (General Lot Sizing and Scheduling Problem)",
+      "category": "small-bucket",
+      "complexity_tier": 5,
+      "extensions": [
+        "setup-carryover",
+        "sequence-dependent-setups",
+        "minimum-lot-size"
+      ],
+      "known_optimal": 779.9,
+      "success": false,
+      "objective_value": null,
+      "optimality_gap_pct": null,
+      "solve_time_s": 0.253,
+      "total_time_s": 74.67,
+      "input_tokens": 1048,
+      "output_tokens": 4684,
+      "n_llm_calls": 1,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.001021,
+      "error": "error"
+    }
+  }
+}

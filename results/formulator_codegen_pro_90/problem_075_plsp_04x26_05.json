@@ -1,0 +1,64 @@
+{
+  "problem_index": 75,
+  "instance_id": "plsp/04x26_05",
+  "problem_type": "PLSP (Proportional Lot Sizing and Scheduling Problem)",
+  "category": "small-bucket",
+  "complexity_tier": 5,
+  "extensions": [
+    "setup-carryover",
+    "startup-costs",
+    "setup-times"
+  ],
+  "known_optimal": 1883.0,
+  "question_preview": "A single machine makes 4 products over 26 shifts (Shift 1 to Shift 26). At every moment the machine stands configured for exactly one product, and the configuration it is left in at the end of a shift is what it starts the next shift with. Because a changeover can be performed part-way through a shi",
+  "results": {
+    "agent": {
+      "solver": "agent",
+      "instance_id": "plsp/04x26_05",
+      "problem_type": "PLSP (Proportional Lot Sizing and Scheduling Problem)",
+      "category": "small-bucket",
+      "complexity_tier": 5,
+      "extensions": [
+        "setup-carryover",
+        "startup-costs",
+        "setup-times"
+      ],
+      "known_optimal": 1883.0,
+      "success": true,
+      "objective_value": 1883.0,
+      "optimality_gap_pct": 0.0,
+      "solve_time_s": 1.434,
+      "total_time_s": 204.133,
+      "input_tokens": 20802,
+      "output_tokens": 6936,
+      "n_llm_calls": 3,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.003398,
+      "error": null
+    },
+    "llm": {
+      "solver": "llm",
+      "instance_id": "plsp/04x26_05",
+      "problem_type": "PLSP (Proportional Lot Sizing and Scheduling Problem)",
+      "category": "small-bucket",
+      "complexity_tier": 5,
+      "extensions": [
+        "setup-carryover",
+        "startup-costs",
+        "setup-times"
+      ],
+      "known_optimal": 1883.0,
+      "success": false,
+      "objective_value": null,
+      "optimality_gap_pct": null,
+      "solve_time_s": 0.352,
+      "total_time_s": 88.563,
+      "input_tokens": 1150,
+      "output_tokens": 9355,
+      "n_llm_calls": 1,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.001946,
+      "error": "error"
+    }
+  }
+}

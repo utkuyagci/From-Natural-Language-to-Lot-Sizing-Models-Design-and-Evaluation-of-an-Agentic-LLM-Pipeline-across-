@@ -1,0 +1,58 @@
+{
+  "problem_index": 83,
+  "instance_id": "stoch-2stage/01ix06t_01",
+  "problem_type": "Stochastic Lot Sizing (two-stage scenario)",
+  "category": "stochastic",
+  "complexity_tier": 6,
+  "extensions": [
+    "stochastic-demand"
+  ],
+  "known_optimal": 1785.871889,
+  "question_preview": "Plan production of a single product over 6 periods (Period 0 to Period 5) when demand is uncertain and described by 3 equally likely scenarios. The setup decisions must be made here-and-now (before demand is observed and identical across scenarios), while the production quantities, inventory and bac",
+  "results": {
+    "agent": {
+      "solver": "agent",
+      "instance_id": "stoch-2stage/01ix06t_01",
+      "problem_type": "Stochastic Lot Sizing (two-stage scenario)",
+      "category": "stochastic",
+      "complexity_tier": 6,
+      "extensions": [
+        "stochastic-demand"
+      ],
+      "known_optimal": 1785.871889,
+      "success": true,
+      "objective_value": 1952.618834,
+      "optimality_gap_pct": 9.337,
+      "solve_time_s": 0.369,
+      "total_time_s": 39.957,
+      "input_tokens": 5167,
+      "output_tokens": 1724,
+      "n_llm_calls": 3,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.000844,
+      "error": null
+    },
+    "llm": {
+      "solver": "llm",
+      "instance_id": "stoch-2stage/01ix06t_01",
+      "problem_type": "Stochastic Lot Sizing (two-stage scenario)",
+      "category": "stochastic",
+      "complexity_tier": 6,
+      "extensions": [
+        "stochastic-demand"
+      ],
+      "known_optimal": 1785.871889,
+      "success": true,
+      "objective_value": 1785.873333,
+      "optimality_gap_pct": 0.0001,
+      "solve_time_s": 0.293,
+      "total_time_s": 57.871,
+      "input_tokens": 883,
+      "output_tokens": 1721,
+      "n_llm_calls": 1,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.000424,
+      "error": null
+    }
+  }
+}

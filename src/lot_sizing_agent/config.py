@@ -54,7 +54,7 @@ class Settings(BaseSettings):
     SOLVER_TIMEOUT_S: int = 60
     MIP_REL_GAP: float = 1e-6
 
-    DATASET_PATH: str = "data/lot_sizing_variants.json"
+    DATASET_PATH: str = "data/lot_sizing_benchmark.json"
     REAL_DATASET_PATH: str = "data/real_lot_sizing_problems.json"
 
     model_config = {"env_file": ".env", "env_file_encoding": "utf-8"}

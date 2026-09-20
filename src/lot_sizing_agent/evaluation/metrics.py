@@ -37,7 +37,8 @@ def category_breakdown(results: list[dict]) -> dict[str, dict]:
         by_category.setdefault(cat, []).append(r)
 
     breakdown = {}
-    for cat, items in by_category.items():
+    for cat in _ordered_categories(results):
+        items = by_category[cat]
         success_count = sum(1 for r in items if r.get("success", False))
         gaps = [r["optimality_gap_pct"] for r in items if r.get("optimality_gap_pct") is not None]
         breakdown[cat] = {
@@ -81,23 +82,57 @@ def debug_iteration_stats(results: list[dict]) -> dict:
     }
 
 
+# Complexity tiers are assigned in the dataset itself (see
+# scripts/build_benchmark.py); this map is only a fallback for results produced
+# before the tier was recorded.
 _COMPLEXITY_TIER: dict[str, int] = {
-    "single-item": 1,   # further split by difficulty below
+    "single-item-uncapacitated": 1,
+    "single-item-capacitated": 2,
     "multi-item": 3,
     "multi-level": 4,
-    "extension": 5,
+    "small-bucket": 5,
+    "stochastic": 6,
 }
-
-_POLYNOMIAL_TYPES = {"ULS", "ULS-B", "ULS-LS"}
 
 
 def _tier(result: dict) -> int:
-    cat = result.get("category", "")
-    if cat == "single-item":
-        pt = result.get("problem_type", "")
-        # Tier 1 = polynomial single-item, Tier 2 = NP-hard single-item
-        return 1 if any(pt.startswith(p) for p in _POLYNOMIAL_TYPES) else 2
-    return _COMPLEXITY_TIER.get(cat, 0)
+    tier = result.get("complexity_tier")
+    if tier:
+        return tier
+    return _COMPLEXITY_TIER.get(result.get("category", ""), 0)
+
+
+def _ordered_categories(results: list[dict]) -> list[str]:
+    """Distinct categories, ordered by complexity tier."""
+    seen: dict[str, int] = {}
+    for r in results:
+        cat = r.get("category", "unknown")
+        seen.setdefault(cat, _tier(r))
+    return [c for c, _ in sorted(seen.items(), key=lambda kv: (kv[1], kv[0]))]
+
+
+def extension_breakdown(results: list[dict]) -> dict[str, dict]:
+    """
+    Success rate and mean gap per modelling feature.
+
+    Cuts across complexity tiers: a problem carrying two extensions counts
+    towards both, and a problem carrying none is excluded.
+    """
+    by_ext: dict[str, list[dict]] = {}
+    for r in results:
+        for ext in r.get("extensions") or []:
+            by_ext.setdefault(ext, []).append(r)
+
+    breakdown = {}
+    for ext, items in by_ext.items():
+        success_count = sum(1 for r in items if r.get("success", False))
+        gaps = [r["optimality_gap_pct"] for r in items if r.get("optimality_gap_pct") is not None]
+        breakdown[ext] = {
+            "n": len(items),
+            "success_rate": success_count / len(items),
+            "mean_gap_pct": sum(gaps) / len(gaps) if gaps else None,
+        }
+    return breakdown
 
 
 def complexity_ceiling(results: list[dict], min_pass_rate: float = 0.5) -> int:
@@ -179,22 +214,43 @@ def comparison_table(all_results: dict[str, list[dict]]) -> str:
     for label, values in rows_data:
         lines.append(_row(label, values))
 
-    # Per-category breakdown
+    def _pass_rows(label: str, buckets: list[tuple[str, dict[str, list[dict]]]], width: int) -> None:
+        lines.append("  " + f"{label:<{width}}" + "".join(s.rjust(col_w) for s in solvers))
+        lines.append("  " + "-" * (width + col_w * len(solvers)))
+        for key, per_solver in buckets:
+            row_vals = []
+            for name in solvers:
+                items = per_solver.get(name, [])
+                if not items:
+                    row_vals.append("—")
+                    continue
+                passes = sum(1 for r in items if r.get("success"))
+                row_vals.append(f"{passes}/{len(items)} ({100*passes//len(items)}%)")
+            lines.append("  " + f"{key:<{width}}" + "".join(v.rjust(col_w) for v in row_vals))
+
+    # Per-category breakdown — ordered by complexity tier (uncapacitated first)
+    flat = [r for name in solvers for r in all_results[name]]
     lines.append("")
-    lines.append("  By Category:")
-    all_cats = sorted({r.get("category","?") for n in solvers for r in all_results[n]})
-    lines.append("  " + f"{'Category':<16}" + "".join(s.rjust(col_w) for s in solvers))
-    lines.append("  " + "-" * (16 + col_w * len(solvers)))
-    for cat in all_cats:
-        row_vals = []
-        for name in solvers:
-            items = [r for r in all_results[name] if r.get("category") == cat]
-            if not items:
-                row_vals.append("—")
-                continue
-            passes = sum(1 for r in items if r.get("success"))
-            row_vals.append(f"{passes}/{len(items)} ({100*passes//len(items)}%)")
-        lines.append("  " + f"{cat:<16}" + "".join(v.rjust(col_w) for v in row_vals))
+    lines.append("  By Category (complexity axis):")
+    cat_buckets = [
+        (cat, {name: [r for r in all_results[name] if r.get("category") == cat]
+               for name in solvers})
+        for cat in _ordered_categories(flat)
+    ]
+    _pass_rows("Category", cat_buckets, 26)
+
+    # Per-extension breakdown — cuts across tiers, so a feature that the solver
+    # consistently mishandles shows up here even when its tier passes overall.
+    ext_names = sorted({e for r in flat for e in (r.get("extensions") or [])})
+    if ext_names:
+        lines.append("")
+        lines.append("  By Extension (modelling-feature axis):")
+        ext_buckets = [
+            (ext, {name: [r for r in all_results[name] if ext in (r.get("extensions") or [])]
+                   for name in solvers})
+            for ext in ext_names
+        ]
+        _pass_rows("Extension", ext_buckets, 26)
 
     return "\n".join(lines)
 

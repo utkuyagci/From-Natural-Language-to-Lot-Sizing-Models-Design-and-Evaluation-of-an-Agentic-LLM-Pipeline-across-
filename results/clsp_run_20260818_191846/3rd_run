@@ -1,0 +1,195 @@
+ORCHESTRATOR_MODEL=deepseek/deepseek-v4-pro \
+FORMULATOR_MODEL=deepseek/deepseek-v4-pro \
+CODEGEN_MODEL=deepseek/deepseek-v4-pro \
+DEBUGGER_MODEL=deepseek/deepseek-v4-pro \
+PYTHONPATH=src python -m lot_sizing_agent.cli benchmark --problems synthetic \
+    --dataset data/clspl_nl_60.json
+/Users/utku/Desktop/projects/demo/.venv/lib/python3.14/site-packages/langchain_core/utils/pydantic.py:41: UserWarning: Core Pydantic V1 functionality isn't compatible with Python 3.14 or greater.
+  from pydantic.v1 import BaseModel as BaseModelV1
+=== Running Lot Sizing Benchmark  [synthetic] ===
+
+
+[1/60] CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) — known_optimal=27030.0
+  OK | obj=27030.0 | gap=0.0000% | debug=0
+
+[2/60] CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) — known_optimal=21825.0
+  FAIL | obj=None | gap=N/A | debug=3
+
+[3/60] CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) — known_optimal=32675.0
+  OK | obj=32675.0 | gap=0.0000% | debug=0
+
+[4/60] CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) — known_optimal=28265.0
+  OK | obj=28265.0 | gap=0.0000% | debug=1
+
+[5/60] CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) — known_optimal=30600.0
+  OK | obj=30600.0 | gap=0.0000% | debug=0
+
+[6/60] CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) — known_optimal=35085.0
+  OK | obj=35085.0 | gap=0.0000% | debug=0
+
+[7/60] CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) — known_optimal=47462.25
+  OK | obj=47462.25 | gap=0.0000% | debug=0
+
+[8/60] CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) — known_optimal=45080.25
+  OK | obj=45080.25 | gap=0.0000% | debug=0
+
+[9/60] CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) — known_optimal=43185.5
+  FAIL | obj=None | gap=N/A | debug=3
+
+[10/60] CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) — known_optimal=35423.75
+  OK | obj=35423.75 | gap=0.0000% | debug=0
+
+[11/60] CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) — known_optimal=32912.25
+  OK | obj=32912.25 | gap=0.0000% | debug=0
+
+[12/60] CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) — known_optimal=31766.5
+  OK | obj=31766.5 | gap=0.0000% | debug=0
+
+[13/60] CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) — known_optimal=7283.8
+  OK | obj=7283.8 | gap=0.0000% | debug=0
+
+[14/60] CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) — known_optimal=6968.0
+  FAIL | obj=None | gap=N/A | debug=3
+
+[15/60] CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) — known_optimal=8252.6
+  OK | obj=8252.6 | gap=0.0000% | debug=0
+
+[16/60] CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) — known_optimal=6997.8
+  OK | obj=6997.8 | gap=0.0000% | debug=0
+
+[17/60] CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) — known_optimal=7237.0
+  OK | obj=7237.0 | gap=0.0000% | debug=0
+
+[18/60] CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) — known_optimal=7092.0
+  FAIL | obj=None | gap=N/A | debug=3
+
+[19/60] CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) — known_optimal=17232.0
+  OK | obj=17232.0 | gap=0.0000% | debug=0
+
+[20/60] CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) — known_optimal=15931.0
+  OK | obj=15931.0 | gap=0.0000% | debug=0
+
+[21/60] CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) — known_optimal=14995.8
+  OK | obj=14995.8 | gap=0.0000% | debug=0
+
+[22/60] CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) — known_optimal=19206.3
+  OK | obj=19206.3 | gap=0.0000% | debug=0
+
+[23/60] CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) — known_optimal=15946.4
+  OK | obj=15946.4 | gap=0.0000% | debug=0
+
+[24/60] CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) — known_optimal=16667.3
+  OK | obj=16667.3 | gap=0.0000% | debug=0
+
+[25/60] CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) — known_optimal=26099.9
+  OK | obj=26099.9 | gap=0.0000% | debug=0
+
+[26/60] CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) — known_optimal=25729.3
+  FAIL | obj=None | gap=N/A | debug=0
+
+[27/60] CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) — known_optimal=22779.7
+  OK | obj=22779.7 | gap=0.0000% | debug=0
+
+[28/60] CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) — known_optimal=22635.0
+  OK | obj=22635.0 | gap=0.0000% | debug=0
+
+[29/60] CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) — known_optimal=23927.8
+  OK | obj=23927.8 | gap=0.0000% | debug=0
+
+[30/60] CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) — known_optimal=24718.7
+  OK | obj=24718.7 | gap=0.0000% | debug=1
+
+[31/60] CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) — known_optimal=5552.54
+  OK | obj=5552.54 | gap=0.0000% | debug=0
+
+[32/60] CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) — known_optimal=5151.0
+  OK | obj=5151.0 | gap=0.0000% | debug=0
+
+[33/60] CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) — known_optimal=5963.44
+  OK | obj=5963.44 | gap=0.0000% | debug=2
+
+[34/60] CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) — known_optimal=5409.79
+  OK | obj=5409.79 | gap=0.0000% | debug=0
+
+[35/60] CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) — known_optimal=5597.45
+  OK | obj=5597.45 | gap=0.0000% | debug=0
+
+[36/60] CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) — known_optimal=5139.76
+  OK | obj=5139.76 | gap=0.0000% | debug=0
+
+[37/60] CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) — known_optimal=5550.42
+  OK | obj=5550.42 | gap=0.0000% | debug=1
+
+[38/60] CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) — known_optimal=3990.7
+  OK | obj=3990.7 | gap=0.0000% | debug=0
+
+[39/60] CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) — known_optimal=6246.75
+  OK | obj=6246.75 | gap=0.0000% | debug=0
+
+[40/60] CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) — known_optimal=6567.96
+  FAIL | obj=None | gap=N/A | debug=3
+
+[41/60] CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) — known_optimal=10851.26
+  OK | obj=10851.26 | gap=0.0000% | debug=0
+
+[42/60] CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) — known_optimal=12059.43
+  OK | obj=12059.43 | gap=0.0000% | debug=0
+
+[43/60] CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) — known_optimal=11110.7
+  OK | obj=11110.7 | gap=0.0000% | debug=0
+
+[44/60] CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) — known_optimal=12208.0
+  FAIL | obj=None | gap=N/A | debug=0
+
+[45/60] CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) — known_optimal=10201.88
+  FAIL | obj=None | gap=N/A | debug=0
+
+[46/60] CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) — known_optimal=11647.85
+  OK | obj=11647.85 | gap=0.0000% | debug=0
+
+[47/60] CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) — known_optimal=10453.36
+  OK | obj=10453.36 | gap=0.0000% | debug=0
+
+[48/60] CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) — known_optimal=10650.38
+  OK | obj=10650.38 | gap=0.0000% | debug=0
+
+[49/60] CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) — known_optimal=14068.1
+  OK | obj=14068.1 | gap=0.0000% | debug=0
+
+[50/60] CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) — known_optimal=10386.86
+  FAIL | obj=None | gap=N/A | debug=3
+
+[51/60] CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) — known_optimal=19564.32
+  OK | obj=19564.32 | gap=0.0000% | debug=0
+
+[52/60] CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) — known_optimal=19664.19
+  OK | obj=19664.19 | gap=0.0000% | debug=1
+
+[53/60] CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) — known_optimal=18747.31
+  OK | obj=18747.31 | gap=0.0000% | debug=0
+
+[54/60] CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) — known_optimal=18443.91
+  OK | obj=18443.91 | gap=0.0000% | debug=0
+
+[55/60] CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) — known_optimal=20130.53
+  OK | obj=20130.53 | gap=0.0000% | debug=0
+
+[56/60] CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) — known_optimal=20869.82
+  OK | obj=20869.82 | gap=0.0000% | debug=0
+
+[57/60] CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) — known_optimal=18850.15
+  OK | obj=18850.15 | gap=0.0000% | debug=0
+
+[58/60] CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) — known_optimal=18298.02
+  OK | obj=18298.02 | gap=0.0000% | debug=0
+
+[59/60] CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) — known_optimal=18867.75
+  OK | obj=18867.75 | gap=0.0000% | debug=0
+
+[60/60] CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) — known_optimal=19707.34
+  OK | obj=19707.34 | gap=0.0000% | debug=0
+
+================================================================================
+Problem Type              |   N | Success | Mean Gap% | Mean Tokens | Mean Debug
+--------------------------------------------------------------------------------
+CLSPL (Capacitated Lot Sizing with Linked Lot-Sizes / setup carry-over) |  60 |  51/60  |     0.00% |       18694 |        0.4

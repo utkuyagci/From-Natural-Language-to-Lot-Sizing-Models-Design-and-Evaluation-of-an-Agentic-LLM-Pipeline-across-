@@ -1,0 +1,64 @@
+{
+  "problem_index": 34,
+  "instance_id": "clsp-batch/04x12_05",
+  "problem_type": "CLSP-BATCH (Capacitated Lot Sizing with integer batches and minimum lot sizes)",
+  "category": "multi-item",
+  "complexity_tier": 3,
+  "extensions": [
+    "batching",
+    "minimum-lot-size",
+    "boundary-inventory"
+  ],
+  "known_optimal": 11646.4,
+  "question_preview": "A workshop makes 4 products over 12 weeks (Week 1 to Week 12) on one shared line. The line cannot produce arbitrary quantities. Each product is made in standard containers, and only whole containers can be produced: a container of Products 1 through 4 holds 15, 20, 25, 12 units respectively. Moreove",
+  "results": {
+    "agent": {
+      "solver": "agent",
+      "instance_id": "clsp-batch/04x12_05",
+      "problem_type": "CLSP-BATCH (Capacitated Lot Sizing with integer batches and minimum lot sizes)",
+      "category": "multi-item",
+      "complexity_tier": 3,
+      "extensions": [
+        "batching",
+        "minimum-lot-size",
+        "boundary-inventory"
+      ],
+      "known_optimal": 11646.4,
+      "success": true,
+      "objective_value": 11716.9,
+      "optimality_gap_pct": 0.6053,
+      "solve_time_s": 0.825,
+      "total_time_s": 307.364,
+      "input_tokens": 23257,
+      "output_tokens": 7753,
+      "n_llm_calls": 4,
+      "debug_count": 1,
+      "estimated_cost_usd": 0.003799,
+      "error": null
+    },
+    "llm": {
+      "solver": "llm",
+      "instance_id": "clsp-batch/04x12_05",
+      "problem_type": "CLSP-BATCH (Capacitated Lot Sizing with integer batches and minimum lot sizes)",
+      "category": "multi-item",
+      "complexity_tier": 3,
+      "extensions": [
+        "batching",
+        "minimum-lot-size",
+        "boundary-inventory"
+      ],
+      "known_optimal": 11646.4,
+      "success": false,
+      "objective_value": null,
+      "optimality_gap_pct": null,
+      "solve_time_s": 0.314,
+      "total_time_s": 98.912,
+      "input_tokens": 957,
+      "output_tokens": 2800,
+      "n_llm_calls": 1,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.000643,
+      "error": "error"
+    }
+  }
+}

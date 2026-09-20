@@ -1,0 +1,61 @@
+{
+  "problem_index": 68,
+  "instance_id": "cslp/04x20_04",
+  "problem_type": "CSLP (Continuous Setup Lot Sizing Problem)",
+  "category": "small-bucket",
+  "complexity_tier": 5,
+  "extensions": [
+    "setup-carryover",
+    "startup-costs"
+  ],
+  "known_optimal": 1919.4,
+  "question_preview": "A single machine makes 4 products over 20 shifts (Shift 1 to Shift 20). In any one shift the machine may be set up for at most one product, so two products can never be made in the same shift. Unlike a fully inflexible line, the machine does not have to run for the whole shift: it may produce any qu",
+  "results": {
+    "agent": {
+      "solver": "agent",
+      "instance_id": "cslp/04x20_04",
+      "problem_type": "CSLP (Continuous Setup Lot Sizing Problem)",
+      "category": "small-bucket",
+      "complexity_tier": 5,
+      "extensions": [
+        "setup-carryover",
+        "startup-costs"
+      ],
+      "known_optimal": 1919.4,
+      "success": true,
+      "objective_value": 3030.6,
+      "optimality_gap_pct": 57.8931,
+      "solve_time_s": 0.313,
+      "total_time_s": 57.251,
+      "input_tokens": 5653,
+      "output_tokens": 1885,
+      "n_llm_calls": 3,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.000923,
+      "error": null
+    },
+    "llm": {
+      "solver": "llm",
+      "instance_id": "cslp/04x20_04",
+      "problem_type": "CSLP (Continuous Setup Lot Sizing Problem)",
+      "category": "small-bucket",
+      "complexity_tier": 5,
+      "extensions": [
+        "setup-carryover",
+        "startup-costs"
+      ],
+      "known_optimal": 1919.4,
+      "success": false,
+      "objective_value": null,
+      "optimality_gap_pct": null,
+      "solve_time_s": 0.254,
+      "total_time_s": 46.382,
+      "input_tokens": 996,
+      "output_tokens": 4856,
+      "n_llm_calls": 1,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.001049,
+      "error": "error"
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "problem_index": 73,
+  "instance_id": "plsp/03x18_03",
+  "problem_type": "PLSP (Proportional Lot Sizing and Scheduling Problem)",
+  "category": "small-bucket",
+  "complexity_tier": 5,
+  "extensions": [
+    "setup-carryover",
+    "startup-costs",
+    "setup-times"
+  ],
+  "known_optimal": 1522.0,
+  "question_preview": "A single machine makes 3 products over 18 shifts (Shift 1 to Shift 18). At every moment the machine stands configured for exactly one product, and the configuration it is left in at the end of a shift is what it starts the next shift with. Because a changeover can be performed part-way through a shi",
+  "results": {
+    "agent": {
+      "solver": "agent",
+      "instance_id": "plsp/03x18_03",
+      "problem_type": "PLSP (Proportional Lot Sizing and Scheduling Problem)",
+      "category": "small-bucket",
+      "complexity_tier": 5,
+      "extensions": [
+        "setup-carryover",
+        "startup-costs",
+        "setup-times"
+      ],
+      "known_optimal": 1522.0,
+      "success": true,
+      "objective_value": 1522.0,
+      "optimality_gap_pct": 0.0,
+      "solve_time_s": 1.73,
+      "total_time_s": 120.606,
+      "input_tokens": 12855,
+      "output_tokens": 4286,
+      "n_llm_calls": 3,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.0021,
+      "error": null
+    },
+    "llm": {
+      "solver": "llm",
+      "instance_id": "plsp/03x18_03",
+      "problem_type": "PLSP (Proportional Lot Sizing and Scheduling Problem)",
+      "category": "small-bucket",
+      "complexity_tier": 5,
+      "extensions": [
+        "setup-carryover",
+        "startup-costs",
+        "setup-times"
+      ],
+      "known_optimal": 1522.0,
+      "success": true,
+      "objective_value": 1522.0,
+      "optimality_gap_pct": 0.0,
+      "solve_time_s": 1.326,
+      "total_time_s": 75.594,
+      "input_tokens": 983,
+      "output_tokens": 7524,
+      "n_llm_calls": 1,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.001571,
+      "error": null
+    }
+  }
+}

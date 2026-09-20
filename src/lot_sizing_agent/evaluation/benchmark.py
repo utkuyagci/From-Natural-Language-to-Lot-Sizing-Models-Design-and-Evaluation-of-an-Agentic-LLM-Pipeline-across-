@@ -18,7 +18,12 @@ from ..observability.langfuse_client import (
     log_solution_scores,
     is_enabled,
 )
-from .metrics import summary_table, comparison_table
+from .metrics import (
+    summary_table,
+    comparison_table,
+    category_breakdown,
+    extension_breakdown,
+)
 from .solvers import AgentSolver, LLMSolver, BenchmarkResult
 
 # ── Dataset helpers ────────────────────────────────────────────────────────────
@@ -29,21 +34,58 @@ def load_dataset(path: Optional[str] = None) -> list[dict]:
         return json.load(f)
 
 
-def _load_problems(problems: str, dataset_path: Optional[str]) -> list[dict]:
+def _load_problems(
+    problems: str,
+    dataset_path: Optional[str],
+    categories: Optional[list[str]] = None,
+    tiers: Optional[list[int]] = None,
+) -> list[dict]:
     """
     Load problems based on filter:
-      'synthetic' → lot_sizing_variants.json
+      'synthetic' → lot_sizing_benchmark.json (ordered by complexity tier)
       'real'      → real_lot_sizing_problems.json
       'all'       → synthetic + real concatenated
+
+    categories/tiers optionally narrow the run to part of the complexity axis;
+    the dataset order is preserved either way.
     """
     if problems == "real":
-        return load_dataset(dataset_path or settings.REAL_DATASET_PATH)
-    if problems == "all":
+        dataset = load_dataset(dataset_path or settings.REAL_DATASET_PATH)
+    elif problems == "all":
         synthetic = load_dataset(dataset_path or settings.DATASET_PATH)
         real = load_dataset(settings.REAL_DATASET_PATH)
-        return synthetic + real
-    # default: synthetic
-    return load_dataset(dataset_path or settings.DATASET_PATH)
+        dataset = synthetic + real
+    else:
+        dataset = load_dataset(dataset_path or settings.DATASET_PATH)
+
+    if categories:
+        wanted = set(categories)
+        dataset = [d for d in dataset if d.get("category") in wanted]
+    if tiers:
+        wanted_tiers = set(tiers)
+        dataset = [d for d in dataset if d.get("complexity_tier") in wanted_tiers]
+    return dataset
+
+
+# ── Run output helpers ───────────────────────────────────────────────────────
+
+def _make_run_dir(output_path: Optional[str], problems: str) -> tuple[Path, Path]:
+    """
+    Returns (run_dir, full_json_path).
+    If output_path is given, derives run_dir from it.
+    Otherwise auto-generates a timestamped path under results/.
+    """
+    ts = datetime.now().strftime("%Y%m%d_%H%M%S")
+    if output_path:
+        full_path = Path(output_path)
+    else:
+        results_dir = Path("results")
+        results_dir.mkdir(exist_ok=True)
+        full_path = results_dir / f"{problems}_run_{ts}.json"
+
+    run_dir = full_path.parent / full_path.stem
+    run_dir.mkdir(parents=True, exist_ok=True)
+    return run_dir, full_path
 
 
 # ── Agent-only benchmark ───────────────────────────────────────────────────────
@@ -52,7 +94,6 @@ def _run_one(graph, item: dict) -> dict:
     """Run the pipeline on a single dataset item (prose or raw instance)."""
     question = item["en_question"]
     known_optimal = item.get("en_answer")
-    problem_type = item.get("problem_type", "unknown")
 
     callbacks = []
     handler = get_langfuse_handler()
@@ -77,8 +118,11 @@ def _run_one(graph, item: dict) -> dict:
 
     execution_result = final_state.get("execution_result") or {}
     return {
-        "problem_type": problem_type,
+        "instance_id": item.get("instance_id", "unknown"),
+        "problem_type": item.get("problem_type", "unknown"),
         "category": item.get("category", "unknown"),
+        "complexity_tier": item.get("complexity_tier", 0),
+        "extensions": item.get("extensions", []),
         "known_optimal": known_optimal,
         "success": execution_result.get("success", False),
         "objective_value": execution_result.get("objective_value"),
@@ -96,10 +140,18 @@ def run_benchmark(
     dataset_path: Optional[str] = None,
     problems: str = "synthetic",
     verbose: bool = True,
+    categories: Optional[list[str]] = None,
+    tiers: Optional[list[int]] = None,
+    output_path: Optional[str] = None,
+    save: bool = True,
 ) -> list[dict]:
-    dataset = _load_problems(problems, dataset_path)
+    dataset = _load_problems(problems, dataset_path, categories, tiers)
     if limit:
         dataset = dataset[:limit]
+
+    run_dir = full_json_path = None
+    if save:
+        run_dir, full_json_path = _make_run_dir(output_path, problems)
 
     graph = build_graph()
     results: list[dict] = []
@@ -112,7 +164,8 @@ def run_benchmark(
 
     for i, item in enumerate(dataset):
         if verbose:
-            print(f"\n[{i+1}/{len(dataset)}] {item.get('problem_type', '?')} "
+            print(f"\n[{i+1}/{len(dataset)}] tier {item.get('complexity_tier', '?')} "
+                  f"| {item.get('category', '?')} | {item.get('instance_id', '?')} "
                   f"— known_optimal={item.get('en_answer')}")
 
         result = runner(graph, item)
@@ -127,28 +180,32 @@ def run_benchmark(
         print("\n" + "=" * 80)
         print(summary_table(results))
 
+    if save and run_dir is not None and full_json_path is not None:
+        payload = {
+            "run_timestamp": datetime.now().isoformat(),
+            "dataset": problems,
+            "n_problems": len(dataset),
+            "models": {
+                "orchestrator": settings.ORCHESTRATOR_MODEL,
+                "formulator": settings.FORMULATOR_MODEL,
+                "codegen": settings.CODEGEN_MODEL,
+                "debugger": settings.DEBUGGER_MODEL,
+            },
+            "pass_rate": f"{sum(1 for r in results if r['success'])}/{len(results)}",
+            "by_category": category_breakdown(results),
+            "by_extension": extension_breakdown(results),
+            "results": results,
+        }
+        with open(full_json_path, "w") as f:
+            json.dump(payload, f, indent=2)
+        with open(run_dir / "summary.json", "w") as f:
+            json.dump({k: v for k, v in payload.items() if k != "results"}, f, indent=2)
+
+        if verbose:
+            print(f"\nFull results JSON   : {full_json_path}")
+            print(f"Summary JSON        : {run_dir}/summary.json")
+
     return results
-
-
-# ── Comparison benchmark ───────────────────────────────────────────────────────
-
-def _make_run_dir(output_path: Optional[str], problems: str) -> tuple[Path, Path]:
-    """
-    Returns (run_dir, full_json_path).
-    If output_path is given, derives run_dir from it.
-    Otherwise auto-generates a timestamped path under results/.
-    """
-    ts = datetime.now().strftime("%Y%m%d_%H%M%S")
-    if output_path:
-        full_path = Path(output_path)
-    else:
-        results_dir = Path("results")
-        results_dir.mkdir(exist_ok=True)
-        full_path = results_dir / f"{problems}_run_{ts}.json"
-
-    run_dir = full_path.parent / full_path.stem
-    run_dir.mkdir(parents=True, exist_ok=True)
-    return run_dir, full_path
 
 
 def _save_problem_result(
@@ -158,12 +215,15 @@ def _save_problem_result(
     results_by_solver: dict[str, BenchmarkResult],
 ) -> None:
     """Save one problem's results (all solvers) as a single JSON file."""
-    slug = re.sub(r"[^\w]", "_", item.get("problem_type", "unknown"))[:40]
+    slug = re.sub(r"[^\w]", "_", item.get("instance_id") or item.get("problem_type", "unknown"))[:40]
     filename = run_dir / f"problem_{index:03d}_{slug}.json"
     payload = {
         "problem_index": index,
+        "instance_id": item.get("instance_id"),
         "problem_type": item.get("problem_type"),
         "category": item.get("category"),
+        "complexity_tier": item.get("complexity_tier"),
+        "extensions": item.get("extensions", []),
         "known_optimal": item.get("en_answer"),
         "question_preview": item.get("en_question", "")[:300],
         "results": {
@@ -181,6 +241,8 @@ def run_comparison(
     problems: str = "synthetic",
     output_path: Optional[str] = None,
     verbose: bool = True,
+    categories: Optional[list[str]] = None,
+    tiers: Optional[list[int]] = None,
 ) -> dict[str, list[BenchmarkResult]]:
     """
     Run AgentSolver and LLMSolver on the same dataset and print a
@@ -189,8 +251,10 @@ def run_comparison(
     Args:
         problems: 'synthetic' | 'real' | 'all'
         output_path: path for the full JSON results file (auto-generated if None)
+        categories: restrict to these categories (complexity axis)
+        tiers: restrict to these complexity tiers
     """
-    dataset = _load_problems(problems, dataset_path)
+    dataset = _load_problems(problems, dataset_path, categories, tiers)
     if limit:
         dataset = dataset[:limit]
 
@@ -207,7 +271,12 @@ def run_comparison(
         if verbose:
             print(f"\n{'─'*70}", flush=True)
             print(f"[{i+1}/{n}] {item.get('problem_type', '?')}", flush=True)
-            print(f"  Category : {item.get('category', '?')}", flush=True)
+            print(f"  Instance : {item.get('instance_id', '?')}", flush=True)
+            print(f"  Category : {item.get('category', '?')} "
+                  f"(tier {item.get('complexity_tier', '?')})", flush=True)
+            extensions = item.get("extensions") or []
+            if extensions:
+                print(f"  Features : {', '.join(extensions)}", flush=True)
             if source:
                 print(f"  Source   : {source[:80]}", flush=True)
             print(f"  Optimal  : {item.get('en_answer')}", flush=True)
@@ -266,6 +335,14 @@ def run_comparison(
         "run_timestamp": serialisable["run_timestamp"],
         "dataset": problems,
         "n_problems": len(dataset),
+        "by_category": {
+            name: category_breakdown(list(results))
+            for name, results in all_results.items()
+        },
+        "by_extension": {
+            name: extension_breakdown(list(results))
+            for name, results in all_results.items()
+        },
         "agent": {
             "pass_rate": f"{sum(1 for r in all_results['agent'] if r['success'])}/{len(dataset)}",
             "total_cost_usd": round(sum(r["estimated_cost_usd"] for r in all_results["agent"]), 5),

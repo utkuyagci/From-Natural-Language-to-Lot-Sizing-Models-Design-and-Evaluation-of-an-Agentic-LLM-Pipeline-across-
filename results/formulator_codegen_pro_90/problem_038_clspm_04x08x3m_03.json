@@ -1,0 +1,61 @@
+{
+  "problem_index": 38,
+  "instance_id": "clspm/04x08x3m_03",
+  "problem_type": "CLSPM (Capacitated Lot Sizing with parallel machines)",
+  "category": "multi-item",
+  "complexity_tier": 3,
+  "extensions": [
+    "parallel-machines",
+    "setup-times"
+  ],
+  "known_optimal": 4309.78,
+  "question_preview": "A plant runs 3 machines side by side and makes 4 products on them over 8 weeks (Week 1 to Week 8). Any product can be made on any machine, and a product's weekly requirement may be split across several machines. Each machine works independently and has its own weekly time budget: 144, 138, 135 time ",
+  "results": {
+    "agent": {
+      "solver": "agent",
+      "instance_id": "clspm/04x08x3m_03",
+      "problem_type": "CLSPM (Capacitated Lot Sizing with parallel machines)",
+      "category": "multi-item",
+      "complexity_tier": 3,
+      "extensions": [
+        "parallel-machines",
+        "setup-times"
+      ],
+      "known_optimal": 4309.78,
+      "success": true,
+      "objective_value": 4309.78,
+      "optimality_gap_pct": 0.0,
+      "solve_time_s": 0.701,
+      "total_time_s": 114.806,
+      "input_tokens": 8911,
+      "output_tokens": 2972,
+      "n_llm_calls": 3,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.001456,
+      "error": null
+    },
+    "llm": {
+      "solver": "llm",
+      "instance_id": "clspm/04x08x3m_03",
+      "problem_type": "CLSPM (Capacitated Lot Sizing with parallel machines)",
+      "category": "multi-item",
+      "complexity_tier": 3,
+      "extensions": [
+        "parallel-machines",
+        "setup-times"
+      ],
+      "known_optimal": 4309.78,
+      "success": true,
+      "objective_value": 4309.78,
+      "optimality_gap_pct": 0.0,
+      "solve_time_s": 0.785,
+      "total_time_s": 20.348,
+      "input_tokens": 1085,
+      "output_tokens": 2284,
+      "n_llm_calls": 1,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.000554,
+      "error": null
+    }
+  }
+}

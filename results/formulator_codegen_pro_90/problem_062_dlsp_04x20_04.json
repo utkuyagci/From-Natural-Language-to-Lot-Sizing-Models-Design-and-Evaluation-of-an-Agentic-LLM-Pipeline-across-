@@ -1,0 +1,61 @@
+{
+  "problem_index": 62,
+  "instance_id": "dlsp/04x20_04",
+  "problem_type": "DLSP (Discrete Lot Sizing and Scheduling Problem)",
+  "category": "small-bucket",
+  "complexity_tier": 5,
+  "extensions": [
+    "setup-carryover",
+    "startup-costs"
+  ],
+  "known_optimal": 3600.0,
+  "question_preview": "A single machine makes 4 products over 20 shifts (Shift 1 to Shift 20). The machine is inflexible: in any one shift it either stands idle or it runs exactly one product, and when it runs a product it runs it for the whole shift, turning out exactly 100 units. Partial shifts are not possible, and two",
+  "results": {
+    "agent": {
+      "solver": "agent",
+      "instance_id": "dlsp/04x20_04",
+      "problem_type": "DLSP (Discrete Lot Sizing and Scheduling Problem)",
+      "category": "small-bucket",
+      "complexity_tier": 5,
+      "extensions": [
+        "setup-carryover",
+        "startup-costs"
+      ],
+      "known_optimal": 3600.0,
+      "success": false,
+      "objective_value": null,
+      "optimality_gap_pct": null,
+      "solve_time_s": 0.297,
+      "total_time_s": 128.778,
+      "input_tokens": 3514,
+      "output_tokens": 1172,
+      "n_llm_calls": 6,
+      "debug_count": 3,
+      "estimated_cost_usd": 0.000574,
+      "error": "No formulation available for code generation"
+    },
+    "llm": {
+      "solver": "llm",
+      "instance_id": "dlsp/04x20_04",
+      "problem_type": "DLSP (Discrete Lot Sizing and Scheduling Problem)",
+      "category": "small-bucket",
+      "complexity_tier": 5,
+      "extensions": [
+        "setup-carryover",
+        "startup-costs"
+      ],
+      "known_optimal": 3600.0,
+      "success": true,
+      "objective_value": 3600.0,
+      "optimality_gap_pct": 0.0,
+      "solve_time_s": 0.355,
+      "total_time_s": 51.641,
+      "input_tokens": 1063,
+      "output_tokens": 1485,
+      "n_llm_calls": 1,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.000395,
+      "error": null
+    }
+  }
+}

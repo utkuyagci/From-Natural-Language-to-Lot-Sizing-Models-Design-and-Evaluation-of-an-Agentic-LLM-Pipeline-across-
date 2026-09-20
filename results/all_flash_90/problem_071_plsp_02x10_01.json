@@ -1,0 +1,64 @@
+{
+  "problem_index": 71,
+  "instance_id": "plsp/02x10_01",
+  "problem_type": "PLSP (Proportional Lot Sizing and Scheduling Problem)",
+  "category": "small-bucket",
+  "complexity_tier": 5,
+  "extensions": [
+    "setup-carryover",
+    "startup-costs",
+    "setup-times"
+  ],
+  "known_optimal": 580.0,
+  "question_preview": "A single machine makes 2 products over 10 shifts (Shift 1 to Shift 10). At every moment the machine stands configured for exactly one product, and the configuration it is left in at the end of a shift is what it starts the next shift with. Because a changeover can be performed part-way through a shi",
+  "results": {
+    "agent": {
+      "solver": "agent",
+      "instance_id": "plsp/02x10_01",
+      "problem_type": "PLSP (Proportional Lot Sizing and Scheduling Problem)",
+      "category": "small-bucket",
+      "complexity_tier": 5,
+      "extensions": [
+        "setup-carryover",
+        "startup-costs",
+        "setup-times"
+      ],
+      "known_optimal": 580.0,
+      "success": true,
+      "objective_value": 580.0,
+      "optimality_gap_pct": 0.0,
+      "solve_time_s": 0.35,
+      "total_time_s": 166.553,
+      "input_tokens": 15666,
+      "output_tokens": 5223,
+      "n_llm_calls": 3,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.002559,
+      "error": null
+    },
+    "llm": {
+      "solver": "llm",
+      "instance_id": "plsp/02x10_01",
+      "problem_type": "PLSP (Proportional Lot Sizing and Scheduling Problem)",
+      "category": "small-bucket",
+      "complexity_tier": 5,
+      "extensions": [
+        "setup-carryover",
+        "startup-costs",
+        "setup-times"
+      ],
+      "known_optimal": 580.0,
+      "success": true,
+      "objective_value": 380.0,
+      "optimality_gap_pct": 34.4828,
+      "solve_time_s": 0.549,
+      "total_time_s": 617.617,
+      "input_tokens": 868,
+      "output_tokens": 3362,
+      "n_llm_calls": 1,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.000744,
+      "error": null
+    }
+  }
+}

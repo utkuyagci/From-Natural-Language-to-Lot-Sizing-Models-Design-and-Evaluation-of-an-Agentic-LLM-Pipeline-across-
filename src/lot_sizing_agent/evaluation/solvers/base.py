@@ -6,8 +6,11 @@ from typing import Optional, TypedDict
 
 class BenchmarkResult(TypedDict):
     solver: str
+    instance_id: str
     problem_type: str
     category: str
+    complexity_tier: int
+    extensions: list[str]
     known_optimal: Optional[float]
     success: bool
     objective_value: Optional[float]

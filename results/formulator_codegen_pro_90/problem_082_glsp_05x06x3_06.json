@@ -1,0 +1,64 @@
+{
+  "problem_index": 82,
+  "instance_id": "glsp/05x06x3_06",
+  "problem_type": "GLSP (General Lot Sizing and Scheduling Problem)",
+  "category": "small-bucket",
+  "complexity_tier": 5,
+  "extensions": [
+    "setup-carryover",
+    "sequence-dependent-setups",
+    "minimum-lot-size"
+  ],
+  "known_optimal": 779.9,
+  "question_preview": "A single machine makes 5 products over 6 weeks (Week 1 to Week 6). Each week is divided into 3 production slots, giving 18 slots in sequence over the horizon; slots 1 to 3 belong to Week 1, the next 3 to Week 2, and so on. In each slot the machine is set up for exactly one product and can make only ",
+  "results": {
+    "agent": {
+      "solver": "agent",
+      "instance_id": "glsp/05x06x3_06",
+      "problem_type": "GLSP (General Lot Sizing and Scheduling Problem)",
+      "category": "small-bucket",
+      "complexity_tier": 5,
+      "extensions": [
+        "setup-carryover",
+        "sequence-dependent-setups",
+        "minimum-lot-size"
+      ],
+      "known_optimal": 779.9,
+      "success": true,
+      "objective_value": 779.9,
+      "optimality_gap_pct": 0.0,
+      "solve_time_s": 0.981,
+      "total_time_s": 807.924,
+      "input_tokens": 32275,
+      "output_tokens": 10761,
+      "n_llm_calls": 3,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.005272,
+      "error": null
+    },
+    "llm": {
+      "solver": "llm",
+      "instance_id": "glsp/05x06x3_06",
+      "problem_type": "GLSP (General Lot Sizing and Scheduling Problem)",
+      "category": "small-bucket",
+      "complexity_tier": 5,
+      "extensions": [
+        "setup-carryover",
+        "sequence-dependent-setups",
+        "minimum-lot-size"
+      ],
+      "known_optimal": 779.9,
+      "success": true,
+      "objective_value": 779.9,
+      "optimality_gap_pct": 0.0,
+      "solve_time_s": 0.779,
+      "total_time_s": 36.771,
+      "input_tokens": 1048,
+      "output_tokens": 4049,
+      "n_llm_calls": 1,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.000896,
+      "error": null
+    }
+  }
+}

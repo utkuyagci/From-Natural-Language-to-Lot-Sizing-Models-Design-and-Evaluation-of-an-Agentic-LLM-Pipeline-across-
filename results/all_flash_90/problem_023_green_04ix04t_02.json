@@ -1,0 +1,58 @@
+{
+  "problem_index": 23,
+  "instance_id": "green/04ix04t_02",
+  "problem_type": "Green Lot Sizing (carbon emission cap)",
+  "category": "multi-item",
+  "complexity_tier": 3,
+  "extensions": [
+    "emission-cap"
+  ],
+  "known_optimal": 4110.75,
+  "question_preview": "Plan production of 4 items (Item 0 to Item 3) over 4 periods (Period 0 to Period 3) with no per-period machine capacity limit but subject to an overall carbon emission cap for the whole horizon. Each setup and each unit produced releases carbon, and total emissions across all items and periods must ",
+  "results": {
+    "agent": {
+      "solver": "agent",
+      "instance_id": "green/04ix04t_02",
+      "problem_type": "Green Lot Sizing (carbon emission cap)",
+      "category": "multi-item",
+      "complexity_tier": 3,
+      "extensions": [
+        "emission-cap"
+      ],
+      "known_optimal": 4110.75,
+      "success": true,
+      "objective_value": 4110.75,
+      "optimality_gap_pct": 0.0,
+      "solve_time_s": 0.314,
+      "total_time_s": 76.333,
+      "input_tokens": 4672,
+      "output_tokens": 1559,
+      "n_llm_calls": 3,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.000763,
+      "error": null
+    },
+    "llm": {
+      "solver": "llm",
+      "instance_id": "green/04ix04t_02",
+      "problem_type": "Green Lot Sizing (carbon emission cap)",
+      "category": "multi-item",
+      "complexity_tier": 3,
+      "extensions": [
+        "emission-cap"
+      ],
+      "known_optimal": 4110.75,
+      "success": false,
+      "objective_value": null,
+      "optimality_gap_pct": null,
+      "solve_time_s": 0.24,
+      "total_time_s": 44.23,
+      "input_tokens": 847,
+      "output_tokens": 918,
+      "n_llm_calls": 1,
+      "debug_count": 0,
+      "estimated_cost_usd": 0.000263,
+      "error": "error"
+    }
+  }
+}
